@@ -489,6 +489,7 @@
     var related = D.cases.filter(function (c) { return c.framework === f.id; });
     if (f.exampleChart) chartSrc["fw-" + f.id] = f.exampleChart;
     (f.exampleCharts || []).forEach(function (c) { chartSrc["fw-" + f.id + "-" + c.id] = c.code; });
+    if (f.generic) chartSrc["fw-" + f.id + "-gen"] = f.generic.chart;
     app.innerHTML =
       '<p><a href="#/casestudies/frameworks">&larr; All frameworks</a></p><h1>' + h(f.name) + "</h1>" +
       '<div class="callout"><b>When to use:</b> ' + h(f.when) + "</div>" +
@@ -499,8 +500,9 @@
         '<div id="treeQuiz" style="display:none"><p class="muted">Write or sketch the tree on paper. Then reveal it to compare.</p></div>' : "") +
       (f.steps ? "<h2>How to run it</h2><ol class=\"steps\">" + f.steps.map(function (s) { return "<li>" + h(s) + "</li>"; }).join("") + "</ol>" : "") +
       (f.pitfalls ? "<h2>Common pitfalls</h2><ul>" + f.pitfalls.map(function (s) { return "<li>" + h(s) + "</li>"; }).join("") + "</ul>" : "") +
+      (f.generic ? chartBlock("fw-" + f.id + "-gen", f.generic.title, f.generic.note) + f.generic.tables.map(table).join("") : "") +
       (f.exampleChart
-        ? chartBlock("fw-" + f.id, "Worked example: CLEAR applied", f.example) + table(f.exampleTables[0]) +
+        ? chartBlock("fw-" + f.id, f.chartTitle || "Worked example: CLEAR applied", f.example) + table(f.exampleTables[0]) +
           (f.exampleCharts || []).map(function (c) { return chartBlock("fw-" + f.id + "-" + c.id, c.title, c.note); }).join("") +
           f.exampleTables.slice(1).map(table).join("") +
           (f.speak ? "<h2>What you would say out loud</h2>" + f.speak.map(function (e) { return '<div class="callout"><b>' + h(e[0]) + ":</b> " + h(e[1]) + "</div>"; }).join("") : "")
@@ -547,7 +549,7 @@
     var A = c.answer;
     chartSrc["case-" + c.id] = A.exampleChart;
     (A.exampleCharts || []).forEach(function (x) { chartSrc["case-" + c.id + "-" + x.id] = x.code; });
-    return chartBlock("case-" + c.id, "Worked answer: CLEAR applied", "The prompt run through Clarify, Lay out, Evaluate, Assess, Recommend.") + table(A.exampleTables[0]) +
+    return chartBlock("case-" + c.id, A.chartTitle || "Worked answer: CLEAR applied", A.chartTitle ? "Read top to bottom. Each color is one step of the answer." : "The prompt run through Clarify, Lay out, Evaluate, Assess, Recommend.") + table(A.exampleTables[0]) +
       (A.exampleCharts || []).map(function (x) { return chartBlock("case-" + c.id + "-" + x.id, x.title, x.note); }).join("") +
       A.exampleTables.slice(1).map(table).join("") +
       "<h2>What you would say out loud</h2>" + A.speak.map(function (e) { return '<div class="callout"><b>' + h(e[0]) + ":</b> " + h(e[1]) + "</div>"; }).join("") +

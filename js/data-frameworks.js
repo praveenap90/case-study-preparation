@@ -77,15 +77,9 @@ DATA.frameworks = [
         "I recommend we fix Standard first and win back Premium in parallel. Two reasons: each $10M of Premium earns $3M against under $2M for Standard, and the Standard fix is fast and the largest. The risks are customer pushback on surcharges and steel rising again, so I would stage it and track each fix monthly. As an alternative, if imports keep squeezing Standard, I would shrink it and put capacity into Premium."
       ]
     ],
-    "exampleChart": "flowchart TD\nC[\"C: Clarify\"]\nC --> C1[\"Company<br/>Pump maker<br/>Sales flat at $400M\"]\nC --> C2[\"Numbers<br/>Profit fell<br/>$40M to $28M\"]\nC --> C3[\"Decision<br/>Why did it fall?<br/>How do we fix it?\"]\nC1 --> L\nC2 --> L\nC3 --> L\nL[\"L: Lay out\"]\nL --> L1[\"1 Where it went<br/>Where did the<br/>$12M go?\"]\nL --> L2[\"2 Win it back<br/>What can win<br/>it back?\"]\nL --> L3[\"3 Reality<br/>How much will we<br/>really get?\"]\nL1 --> E\nL2 --> E\nL3 --> E\nE[\"E: Evaluate<br/>Split the drop by product line\"]\nE --> E1[\"Where it went<br/>Premium volume and mix: -$4M<br/>Standard margin 20% to 16.7%: -$8M<br/>Total -$12M\"]\nE --> E2[\"Fixes<br/>Standard margin to 19%: +$5.6M<br/>Win back $20M Premium: +$6.0M<br/>Fixed cost 5%: +$3.0M = $14.6M\"]\nE --> E3[\"Reality check<br/>Expect 70% = $10.2M<br/>Profit about $38.2M<br/>Costs $6M one time\"]\nE1 --> A\nE2 --> A\nE3 --> A\nA[\"A: Assess<br/>Two thirds is Standard margin<br/>Fixes pay back in 7 months<br/>$40M needs 82% of the plan\"]\nA --> R[\"R: Recommend<br/>Fix Standard price and steel cost, win back Premium.<br/>Go in stages and track each fix every month\"]\n\nclassDef c1 fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#000;\nclassDef c2 fill:#E8F5E9,stroke:#43A047,stroke-width:2px,color:#000;\nclassDef c3 fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#000;\nclassDef c4 fill:#EDE7F6,stroke:#5E35B1,stroke-width:2px,color:#000;\nclassDef c5 fill:#F1F8E9,stroke:#7CB342,stroke-width:2px,color:#000;\nclass C,C1,C2,C3 c1;\nclass L,L1,L2,L3 c2;\nclass E,E1,E2,E3 c3;\nclass A c4;\nclass R c5;",
-    "exampleCharts": [
-      {
-        "id": "numbers",
-        "title": "The numbers in one chart",
-        "note": "Read top to bottom. Each box is one step of the math; the bold number is the result.",
-        "code": "flowchart TD\nA[\"1 Start<br/>Profit fell $40M to $28M<br/>= <b>$12M lost</b>\"]\nA --> B[\"2 Premium<br/>Sales $200M to $160M<br/>-$40M x 30%<br/>= <b>-$12M</b>\"]\nA --> C[\"3 Standard sales<br/>$200M to $240M<br/>+$40M x 20%<br/>= <b>+$8M</b>\"]\nB --> M[\"4 Mix effect<br/>-$12M + $8M<br/>= <b>-$4M</b>\"]\nC --> M\nM --> D[\"5 Standard margin<br/>$40M / $240M = 16.7%, was 20%<br/>$240M x -3.3%<br/>= <b>-$8M</b>\"]\nD --> T[\"6 Check<br/>-$4M + -$8M<br/>= <b>-$12M</b>\"]\nT --> F[\"7 Three fixes\"]\nF --> F1[\"Standard to 19%<br/>$240M x 19% = $45.6M<br/>$45.6M - $40M<br/>= <b>+$5.6M</b>\"]\nF --> F2[\"Win back Premium<br/>$20M x 30%<br/>= <b>+$6.0M</b>\"]\nF --> F3[\"Fixed costs<br/>$60M x 5%<br/>= <b>+$3.0M</b>\"]\nF1 --> G\nF2 --> G\nF3 --> G\nG[\"8 Plan total $14.6M<br/>x 70% we get = <b>$10.2M</b><br/>$28M + $10.2M<br/>= <b>$38.2M</b>\"]\nG --> H1[\"Break-even for $40M<br/>$12M / $14.6M<br/>= <b>82% of plan</b>\"]\nG --> H2[\"Payback of $6M cost<br/>$6M / $10.2M<br/>= <b>7 months</b>\"]\nG --> H3[\"If steel rises 8% again<br/>8% x $100M = <b>-$8.0M</b><br/>Profit falls to <b>$30.2M</b>\"]\nclassDef n1 fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#000;\nclassDef n2 fill:#E8F5E9,stroke:#43A047,stroke-width:2px,color:#000;\nclassDef n3 fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#000;\nclassDef n4 fill:#EDE7F6,stroke:#5E35B1,stroke-width:2px,color:#000;\nclassDef n5 fill:#FFFDE7,stroke:#F9A825,stroke-width:2px,color:#000;\nclassDef n6 fill:#FFEBEE,stroke:#E53935,stroke-width:2px,color:#000;\nclass A,B,C,M n1;\nclass D,T n2;\nclass F n3;\nclass F1,F2,F3 n5;\nclass G n4;\nclass H1,H2,H3 n6;"
-      }
-    ],
+    "exampleChart": "flowchart TD\n    A[\"Case prompt: profit fell $40M → $28M, revenue flat\"]:::gray\n    A --> S1[\"Step 1: WHAT is causing the decline?\"]:::purple\n\n    S1 --> R1[\"Revenue: $400M → $400M<br/>flat in total\"]:::blue\n    S1 --> C1[\"Costs: $360M → $372M<br/>up $12M, so profit is down $12M\"]:::coral\n\n    R1 --> R2[\"Split revenue by product line<br/>Premium −$40M, Standard +$40M\"]:::teal\n    R2 --> R3[\"Premium: −$40M × 30% margin<br/>= −$12M\"]:::teal\n    R3 --> R4[\"Standard: +$40M × 20% margin<br/>= +$8M\"]:::teal\n    R4 --> R5[\"Mix = −$12M + $8M = −$4M<br/>33% of the drop (4 ÷ 12)\"]:::amber\n\n    C1 --> C2[\"Split costs by type<br/>variable +$12M, fixed flat at $60M\"]:::coral\n    C2 --> C3[\"Standard margin: $40M ÷ $240M<br/>= 16.7%, was 20%\"]:::coral\n    C3 --> C4[\"Margin drop: 20% − 16.7%<br/>= 3.3 points\"]:::coral\n    C4 --> C5[\"Compression: $240M × 3.3%<br/>= −$8M, 67% of the drop (8 ÷ 12)\"]:::amber\n\n    R5 --> CHK[\"Check: −$4M + −$8M = −$12M<br/>matches the drop: $40M − $28M\"]:::amber\n    C5 --> CHK\n\n    CHK --> S2[\"Step 2: WHY is it happening? Check four areas\"]:::purple\n    S2 --> P1[\"Profitability<br/>Standard 20% → 16.7%\"]:::blue\n    S2 --> P2[\"Customers<br/>why $40M left Premium?\"]:::pink\n    S2 --> P3[\"Competitors<br/>rivals, price cuts?\"]:::purple\n    S2 --> P4[\"Market<br/>steel and input costs?\"]:::amber\n\n    P1 --> S3[\"Step 3: Ideas and recommendation\"]:::purple\n    P2 --> S3\n    P3 --> S3\n    P4 --> S3\n\n    S3 --> I1[\"Standard to 19%<br/>$240M × 19%: +$5.6M\"]:::blue\n    S3 --> I2[\"Win back Premium<br/>$20M × 30%: +$6.0M\"]:::blue\n    S3 --> I3[\"Fixed costs −5%<br/>$60M × 5%: +$3.0M\"]:::blue\n\n    I1 --> PLAN[\"Plan: $5.6M + $6.0M + $3.0M = $14.6M<br/>× 70% = $10.2M, so profit is $38.2M\"]:::amber\n    I2 --> PLAN\n    I3 --> PLAN\n\n    PLAN --> T1[\"Break-even for $40M<br/>$12M ÷ $14.6M = 82% of plan\"]:::coral\n    PLAN --> T2[\"Payback of $6M cost<br/>$6M ÷ $10.2M = about 7 months\"]:::coral\n    PLAN --> T3[\"If steel rises 8% again<br/>8% × $100M = −$8.0M → $30.2M\"]:::coral\n\n    T1 --> RISK[\"Other risks: lost customers, fixed costs over less volume\"]:::gray\n    T2 --> RISK\n    T3 --> RISK\n\n    classDef gray fill:#F1EFE8,stroke:#888780,color:#444441\n    classDef purple fill:#EEEDFE,stroke:#7F77DD,color:#3C3489\n    classDef blue fill:#E6F1FB,stroke:#378ADD,color:#0C447C\n    classDef teal fill:#E1F5EE,stroke:#1D9E75,color:#085041\n    classDef coral fill:#FAECE7,stroke:#D85A30,color:#712B13\n    classDef pink fill:#FBEAF0,stroke:#D4537E,color:#72243E\n    classDef amber fill:#FAEEDA,stroke:#BA7517,color:#633806",
+    "chartTitle": "Worked example: profit fell $40M to $28M",
+    "exampleCharts": [],
     "exampleTables": [
       {
         "title": "Step by step: what to do and why",
@@ -3745,3 +3739,65 @@ DATA.frameworks = [
     }
   }
 ];
+
+(function () {
+  var f = DATA.frameworks.find(function (x) { return x.id === "profitability"; });
+  f.generic = {
+ "title": "Generic approach: any profitability case",
+ "note": "Three steps: find WHAT changed, find WHY, then give ideas with numbers. Replace P1, P2, R1, R2, K1 and K2 with the case numbers. P = profit, R = revenue, K = costs.",
+ "chart": "flowchart TD\n    A[\"Case prompt: profit fell from P1 to P2\"]:::gray\n    A --> S1[\"Step 1: WHAT is causing the decline?\"]:::purple\n\n    S1 --> R1[\"Revenue: R1 → R2<br/>up, flat or down?\"]:::blue\n    S1 --> C1[\"Costs: K1 → K2<br/>up, flat or down?\"]:::coral\n\n    R1 --> R2[\"Split revenue into lines<br/>product, customer, channel, price × volume\"]:::teal\n    R2 --> R3[\"For each line:<br/>change in revenue × its old margin\"]:::teal\n    R3 --> R4[\"Add them up = revenue effect<br/>(volume and mix)\"]:::amber\n\n    C1 --> C2[\"Split costs by type<br/>variable vs fixed\"]:::coral\n    C2 --> C3[\"For each line:<br/>margin now = profit ÷ revenue, vs before\"]:::coral\n    C3 --> C4[\"Margin drop = old margin − new margin<br/>in points\"]:::coral\n    C4 --> C5[\"Margin effect: new revenue × margin drop<br/>add up all lines\"]:::amber\n\n    R4 --> CHK[\"Check: revenue effect + margin effect<br/>+ change in fixed costs = total change<br/>If not, you missed something\"]:::amber\n    C5 --> CHK\n\n    CHK --> S2[\"Step 2: WHY is it happening? Check four areas\"]:::purple\n    S2 --> P1[\"Profitability<br/>which line, which margin?\"]:::blue\n    S2 --> P2[\"Customers<br/>who left, who switched?\"]:::pink\n    S2 --> P3[\"Competitors<br/>rivals, price cuts?\"]:::purple\n    S2 --> P4[\"Market<br/>input costs, demand?\"]:::amber\n\n    P1 --> S3[\"Step 3: Ideas and recommendation\"]:::purple\n    P2 --> S3\n    P3 --> S3\n    P4 --> S3\n\n    S3 --> I1[\"Fix margin<br/>revenue × points regained\"]:::blue\n    S3 --> I2[\"Win back volume<br/>revenue regained × margin\"]:::blue\n    S3 --> I3[\"Cut fixed costs<br/>cost base × % cut\"]:::blue\n\n    I1 --> PLAN[\"Plan: add the ideas, × confidence (say 70%)<br/>new profit = P2 + expected gain\"]:::amber\n    I2 --> PLAN\n    I3 --> PLAN\n\n    PLAN --> T1[\"Break-even for P1<br/>needed gain ÷ plan gain\"]:::coral\n    PLAN --> T2[\"Payback<br/>cost ÷ expected gain per year × 12 months\"]:::coral\n    PLAN --> T3[\"Input cost shock<br/>% rise × that cost base\"]:::coral\n\n    T1 --> RISK[\"Other risks: lost customers, fixed costs over less volume\"]:::gray\n    T2 --> RISK\n    T3 --> RISK\n\n    classDef gray fill:#F1EFE8,stroke:#888780,color:#444441\n    classDef purple fill:#EEEDFE,stroke:#7F77DD,color:#3C3489\n    classDef blue fill:#E6F1FB,stroke:#378ADD,color:#0C447C\n    classDef teal fill:#E1F5EE,stroke:#1D9E75,color:#085041\n    classDef coral fill:#FAECE7,stroke:#D85A30,color:#712B13\n    classDef pink fill:#FBEAF0,stroke:#D4537E,color:#72243E\n    classDef amber fill:#FAEEDA,stroke:#BA7517,color:#633806\n",
+ "tables": [
+  {
+   "title": "The four formulas to remember",
+   "headers": [
+    "Step",
+    "Formula",
+    "In the pump maker example"
+   ],
+   "rows": [
+    [
+     "Revenue effect",
+     "change in revenue x old margin, for each line, added up",
+     "Premium -$40M x 30% = -$12M. Standard +$40M x 20% = +$8M. Total -$4M"
+    ],
+    [
+     "Margin effect",
+     "new revenue x (old margin - new margin), for each line",
+     "Standard $240M x (20% - 16.7%) = -$8M. Premium margin did not change"
+    ],
+    [
+     "Check",
+     "revenue effect + margin effect + change in fixed costs = total change",
+     "-$4M + -$8M + $0 = -$12M, which is $40M to $28M"
+    ],
+    [
+     "Idea value",
+     "size of the fix x confidence",
+     "$14.6M x 70% = $10.2M, so profit is $38.2M"
+    ]
+   ]
+  },
+  {
+   "title": "Which part to say out loud",
+   "headers": [
+    "Step",
+    "What you say"
+   ],
+   "rows": [
+    [
+     "Step 1: WHAT",
+     "Profit fell from P1 to P2. Revenue went from R1 to R2 and costs from K1 to K2. Let me split each to find the cause."
+    ],
+    [
+     "Step 2: WHY",
+     "The cause is in one line or margin. I'll check profitability, customers, competitors and the market."
+    ],
+    [
+     "Step 3: Ideas",
+     "I see three ideas. Expected gain is X, so profit goes to Y. Break-even needs Z% of the plan."
+    ]
+   ]
+  }
+ ]
+};
+})();

@@ -1,7 +1,7 @@
 // Case studies. All numbers in each case are internally consistent (checked in verify step).
 window.DATA = window.DATA || {};
 
-DATA.cases = [
+DATA.cases = DATA.cases = DATA.cases = [
   {
     "id": "park-profit",
     "title": "Amusement Park Profitability",
@@ -355,39 +355,6 @@ DATA.cases = [
             [
               "Peak and off-season",
               "Peak is the busy summer days. Off-season is the quiet days"
-            ]
-          ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Jumping to the lease",
-              "First check whether land is actually full. Here it is full on only 30 days."
-            ],
-            [
-              "Using one blended price and margin for everything",
-              "Each part earns a different margin. Food is about 45%, tickets close to 100%."
-            ],
-            [
-              "Presenting 100% as the plan",
-              "Always haircut and show a range."
-            ],
-            [
-              "Waiting for the interviewer to give you data",
-              "Ask for it. You drive the case."
-            ],
-            [
-              "Hiding the math",
-              "Say each step out loud, with units, and check the result makes sense."
-            ],
-            [
-              "Forgetting to say assumptions",
-              "Say 'I will assume...' and invite correction."
             ]
           ]
         }
@@ -819,39 +786,6 @@ DATA.cases = [
               "The steps that help a new customer get value in the first weeks"
             ]
           ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Declaring a root cause before testing old versus new customers",
-              "Split the data first. Here old customers are flat, so the product is not the problem."
-            ],
-            [
-              "Calling LTV to CAC healthy without looking at the trend",
-              "It fell from 12.5 to 7.2. Check by channel, because the newest channels are worse than the average."
-            ],
-            [
-              "Mixing 'retention of the base' with 'cohort retention'",
-              "State your definition at the start and use it the whole way."
-            ],
-            [
-              "Looking only at the overall number",
-              "Overall 55% hides old at 66% and new at 44%. Always split."
-            ],
-            [
-              "Skipping the break-even",
-              "Say what the fix costs and how many users it needs. Here, 10K users or 2.1 points."
-            ],
-            [
-              "Waiting for the interviewer to give you data",
-              "Ask for it. You drive the case."
-            ]
-          ]
         }
       ],
       "table": {
@@ -1280,39 +1214,6 @@ DATA.cases = [
               "Costs rise faster than income, so profit per account falls"
             ]
           ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Assuming credit losses must be the cause",
-              "Look at every line. Here credit losses improved by $5."
-            ],
-            [
-              "Looking only at the portfolio total",
-              "Work per account first ($100 to $80), then multiply by 5M."
-            ],
-            [
-              "Not reconciling the bridge back to $100M",
-              "Add up every line: +5 -5 -15 -10 +5 = -20, and -20 x 5M = -$100M."
-            ],
-            [
-              "Presenting the full fix as the plan",
-              "Haircut it and show a range, such as 60% of the midpoint."
-            ],
-            [
-              "Waiting for the interviewer to give you data",
-              "Ask for it. You drive the case."
-            ],
-            [
-              "Forgetting what could go wrong",
-              "Name attrition, fee rules and rates, and say how you will test."
-            ]
-          ]
         }
       ],
       "table": {
@@ -1735,39 +1636,6 @@ DATA.cases = [
             [
               "Ramp",
               "The slow build-up to full volume, such as 40%, 80%, 100%"
-            ]
-          ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Stopping at market size",
-              "Go on to profit per order and payback. Size alone does not answer the question."
-            ],
-            [
-              "Ignoring cannibalization of store sales",
-              "Ask how many delivery orders replace a store trip. Here 20% cuts profit from $9.50 to $5.00."
-            ],
-            [
-              "Not stating what would make you say no",
-              "Name your tests: share near 10%, delivery cost at or below $11, cannibalization at or below about 13%."
-            ],
-            [
-              "Using full volume from day one",
-              "Show a ramp. 2.7 years at full run-rate becomes 3.5 years with a ramp."
-            ],
-            [
-              "Hiding the math",
-              "Say each step out loud, with units, and check the result makes sense."
-            ],
-            [
-              "Waiting for the interviewer to give you data",
-              "Ask for it. You drive the case."
             ]
           ]
         }
@@ -2194,39 +2062,6 @@ DATA.cases = [
               "The plain difference between two percentages. 55% x 14% gives 7.7 points of total DAU"
             ]
           ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Brainstorming ten causes before looking at the data",
-              "Cut the data by platform, version and channel first. The data shows where to look."
-            ],
-            [
-              "Forgetting to check data quality first",
-              "Ask about logging and definition changes first. Here both are clean."
-            ],
-            [
-              "Not computing that Android explains the whole drop",
-              "Say 0.55 x 14% = 7.7 points, out loud."
-            ],
-            [
-              "Stopping at the cause",
-              "Size the cost ($77K a day) and say how fast you must act."
-            ],
-            [
-              "Giving a fix with no prevention",
-              "Add staged rollouts and push alerts so it does not happen again."
-            ],
-            [
-              "Waiting for the interviewer to give you data",
-              "Ask for it. You drive the case."
-            ]
-          ]
         }
       ],
       "table": {
@@ -2427,15 +2262,9 @@ DATA.cases = [
           "I recommend we fix Standard first and win back Premium in parallel. Two reasons: each $10M of Premium earns $3M against under $2M for Standard, and the Standard fix is fast and the largest. The risks are customer pushback on surcharges and steel rising again, so I would stage it and track each fix monthly. As an alternative, if imports keep squeezing Standard, I would shrink it and put capacity into Premium."
         ]
       ],
-      "exampleChart": "flowchart TD\nC[\"C: Clarify\"]\nC --> C1[\"Company<br/>Pump maker<br/>Sales flat at $400M\"]\nC --> C2[\"Numbers<br/>Profit fell<br/>$40M to $28M\"]\nC --> C3[\"Decision<br/>Why did it fall?<br/>How do we fix it?\"]\nC1 --> L\nC2 --> L\nC3 --> L\nL[\"L: Lay out\"]\nL --> L1[\"1 Where it went<br/>Where did the<br/>$12M go?\"]\nL --> L2[\"2 Win it back<br/>What can win<br/>it back?\"]\nL --> L3[\"3 Reality<br/>How much will we<br/>really get?\"]\nL1 --> E\nL2 --> E\nL3 --> E\nE[\"E: Evaluate<br/>Split the drop by product line\"]\nE --> E1[\"Where it went<br/>Premium volume and mix: -$4M<br/>Standard margin 20% to 16.7%: -$8M<br/>Total -$12M\"]\nE --> E2[\"Fixes<br/>Standard margin to 19%: +$5.6M<br/>Win back $20M Premium: +$6.0M<br/>Fixed cost 5%: +$3.0M = $14.6M\"]\nE --> E3[\"Reality check<br/>Expect 70% = $10.2M<br/>Profit about $38.2M<br/>Costs $6M one time\"]\nE1 --> A\nE2 --> A\nE3 --> A\nA[\"A: Assess<br/>Two thirds is Standard margin<br/>Fixes pay back in 7 months<br/>$40M needs 82% of the plan\"]\nA --> R[\"R: Recommend<br/>Fix Standard price and steel cost, win back Premium.<br/>Go in stages and track each fix every month\"]\n\nclassDef c1 fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#000;\nclassDef c2 fill:#E8F5E9,stroke:#43A047,stroke-width:2px,color:#000;\nclassDef c3 fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#000;\nclassDef c4 fill:#EDE7F6,stroke:#5E35B1,stroke-width:2px,color:#000;\nclassDef c5 fill:#F1F8E9,stroke:#7CB342,stroke-width:2px,color:#000;\nclass C,C1,C2,C3 c1;\nclass L,L1,L2,L3 c2;\nclass E,E1,E2,E3 c3;\nclass A c4;\nclass R c5;",
-      "exampleCharts": [
-        {
-          "id": "numbers",
-          "title": "The numbers in one chart",
-          "note": "Read top to bottom. Each box is one step of the math; the bold number is the result.",
-          "code": "flowchart TD\nA[\"1 Start<br/>Profit fell $40M to $28M<br/>= <b>$12M lost</b>\"]\nA --> B[\"2 Premium<br/>Sales $200M to $160M<br/>-$40M x 30%<br/>= <b>-$12M</b>\"]\nA --> C[\"3 Standard sales<br/>$200M to $240M<br/>+$40M x 20%<br/>= <b>+$8M</b>\"]\nB --> M[\"4 Mix effect<br/>-$12M + $8M<br/>= <b>-$4M</b>\"]\nC --> M\nM --> D[\"5 Standard margin<br/>$40M / $240M = 16.7%, was 20%<br/>$240M x -3.3%<br/>= <b>-$8M</b>\"]\nD --> T[\"6 Check<br/>-$4M + -$8M<br/>= <b>-$12M</b>\"]\nT --> F[\"7 Three fixes\"]\nF --> F1[\"Standard to 19%<br/>$240M x 19% = $45.6M<br/>$45.6M - $40M<br/>= <b>+$5.6M</b>\"]\nF --> F2[\"Win back Premium<br/>$20M x 30%<br/>= <b>+$6.0M</b>\"]\nF --> F3[\"Fixed costs<br/>$60M x 5%<br/>= <b>+$3.0M</b>\"]\nF1 --> G\nF2 --> G\nF3 --> G\nG[\"8 Plan total $14.6M<br/>x 70% we get = <b>$10.2M</b><br/>$28M + $10.2M<br/>= <b>$38.2M</b>\"]\nG --> H1[\"Break-even for $40M<br/>$12M / $14.6M<br/>= <b>82% of plan</b>\"]\nG --> H2[\"Payback of $6M cost<br/>$6M / $10.2M<br/>= <b>7 months</b>\"]\nG --> H3[\"If steel rises 8% again<br/>8% x $100M = <b>-$8.0M</b><br/>Profit falls to <b>$30.2M</b>\"]\nclassDef n1 fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#000;\nclassDef n2 fill:#E8F5E9,stroke:#43A047,stroke-width:2px,color:#000;\nclassDef n3 fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#000;\nclassDef n4 fill:#EDE7F6,stroke:#5E35B1,stroke-width:2px,color:#000;\nclassDef n5 fill:#FFFDE7,stroke:#F9A825,stroke-width:2px,color:#000;\nclassDef n6 fill:#FFEBEE,stroke:#E53935,stroke-width:2px,color:#000;\nclass A,B,C,M n1;\nclass D,T n2;\nclass F n3;\nclass F1,F2,F3 n5;\nclass G n4;\nclass H1,H2,H3 n6;"
-        }
-      ],
+      "exampleChart": "flowchart TD\n    A[\"Case prompt: profit fell $40M → $28M, revenue flat\"]:::gray\n    A --> S1[\"Step 1: WHAT is causing the decline?\"]:::purple\n\n    S1 --> R1[\"Revenue: $400M → $400M<br/>flat in total\"]:::blue\n    S1 --> C1[\"Costs: $360M → $372M<br/>up $12M, so profit is down $12M\"]:::coral\n\n    R1 --> R2[\"Split revenue by product line<br/>Premium −$40M, Standard +$40M\"]:::teal\n    R2 --> R3[\"Premium: −$40M × 30% margin<br/>= −$12M\"]:::teal\n    R3 --> R4[\"Standard: +$40M × 20% margin<br/>= +$8M\"]:::teal\n    R4 --> R5[\"Mix = −$12M + $8M = −$4M<br/>33% of the drop (4 ÷ 12)\"]:::amber\n\n    C1 --> C2[\"Split costs by type<br/>variable +$12M, fixed flat at $60M\"]:::coral\n    C2 --> C3[\"Standard margin: $40M ÷ $240M<br/>= 16.7%, was 20%\"]:::coral\n    C3 --> C4[\"Margin drop: 20% − 16.7%<br/>= 3.3 points\"]:::coral\n    C4 --> C5[\"Compression: $240M × 3.3%<br/>= −$8M, 67% of the drop (8 ÷ 12)\"]:::amber\n\n    R5 --> CHK[\"Check: −$4M + −$8M = −$12M<br/>matches the drop: $40M − $28M\"]:::amber\n    C5 --> CHK\n\n    CHK --> S2[\"Step 2: WHY is it happening? Check four areas\"]:::purple\n    S2 --> P1[\"Profitability<br/>Standard 20% → 16.7%\"]:::blue\n    S2 --> P2[\"Customers<br/>why $40M left Premium?\"]:::pink\n    S2 --> P3[\"Competitors<br/>rivals, price cuts?\"]:::purple\n    S2 --> P4[\"Market<br/>steel and input costs?\"]:::amber\n\n    P1 --> S3[\"Step 3: Ideas and recommendation\"]:::purple\n    P2 --> S3\n    P3 --> S3\n    P4 --> S3\n\n    S3 --> I1[\"Standard to 19%<br/>$240M × 19%: +$5.6M\"]:::blue\n    S3 --> I2[\"Win back Premium<br/>$20M × 30%: +$6.0M\"]:::blue\n    S3 --> I3[\"Fixed costs −5%<br/>$60M × 5%: +$3.0M\"]:::blue\n\n    I1 --> PLAN[\"Plan: $5.6M + $6.0M + $3.0M = $14.6M<br/>× 70% = $10.2M, so profit is $38.2M\"]:::amber\n    I2 --> PLAN\n    I3 --> PLAN\n\n    PLAN --> T1[\"Break-even for $40M<br/>$12M ÷ $14.6M = 82% of plan\"]:::coral\n    PLAN --> T2[\"Payback of $6M cost<br/>$6M ÷ $10.2M = about 7 months\"]:::coral\n    PLAN --> T3[\"If steel rises 8% again<br/>8% × $100M = −$8.0M → $30.2M\"]:::coral\n\n    T1 --> RISK[\"Other risks: lost customers, fixed costs over less volume\"]:::gray\n    T2 --> RISK\n    T3 --> RISK\n\n    classDef gray fill:#F1EFE8,stroke:#888780,color:#444441\n    classDef purple fill:#EEEDFE,stroke:#7F77DD,color:#3C3489\n    classDef blue fill:#E6F1FB,stroke:#378ADD,color:#0C447C\n    classDef teal fill:#E1F5EE,stroke:#1D9E75,color:#085041\n    classDef coral fill:#FAECE7,stroke:#D85A30,color:#712B13\n    classDef pink fill:#FBEAF0,stroke:#D4537E,color:#72243E\n    classDef amber fill:#FAEEDA,stroke:#BA7517,color:#633806",
+      "chartTitle": "Worked example: profit fell $40M to $28M",
+      "exampleCharts": [],
       "exampleTables": [
         {
           "title": "Step by step: what to do and why",
@@ -2654,39 +2483,6 @@ DATA.cases = [
             [
               "Payback",
               "Months it takes for the extra profit to repay the one-time cost"
-            ]
-          ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Blaming one thing like steel without sizing it",
-              "Split the $12M into mix and margin, and give each a dollar value."
-            ],
-            [
-              "Using one blended margin for the whole company",
-              "Each line has its own margin. Premium is 30% and Standard is 16.7%."
-            ],
-            [
-              "Presenting 100% of the plan as the result",
-              "Always haircut, for example to 70%, and show a range."
-            ],
-            [
-              "Waiting for the interviewer to give you data",
-              "Ask for it. You drive the case."
-            ],
-            [
-              "Hiding the math",
-              "Say each step out loud, with units, and check that the parts add up to $12M."
-            ],
-            [
-              "Forgetting to say assumptions",
-              "Say 'I will assume...' and invite correction."
             ]
           ]
         }
@@ -3119,39 +2915,6 @@ DATA.cases = [
               "The highest price at which you still do the deal"
             ]
           ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Paying the ask because the deal sounds strategic",
-              "Compute the value first, then compare it with the price."
-            ],
-            [
-              "Counting 100% of the deal benefits",
-              "Haircut them, for example to 50%, and subtract the cost to get them."
-            ],
-            [
-              "Forgetting integration cost",
-              "Subtract the $8M cost before you decide what the benefits are worth."
-            ],
-            [
-              "Waiting for the interviewer to give you data",
-              "Ask for it. You drive the case."
-            ],
-            [
-              "Hiding the math",
-              "Say each step out loud, with units, and say which numbers are assumptions."
-            ],
-            [
-              "Giving only one price",
-              "Give a walk-away price, an opening offer and a different structure such as an earn-out."
-            ]
-          ]
         }
       ],
       "table": {
@@ -3575,39 +3338,6 @@ DATA.cases = [
             [
               "Guardrail metric",
               "A number you watch to make sure a change does no harm"
-            ]
-          ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Using one average cost per call",
-              "Calls have three different costs: $8, $15 and $30. Size each pool."
-            ],
-            [
-              "Cutting cost without protecting service",
-              "Name a guardrail, such as satisfaction, and say when you would pause."
-            ],
-            [
-              "Assuming 100% of customers use the app",
-              "Haircut it and show what happens at 30%."
-            ],
-            [
-              "Waiting for the interviewer to give you data",
-              "Ask for it. You drive the case."
-            ],
-            [
-              "Hiding the math",
-              "Say each step out loud, with units, and check the total against the $19.56M target."
-            ],
-            [
-              "Forgetting to say assumptions",
-              "Say 'I will assume...' and invite correction."
             ]
           ]
         }
@@ -4040,39 +3770,6 @@ DATA.cases = [
               "A number you watch to make sure a change does no harm"
             ]
           ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Comparing users with non-users",
-              "Use the random holdout, because users chose the feature."
-            ],
-            [
-              "Using the $1,600 gap as the benefit",
-              "Use the $45 lift, which is $180 per user."
-            ],
-            [
-              "Assuming new users act like today's users",
-              "Haircut it, for example to 50%, and test it first."
-            ],
-            [
-              "Waiting for the interviewer to give you data",
-              "Ask for it, and ask if there is a random test group."
-            ],
-            [
-              "Hiding the math",
-              "Say each step out loud, with units, and check payback against the 18-month bar."
-            ],
-            [
-              "Forgetting the risks and guardrails",
-              "Name complaints, late payments and opt-outs, and say when you would stop."
-            ]
-          ]
         }
       ],
       "table": {
@@ -4495,39 +4192,6 @@ DATA.cases = [
             [
               "Holdout group",
               "A group that does not get the change, so we can see what the change really did"
-            ]
-          ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Saying 'the product is failing' without splitting the data",
-              "Split the funnel by channel, segment and card age before you decide the cause."
-            ],
-            [
-              "Using the blended rate only",
-              "Look at each channel. Old channels are still at 70%."
-            ],
-            [
-              "Counting cost per application",
-              "Count cost per activated card: $250 on the new channel, not $30."
-            ],
-            [
-              "Waiting for the interviewer to give you data",
-              "Ask for it. You drive the case."
-            ],
-            [
-              "Hiding the math",
-              "Say each step out loud, with units, and check the result makes sense."
-            ],
-            [
-              "Ending without a decision",
-              "Give the answer first, then two reasons, risks and an alternative."
             ]
           ]
         }
@@ -4964,39 +4628,6 @@ DATA.cases = [
               "A small test in a few places before we scale"
             ]
           ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Stopping at the market size",
-              "Market size is only step one. Also check right to win, margin and risks."
-            ],
-            [
-              "Using total spend, not what we can reach",
-              "Only 30% can be paid online, and we win a small share."
-            ],
-            [
-              "Forgetting that volume is not profit",
-              "Profit is 0.8% minus 0.1% of volume, minus running cost."
-            ],
-            [
-              "Ignoring cannibalization",
-              "Ask how much of the volume is already on our cards."
-            ],
-            [
-              "Waiting for the interviewer to give you data",
-              "Ask for it. You drive the case."
-            ],
-            [
-              "Ending without a decision",
-              "Give the answer first, then two reasons, risks and an alternative."
-            ]
-          ]
         }
       ],
       "table": {
@@ -5424,39 +5055,6 @@ DATA.cases = [
             [
               "Checkpoint",
               "A date to decide keep, fix or stop. Here month 9"
-            ]
-          ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Blaming the product at once",
-              "First check whether the plan was realistic."
-            ],
-            [
-              "Looking at one blended number",
-              "Walk the funnel and find the step with the biggest gap."
-            ],
-            [
-              "Counting accounts only",
-              "Also look at balances. A $2K gap in balance is worth $6.0M a year."
-            ],
-            [
-              "Counting all deposits as new money",
-              "Check how much came from our own other accounts."
-            ],
-            [
-              "Waiting for the interviewer to give you data",
-              "Ask for it. You drive the case."
-            ],
-            [
-              "Ending without a decision",
-              "Give the answer first, then two reasons, risks and an alternative."
             ]
           ]
         }
@@ -5893,39 +5491,6 @@ DATA.cases = [
               "Checking the numbers under a bad case, such as losses doubling"
             ]
           ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Forgetting credit losses",
-              "Always take losses off the interest income. Here they are $500 of $1,100."
-            ],
-            [
-              "Using the limit as the balance",
-              "Customers use only part of the limit. Use $10K, not $25K."
-            ],
-            [
-              "Ignoring fixed cost",
-              "Subtract the $5M before you judge profit and payback."
-            ],
-            [
-              "Only showing the good case",
-              "Run a bad case. At 10% losses we lose $5.6M a year."
-            ],
-            [
-              "Waiting for the interviewer to give you data",
-              "Ask for it. You drive the case."
-            ],
-            [
-              "Ending without a decision",
-              "Give the answer first, then two reasons, risks and an alternative."
-            ]
-          ]
         }
       ],
       "table": {
@@ -6355,39 +5920,6 @@ DATA.cases = [
               "The part of the interested group that picks our card"
             ]
           ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Trusting the survey as demand",
-              "Only a fraction of interested people act. Use 20% x 40% = 8%, and test with real sign-ups."
-            ],
-            [
-              "Using revenue and ignoring costs",
-              "Show profit per card: revenue $600 minus cost $400 is $200."
-            ],
-            [
-              "Skipping the up-front cost",
-              "Include build and sign-up bonus. That is $22M, not just the $4M build."
-            ],
-            [
-              "Waiting for the interviewer to give you data",
-              "Ask for it. You drive the case."
-            ],
-            [
-              "Hiding the math",
-              "Say each step out loud, with units, and check the result makes sense."
-            ],
-            [
-              "Forgetting to say assumptions",
-              "Say 'I will assume...' and invite correction."
-            ]
-          ]
         }
       ],
       "table": {
@@ -6810,39 +6342,6 @@ DATA.cases = [
             [
               "Payback",
               "The time it takes for net value to repay the build cost"
-            ]
-          ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Defining working as sign-ups only",
-              "Use a ladder: try it, come back, helps the customer, helps the bank, no harm."
-            ],
-            [
-              "Comparing adopters with non-adopters",
-              "Use the holdout group, because keen customers choose the feature."
-            ],
-            [
-              "Ignoring the cost",
-              "Net the $2M running cost from the $8.2M value."
-            ],
-            [
-              "Waiting for the interviewer to give you data",
-              "Ask for it. You drive the case."
-            ],
-            [
-              "Hiding the math",
-              "Say each step out loud, with units, and check the result makes sense."
-            ],
-            [
-              "Forgetting to say assumptions",
-              "Say 'I will assume...' and invite correction."
             ]
           ]
         }
@@ -7269,39 +6768,6 @@ DATA.cases = [
               "The level where net value reaches zero"
             ]
           ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Killing it because complaints went up",
-              "Price the complaints and compare with the $6M fraud saving."
-            ],
-            [
-              "Counting all complaints as one group",
-              "Split them: fraud complaints fell, other types rose."
-            ],
-            [
-              "Using before and after only",
-              "Use the holdout group, because seasons and other changes can move complaints."
-            ],
-            [
-              "Waiting for the interviewer to give you data",
-              "Ask for it. You drive the case."
-            ],
-            [
-              "Hiding the math",
-              "Say each step out loud, with units, and check the result makes sense."
-            ],
-            [
-              "Forgetting to say assumptions",
-              "Say 'I will assume...' and invite correction."
-            ]
-          ]
         }
       ],
       "table": {
@@ -7724,39 +7190,6 @@ DATA.cases = [
             [
               "Conversion",
               "The share of signups that become funded loans. 50% plan, 40% actual"
-            ]
-          ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Saying the gap is just timing",
-              "Check it first. Here loans fund in 12 days, as planned."
-            ],
-            [
-              "Looking at revenue as one number",
-              "Break it into loans, size, margin and fee."
-            ],
-            [
-              "Blaming the market",
-              "Look at what we did: promos, waivers and a funnel that leaks."
-            ],
-            [
-              "Waiting for the interviewer to give you data",
-              "Ask for it. You drive the case."
-            ],
-            [
-              "Hiding the math",
-              "Say each step out loud, with units, and check the pieces add up to $2.9M."
-            ],
-            [
-              "Forgetting to say assumptions",
-              "Say 'I will assume...' and invite correction."
             ]
           ]
         }
@@ -8183,39 +7616,6 @@ DATA.cases = [
               "A small test before a full launch"
             ]
           ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Picking the biggest number",
-              "The card wins on plan profit ($27M vs $21M). Always compare after risk, too."
-            ],
-            [
-              "Ignoring the chance of success",
-              "Use probabilities and a miss case, then show the expected value."
-            ],
-            [
-              "Waiting for the interviewer to give you data",
-              "Ask for it. You drive the case."
-            ],
-            [
-              "Hiding the math",
-              "Say each step out loud, with units, and check the result makes sense."
-            ],
-            [
-              "Forgetting to say assumptions",
-              "Say 'I will assume...' and invite correction."
-            ],
-            [
-              "No alternative or next step",
-              "Say what would flip your answer and what you would test first."
-            ]
-          ]
         }
       ],
       "table": {
@@ -8634,39 +8034,6 @@ DATA.cases = [
             [
               "Guardrail",
               "A limit that triggers action when crossed, such as 50% switchers"
-            ]
-          ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Calling all growth good",
-              "Reported growth is $45M but the net gain is $18M. Count what we lose."
-            ],
-            [
-              "Calling cannibalization always bad",
-              "Some switchers were leaving anyway. Cannibalizing ourselves beats losing them to a rival."
-            ],
-            [
-              "Forgetting the value difference",
-              "The old card earns $300 and the new one $150. A switcher costs us $150."
-            ],
-            [
-              "Waiting for the interviewer to give you data",
-              "Ask for it. You drive the case."
-            ],
-            [
-              "Hiding the math",
-              "Say each step out loud, with units, and check the result makes sense."
-            ],
-            [
-              "Forgetting to say assumptions",
-              "Say 'I will assume...' and invite correction."
             ]
           ]
         }
@@ -9089,39 +8456,6 @@ DATA.cases = [
               "A rule to stop the feature fast if risk goes too high"
             ]
           ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Counting only the extra acceptances",
-              "Instant for all lifts accounts from 55K to 70K but the profit is flat. Count losses, too."
-            ],
-            [
-              "Treating all applicants the same",
-              "Split by risk. Low-risk gets instant, the rest get an extra check and a smaller limit."
-            ],
-            [
-              "Forgetting fairness and rules",
-              "Say you will test across groups and involve compliance."
-            ],
-            [
-              "Waiting for the interviewer to give you data",
-              "Ask for it. You drive the case."
-            ],
-            [
-              "Hiding the math",
-              "Say each step out loud, with units, and check the result makes sense."
-            ],
-            [
-              "Launching to everyone at once",
-              "Pilot on a small share with a control group and a kill switch."
-            ]
-          ]
         }
       ],
       "table": {
@@ -9521,39 +8855,6 @@ DATA.cases = [
               "A small real test before a full launch"
             ]
           ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Seeing only risk",
-              "Many customers are reliable and under-served; the opportunity is real."
-            ],
-            [
-              "Making profit from penalty fees",
-              "It creates harm and reputation risk; design a fee-light product."
-            ],
-            [
-              "Waiting for the interviewer to give you data",
-              "Ask for it. You drive the case."
-            ],
-            [
-              "Hiding the math",
-              "Say each step out loud, with units, and check the result makes sense."
-            ],
-            [
-              "Forgetting to say assumptions",
-              "Say 'I will assume...' and invite correction."
-            ],
-            [
-              "Leaving compliance to the end",
-              "Raise it at the start."
-            ]
-          ]
         }
       ],
       "table": {
@@ -9729,15 +9030,8 @@ DATA.cases = [
           "I'd keep the wider cutoff, since a new subprime account nets about $78 after losses, but add a trigger: if subprime delinquency passes 11%, tighten. Next step: pull the approval-cutoff change log by Friday."
         ]
       ],
-      "exampleChart": "flowchart TD\nC[\"C: Clarify\"]\nC --> C1[\"Define it<br/>30+ days late?<br/>% of accounts\"]\nC --> C2[\"Size it<br/>4.0% to 4.6%<br/>+0.6 points\"]\nC --> C3[\"Compare fairly<br/>Same months on book<br/>Same cohort size\"]\nC1 --> L\nC2 --> L\nC3 --> L\nL[\"L: Lay out\"]\nL --> L1[\"Who we booked<br/>Mix of credit<br/>scores, channels\"]\nL --> L2[\"How we booked<br/>Approval cutoff,<br/>limits, pricing\"]\nL --> L3[\"Outside and data<br/>Economy, collections,<br/>reporting errors\"]\nL1 --> E\nL2 --> E\nL3 --> E\nE[\"E: Evaluate<br/>Rule out data, then split by segment\"]\nE --> E1[\"Data check<br/>Same definition<br/>Same months on book\"]\nE --> E2[\"Split by score<br/>Prime, near-prime,<br/>subprime\"]\nE --> E3[\"Mix vs rate<br/>How much is who<br/>vs how they behave\"]\nE1 --> A\nE2 --> A\nE3 --> A\nA[\"A: Assess\"]\nA --> A1[\"Mix effect<br/>Subprime share<br/>10% to 20%<br/>+0.8 points\"]\nA --> A2[\"Rate effect<br/>Within each group<br/>flat or better<br/>-0.2 points\"]\nA --> A3[\"Money<br/>+600 accounts x $2,000<br/>x 40% = $480K<br/>extra loss\"]\nA1 --> R\nA2 --> R\nA3 --> R\nR[\"R: Recommend<br/>Not a credit-quality collapse: a mix shift<br/>Keep the wider cutoff but watch it<br/>Net +$78 per new subprime account<br/>Trigger: subprime above 11% means tighten\"]\nP1[\"Test 1: subprime rate 11%<br/>Total 5.0% = +25%<br/>Tighten cutoff\"]\nP2[\"Test 2: cutoff back to 640<br/>Mix returns, total 4.0%<br/>Lose 10K accounts\"]\nP3[\"Test 3: only 3 months on book<br/>Compare to old cohort at 3 months<br/>Otherwise too early\"]\nR --> P1\nR --> P2\nR --> P3\nclassDef c1 fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#000;\nclassDef c2 fill:#E8F5E9,stroke:#43A047,stroke-width:2px,color:#000;\nclassDef c3 fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#000;\nclassDef c4 fill:#EDE7F6,stroke:#5E35B1,stroke-width:2px,color:#000;\nclassDef c5 fill:#F1F8E9,stroke:#7CB342,stroke-width:2px,color:#000;\nclassDef c6 fill:#FFFDE7,stroke:#F9A825,stroke-width:2px,color:#000;\nclassDef c7 fill:#FFEBEE,stroke:#E53935,stroke-width:2px,color:#000;\nclass C,C1,C2,C3 c1;\nclass L,L1,L2,L3 c2;\nclass E c3;\nclass E1,E2,E3 c6;\nclass A,A1,A2,A3 c4;\nclass R c5;\nclass P1,P2,P3 c7;",
-      "exampleCharts": [
-        {
-          "id": "numbers",
-          "title": "The numbers in one chart",
-          "note": "Read top to bottom. Each box is one step of the math; the bold number is the result.",
-          "code": "flowchart TD\nS[\"1 Late accounts<br/>Old: 4,000 of 100K = 4.0%<br/>New: 4,600 of 100K = 4.6%<br/>Change: +15%\"]\nS --> M[\"2 Mix effect<br/>New mix at old rates<br/>1,000 + 1,800 + 2,000 = 4,800<br/>= 4.8%, so <b>+0.8 points</b>\"]\nM --> R[\"3 Rate effect<br/>4,600 - 4,800 = -200<br/>= <b>-0.2 points</b>\"]\nR --> K[\"4 Check<br/>+0.8 - 0.2 = <b>+0.6 points</b><br/>Matches 4.0% to 4.6%\"]\nK --> D[\"5 Money<br/>600 extra late x $2,000 x 40% = <b>$480K</b> loss<br/>Net per new subprime account +$78\"]\nclassDef c1 fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#000;\nclassDef c2 fill:#E8F5E9,stroke:#43A047,stroke-width:2px,color:#000;\nclassDef c3 fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#000;\nclassDef c4 fill:#EDE7F6,stroke:#5E35B1,stroke-width:2px,color:#000;\nclassDef c5 fill:#F1F8E9,stroke:#7CB342,stroke-width:2px,color:#000;\nclass S c1;\nclass M c2;\nclass R c3;\nclass K c4;\nclass D c5;"
-        }
-      ],
+      "exampleChart": "flowchart TD\n    A[\"Case prompt: delinquency rose 15% in the latest cohort\"]:::gray\n    A --> S1[\"Step 1: WHAT is causing the rise?\"]:::purple\n    S1 --> B1[\"Size it<br/>4,000 → 4,600 of 100K accounts<br/>4.0% → 4.6% = +0.6 points\"]:::blue\n    S1 --> B2[\"Split by credit score band<br/>Subprime share 10% → 20%<br/>prime and near-prime flat\"]:::coral\n    B1 --> D1[\"Mix effect<br/>New mix at old rates = 4,800<br/>= 4.8%, so +0.8 points\"]:::teal\n    B2 --> D2[\"Rate effect<br/>4,600 − 4,800 = −200<br/>= −0.2 points\"]:::teal\n    D1 --> CHK[\"Check: +0.8 − 0.2 = +0.6 points<br/>matches 4.0% → 4.6%\"]:::amber\n    D2 --> CHK\n    CHK --> S2[\"Step 2: WHY is it happening? Check four areas\"]:::purple\n    S2 --> P1[\"Who we booked<br/>more subprime<br/>in the mix\"]:::blue\n    S2 --> P2[\"How we booked<br/>approval cutoff,<br/>limits, pricing\"]:::coral\n    S2 --> P3[\"Outside causes<br/>economy,<br/>collections\"]:::pink\n    S2 --> P4[\"Data<br/>same definition,<br/>same months on book\"]:::amber\n    S3[\"Step 3: Ideas and recommendation\"]:::purple\n    P1 --> S3\n    P2 --> S3\n    P3 --> S3\n    P4 --> S3\n    S3 --> I1[\"Keep the wider cutoff<br/>net +$78 per new subprime account\"]:::blue\n    S3 --> I2[\"Add a trigger<br/>subprime delinquency above 11%, tighten\"]:::blue\n    S3 --> I3[\"Pull the cutoff change log<br/>compare at equal months on book\"]:::blue\n    PLAN[\"Plan: it is a mix shift, not worse behavior<br/>600 extra late × $2,000 × 40% = $480K loss<br/>Keep the cutoff, watch the trigger\"]:::amber\n    I1 --> PLAN\n    I2 --> PLAN\n    I3 --> PLAN\n    PLAN --> T1[\"If subprime rate hits 11%<br/>total 5.0%, +25%, tighten\"]:::coral\n    PLAN --> T2[\"If cutoff goes back to 640<br/>total back to 4.0%, lose 10K accounts\"]:::coral\n    PLAN --> T3[\"If only 3 months on book<br/>compare to old cohort at 3 months\"]:::coral\n    RISK[\"Other risks: losses still maturing, small cohort noise\"]:::gray\n    T1 --> RISK\n    T2 --> RISK\n    T3 --> RISK\n    classDef gray fill:#F1EFE8,stroke:#888780,color:#444441\n    classDef purple fill:#EEEDFE,stroke:#7F77DD,color:#3C3489\n    classDef blue fill:#E6F1FB,stroke:#378ADD,color:#0C447C\n    classDef teal fill:#E1F5EE,stroke:#1D9E75,color:#085041\n    classDef coral fill:#FAECE7,stroke:#D85A30,color:#712B13\n    classDef pink fill:#FBEAF0,stroke:#D4537E,color:#72243E\n    classDef amber fill:#FAEEDA,stroke:#BA7517,color:#633806\n",
+      "exampleCharts": [],
       "exampleTables": [
         {
           "title": "Step by step: what to do and why",
@@ -9953,39 +9247,6 @@ DATA.cases = [
               "The lender gives up collecting and books a loss"
             ]
           ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Calling it worse customers from the total alone",
-              "Split by credit score band first"
-            ],
-            [
-              "Comparing cohorts at different months on book",
-              "Compare at the same age"
-            ],
-            [
-              "Saying tighten credit right away",
-              "Check that the extra accounts still make money"
-            ],
-            [
-              "Mixing up relative and points",
-              "Say both: +15% and +0.6 points"
-            ],
-            [
-              "Skipping the money",
-              "Convert to dollars of loss and revenue"
-            ],
-            [
-              "No trigger or next step",
-              "Set a number that changes the decision, and a date"
-            ]
-          ]
         }
       ],
       "table": {
@@ -10022,7 +9283,8 @@ DATA.cases = [
             "Tighten if subprime delinquency passes 11%"
           ]
         ]
-      }
+      },
+      "chartTitle": "Worked answer: 3 steps"
     },
     "followups": [
       {
@@ -10159,15 +9421,8 @@ DATA.cases = [
           "I'd fix this shop first and not open a second one yet. Run rate profit goes to about $37K, above the goal, and I keep $6K in reserve. A second shop needs about $90K. Open one only after two quarters at $34K. Next step: pull sales by hour this week to choose which hours to cut."
         ]
       ],
-      "exampleChart": "flowchart TD\nC[\"C: Clarify\"]\nC --> C1[\"Goal<br/>Profit $20K to $34K<br/>= +$14K in 12 months\"]\nC --> C2[\"Budget<br/>$10K to spend<br/>One shop today\"]\nC --> C3[\"Question<br/>Open a second shop<br/>or fix this one?\"]\nC1 --> L\nC2 --> L\nC3 --> L\nL[\"L: Lay out\"]\nL --> L1[\"Revenue<br/>Customers x<br/>average ticket\"]\nL --> L2[\"Costs<br/>Ingredients, labor,<br/>rent, other\"]\nL --> L3[\"Options<br/>Fix shop 1,<br/>or open shop 2\"]\nL1 --> E\nL2 --> E\nL3 --> E\nE[\"E: Evaluate<br/>Find where the $14K went\"]\nE --> E1[\"Profit bridge<br/>Revenue -$18K<br/>Costs -$4K<br/>= <b>-$14K</b>\"]\nE --> E2[\"Revenue driver<br/>Customers 150 to 140 a day<br/>-6.7%, ticket flat at $5\"]\nE --> E3[\"Cost driver<br/>Labor did not flex<br/>$110K to $111K\"]\nE1 --> A\nE2 --> A\nE3 --> A\nA[\"A: Assess\"]\nA --> A1[\"Loyalty card<br/>+5 customers a day<br/>x 60% sure = <b>$3.8K</b>\"]\nA --> A2[\"Add-on upsell<br/>+$0.25 per ticket<br/>x 70% sure = <b>$6.2K</b>\"]\nA --> A3[\"Smarter schedule<br/>10 fewer slow hours a week<br/>x 90% sure = <b>$7.0K</b>\"]\nA1 --> R\nA2 --> R\nA3 --> R\nR[\"R: Recommend<br/>Fix shop 1 first. Do all three: $17.0K a year for $4K<br/>Run rate $37K, above the $34K goal. Keep $6K in reserve<br/>No second shop yet: it needs about $90K<br/>Gate: $34K profit for two quarters\"]\nP1[\"Test 1: loyalty adds only 2 a day<br/>Total $14.7K<br/>Still reaches the goal\"]\nP2[\"Test 2: upsell fails<br/>Total $10.8K, short $3.2K<br/>Cut more slow hours\"]\nP3[\"Test 3: owner wants shop 2<br/>$90K vs $10K<br/>Payback 4.5 years now\"]\nR --> P1\nR --> P2\nR --> P3\nclassDef c1 fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#000;\nclassDef c2 fill:#E8F5E9,stroke:#43A047,stroke-width:2px,color:#000;\nclassDef c3 fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#000;\nclassDef c4 fill:#EDE7F6,stroke:#5E35B1,stroke-width:2px,color:#000;\nclassDef c5 fill:#F1F8E9,stroke:#7CB342,stroke-width:2px,color:#000;\nclassDef c6 fill:#FFFDE7,stroke:#F9A825,stroke-width:2px,color:#000;\nclassDef c7 fill:#FFEBEE,stroke:#E53935,stroke-width:2px,color:#000;\nclass C,C1,C2,C3 c1;\nclass L,L1,L2,L3 c2;\nclass E c3;\nclass E1,E2,E3 c6;\nclass A,A1,A2,A3 c4;\nclass R c5;\nclass P1,P2,P3 c7;",
-      "exampleCharts": [
-        {
-          "id": "numbers",
-          "title": "The numbers in one chart",
-          "note": "Read top to bottom. Each box is one step of the math; the bold number is the result.",
-          "code": "flowchart TD\nS[\"1 Profit bridge<br/>Revenue $270K to $252K = -$18K<br/>Costs $236K to $232K = -$4K<br/>Profit $34K to $20K = <b>-$14K</b>\"]\nS --> M[\"2 Three fixes a year<br/>Loyalty $3,780<br/>Upsell $6,174<br/>Schedule $7,020\"]\nM --> R[\"3 Total<br/>3,780 + 6,174 + 7,020<br/>= <b>$16,974</b> for $4,000\"]\nR --> K[\"4 Run rate profit<br/>$20,000 + $16,974<br/>= <b>$36,974</b>, above $34K\"]\nK --> D[\"5 First year<br/>$36,974 - $4,000 = $32,974<br/>About $1K short. $6K kept in reserve\"]\nclassDef c1 fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#000;\nclassDef c2 fill:#E8F5E9,stroke:#43A047,stroke-width:2px,color:#000;\nclassDef c3 fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#000;\nclassDef c4 fill:#EDE7F6,stroke:#5E35B1,stroke-width:2px,color:#000;\nclassDef c5 fill:#F1F8E9,stroke:#7CB342,stroke-width:2px,color:#000;\nclass S c1;\nclass M c2;\nclass R c3;\nclass K c4;\nclass D c5;"
-        }
-      ],
+      "exampleChart": "flowchart TD\n    A[\"Case prompt: coffee shop profit fell $34K → $20K, goal $34K, $10K to spend\"]:::gray\n    A --> S1[\"Step 1: WHAT is causing the decline?\"]:::purple\n    S1 --> B1[\"Revenue: $270K → $252K<br/>down $18K<br/>140 customers a day × $5\"]:::blue\n    S1 --> B2[\"Costs: $236K → $232K<br/>down only $4K<br/>labor did not flex ($110K → $111K)\"]:::coral\n    B1 --> D1[\"Customers: 150 → 140 a day<br/>−6.7%, ticket flat at $5<br/>150 × $5 × 360 days = $270K\"]:::teal\n    B2 --> D2[\"Costs fell less than revenue<br/>−$18K − (−$4K)<br/>= −$14K profit\"]:::teal\n    D1 --> CHK[\"Check: $34K − $14K = $20K<br/>matches the drop\"]:::amber\n    D2 --> CHK\n    CHK --> S2[\"Step 2: WHY is it happening? Check four areas\"]:::purple\n    S2 --> P1[\"Customers<br/>10 fewer a day,<br/>why?\"]:::blue\n    S2 --> P2[\"Ticket<br/>flat at $5,<br/>no upsell\"]:::pink\n    S2 --> P3[\"Labor and costs<br/>staffed for<br/>150 a day\"]:::coral\n    S2 --> P4[\"Competition<br/>new rival or<br/>area change?\"]:::amber\n    S3[\"Step 3: Ideas and recommendation\"]:::purple\n    P1 --> S3\n    P2 --> S3\n    P3 --> S3\n    P4 --> S3\n    S3 --> I1[\"Loyalty card<br/>+5 a day × 60% sure: $3.8K\"]:::blue\n    S3 --> I2[\"Add-on upsell<br/>+$0.25 a ticket × 70% sure: $6.2K\"]:::blue\n    S3 --> I3[\"Smarter schedule<br/>10 fewer slow hours × 90% sure: $7.0K\"]:::blue\n    PLAN[\"Plan: $3.8K + $6.2K + $7.0K = $17.0K a year<br/>cost $4K, run rate profit $37K, above $34K<br/>Fix shop 1 first, no second shop yet\"]:::amber\n    I1 --> PLAN\n    I2 --> PLAN\n    I3 --> PLAN\n    PLAN --> T1[\"If loyalty adds only 2 a day<br/>total $14.7K, still reaches the goal\"]:::coral\n    PLAN --> T2[\"If upsell fails<br/>total $10.8K, short by $3.2K\"]:::coral\n    PLAN --> T3[\"If owner wants shop 2<br/>$90K vs $10K, payback 4.5 years now\"]:::coral\n    RISK[\"Other risks: quality of service if hours are cut, seasonality\"]:::gray\n    T1 --> RISK\n    T2 --> RISK\n    T3 --> RISK\n    classDef gray fill:#F1EFE8,stroke:#888780,color:#444441\n    classDef purple fill:#EEEDFE,stroke:#7F77DD,color:#3C3489\n    classDef blue fill:#E6F1FB,stroke:#378ADD,color:#0C447C\n    classDef teal fill:#E1F5EE,stroke:#1D9E75,color:#085041\n    classDef coral fill:#FAECE7,stroke:#D85A30,color:#712B13\n    classDef pink fill:#FBEAF0,stroke:#D4537E,color:#72243E\n    classDef amber fill:#FAEEDA,stroke:#BA7517,color:#633806\n",
+      "exampleCharts": [],
       "exampleTables": [
         {
           "title": "Step by step: what to do and why",
@@ -10395,39 +9650,6 @@ DATA.cases = [
               "Getting a customer to add something to the order"
             ]
           ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Jumping to a second shop",
-              "Fix why shop 1 lost profit first"
-            ],
-            [
-              "Not splitting revenue and costs",
-              "Build a profit bridge"
-            ],
-            [
-              "Spending the whole $10K",
-              "Keep a reserve"
-            ],
-            [
-              "Treating every idea as certain",
-              "Weight each idea by confidence"
-            ],
-            [
-              "Forgetting one-time costs",
-              "Show run rate and first-year profit"
-            ],
-            [
-              "No next step",
-              "End with an action and a date"
-            ]
-          ]
         }
       ],
       "table": {
@@ -10464,7 +9686,8 @@ DATA.cases = [
             "$34K for two quarters"
           ]
         ]
-      }
+      },
+      "chartTitle": "Worked answer: 3 steps"
     },
     "followups": [
       {
@@ -10601,15 +9824,8 @@ DATA.cases = [
           "Yes, the threshold is within appetite today, but the headroom is thin. I'd keep 640 for now and set a trigger: portfolio loss at 4.5% or the marginal band above 11%. If it trips, raise the cutoff to 660, which gives 2.94% and costs about $5M a year. Next step: pull seasoned vintage losses by band by Friday."
         ]
       ],
-      "exampleChart": "flowchart TD\nC[\"C: Clarify\"]\nC --> C1[\"Appetite<br/>Net loss rate<br/>at most 5.0%\"]\nC --> C2[\"Threshold<br/>Approve at score 640+<br/>500K accounts, $2,000 each\"]\nC --> C3[\"What changed<br/>Economy, mix,<br/>losses by band\"]\nC1 --> L\nC2 --> L\nC3 --> L\nL[\"L: Lay out\"]\nL --> L1[\"Today<br/>Is the loss rate<br/>under the limit?\"]\nL --> L2[\"Stress<br/>Does it stay under<br/>if losses rise?\"]\nL --> L3[\"Margin<br/>Do accounts near<br/>the cutoff still pay?\"]\nL1 --> E\nL2 --> E\nL3 --> E\nE[\"E: Evaluate<br/>Compare to the limit, then stress it\"]\nE --> E1[\"Loss by band<br/>700+: 2.0%<br/>660 to 699: 4.5%<br/>640 to 659: 9.0%\"]\nE --> E2[\"Portfolio rate<br/>Weighted by accounts<br/>2,075 / 500 = <b>4.15%</b>\"]\nE --> E3[\"Stress<br/>+20% = 4.98%<br/>+30% = 5.40%\"]\nE1 --> A\nE2 --> A\nE3 --> A\nA[\"A: Assess\"]\nA --> A1[\"Headroom today<br/>5.0% - 4.15% = 0.85 pts<br/>= <b>$8.5M</b> on $1B\"]\nA --> A2[\"Breach point<br/>5.0 / 4.15 = 1.205<br/>Breach if losses rise <b>20.5%</b>\"]\nA --> A3[\"Marginal band<br/>20% of accounts<br/>but <b>43%</b> of losses\"]\nA1 --> R\nA2 --> R\nA3 --> R\nR[\"R: Recommend<br/>Yes, within appetite today, but thin headroom<br/>Keep 640 now. Trigger: loss rate 4.5% or band above 11%<br/>Then raise to 660: loss 2.94%, give up about $5M a year\"]\nP1[\"Test 1: losses up 30%<br/>5.40%, breach<br/>Raise cutoff to 660: 3.82%\"]\nP2[\"Test 2: appetite is 4.0%<br/>4.15% is already a breach<br/>Act now\"]\nP3[\"Test 3: young accounts<br/>Losses still maturing<br/>Use seasoned vintages\"]\nR --> P1\nR --> P2\nR --> P3\nclassDef c1 fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#000;\nclassDef c2 fill:#E8F5E9,stroke:#43A047,stroke-width:2px,color:#000;\nclassDef c3 fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#000;\nclassDef c4 fill:#EDE7F6,stroke:#5E35B1,stroke-width:2px,color:#000;\nclassDef c5 fill:#F1F8E9,stroke:#7CB342,stroke-width:2px,color:#000;\nclassDef c6 fill:#FFFDE7,stroke:#F9A825,stroke-width:2px,color:#000;\nclassDef c7 fill:#FFEBEE,stroke:#E53935,stroke-width:2px,color:#000;\nclass C,C1,C2,C3 c1;\nclass L,L1,L2,L3 c2;\nclass E c3;\nclass E1,E2,E3 c6;\nclass A,A1,A2,A3 c4;\nclass R c5;\nclass P1,P2,P3 c7;",
-      "exampleCharts": [
-        {
-          "id": "numbers",
-          "title": "The numbers in one chart",
-          "note": "Read top to bottom. Each box is one step of the math; the bold number is the result.",
-          "code": "flowchart TD\nS[\"1 Weighted loss rate<br/>250K x 2.0% + 150K x 4.5% + 100K x 9.0%<br/>= 2,075 / 500 = <b>4.15%</b>\"]\nS --> M[\"2 Headroom<br/>Limit 5.0% - 4.15% = 0.85 points<br/>= <b>$8.5M</b> on $1B\"]\nM --> R[\"3 Breach point<br/>5.0 / 4.15 = 1.205<br/>Losses can rise <b>20.5%</b>\"]\nR --> K[\"4 Marginal band<br/>9.0% x 100K = 900 of 2,075<br/>= <b>43%</b> of losses from 20% of accounts\"]\nK --> D[\"5 Money<br/>$230 - 9.0% x $2,000 = +$50 each = $5M<br/>At +30% stress: $230 - $234 = -$4\"]\nclassDef c1 fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#000;\nclassDef c2 fill:#E8F5E9,stroke:#43A047,stroke-width:2px,color:#000;\nclassDef c3 fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#000;\nclassDef c4 fill:#EDE7F6,stroke:#5E35B1,stroke-width:2px,color:#000;\nclassDef c5 fill:#F1F8E9,stroke:#7CB342,stroke-width:2px,color:#000;\nclass S c1;\nclass M c2;\nclass R c3;\nclass K c4;\nclass D c5;"
-        }
-      ],
+      "exampleChart": "flowchart TD\n    A[\"Case prompt: approve at score 640+. Is it within risk appetite (loss rate at most 5.0%)?\"]:::gray\n    A --> S1[\"Step 1: WHERE do we stand against the limit?\"]:::purple\n    S1 --> B1[\"Loss rate by band<br/>700+: 2.0%, 660-699: 4.5%<br/>640-659: 9.0%\"]:::blue\n    S1 --> B2[\"Portfolio rate, weighted<br/>(250K × 2.0% + 150K × 4.5%<br/>+ 100K × 9.0%) ÷ 500K\"]:::coral\n    B1 --> D1[\"Weighted loss rate<br/>2,075 ÷ 500 = 4.15%\"]:::teal\n    B2 --> D2[\"Headroom<br/>5.0% − 4.15% = 0.85 points<br/>= $8.5M on $1B\"]:::teal\n    D1 --> CHK[\"Check: 4.15% is under 5.0%<br/>so we are inside appetite today\"]:::amber\n    D2 --> CHK\n    CHK --> S2[\"Step 2: WHAT could change the answer? Check four areas\"]:::purple\n    S2 --> P1[\"Stress<br/>losses +20% = 4.98%<br/>+30% = 5.40%\"]:::coral\n    S2 --> P2[\"Breach point<br/>5.0 ÷ 4.15 = 1.205<br/>breach if losses +20.5%\"]:::blue\n    S2 --> P3[\"Marginal band<br/>20% of accounts,<br/>43% of losses\"]:::pink\n    S2 --> P4[\"Data<br/>young accounts,<br/>losses still maturing\"]:::amber\n    S3[\"Step 3: Ideas and recommendation\"]:::purple\n    P1 --> S3\n    P2 --> S3\n    P3 --> S3\n    P4 --> S3\n    S3 --> I1[\"Keep 640 for now<br/>headroom is thin but positive\"]:::blue\n    S3 --> I2[\"Set a trigger<br/>loss rate 4.5% or band above 11%\"]:::blue\n    S3 --> I3[\"If it trips, raise to 660<br/>loss 2.94%, give up about $5M a year\"]:::blue\n    PLAN[\"Plan: yes within appetite today, thin headroom<br/>monitor with seasoned vintages<br/>act on the trigger, not on a feeling\"]:::amber\n    I1 --> PLAN\n    I2 --> PLAN\n    I3 --> PLAN\n    PLAN --> T1[\"If losses rise 30%<br/>5.40% breach, at 660 it is 3.82%\"]:::coral\n    PLAN --> T2[\"If appetite is 4.0%<br/>4.15% is already a breach, act now\"]:::coral\n    PLAN --> T3[\"If accounts are young<br/>use seasoned vintages before deciding\"]:::coral\n    RISK[\"Other risks: model drift, a change in mix near the cutoff\"]:::gray\n    T1 --> RISK\n    T2 --> RISK\n    T3 --> RISK\n    classDef gray fill:#F1EFE8,stroke:#888780,color:#444441\n    classDef purple fill:#EEEDFE,stroke:#7F77DD,color:#3C3489\n    classDef blue fill:#E6F1FB,stroke:#378ADD,color:#0C447C\n    classDef teal fill:#E1F5EE,stroke:#1D9E75,color:#085041\n    classDef coral fill:#FAECE7,stroke:#D85A30,color:#712B13\n    classDef pink fill:#FBEAF0,stroke:#D4537E,color:#72243E\n    classDef amber fill:#FAEEDA,stroke:#BA7517,color:#633806\n",
+      "exampleCharts": [],
       "exampleTables": [
         {
           "title": "Step by step: what to do and why",
@@ -10837,39 +10053,6 @@ DATA.cases = [
               "The group closest to the cutoff"
             ]
           ]
-        },
-        {
-          "title": "Common beginner mistakes",
-          "headers": [
-            "Mistake",
-            "What to do instead"
-          ],
-          "rows": [
-            [
-              "Checking only today's loss rate",
-              "Stress it and find the breach point"
-            ],
-            [
-              "Judging young accounts",
-              "Use seasoned vintages"
-            ],
-            [
-              "Looking only at the average",
-              "Look at the marginal band"
-            ],
-            [
-              "Raising the cutoff without cost",
-              "Price the profit given up"
-            ],
-            [
-              "Not asking how appetite is defined",
-              "Ask for the metric and limit"
-            ],
-            [
-              "No trigger or next step",
-              "Set a number and a date"
-            ]
-          ]
         }
       ],
       "table": {
@@ -10906,7 +10089,8 @@ DATA.cases = [
             "Raise to 660 if loss hits 4.5%"
           ]
         ]
-      }
+      },
+      "chartTitle": "Worked answer: 3 steps"
     },
     "followups": [
       {
@@ -10936,6 +10120,3112 @@ DATA.cases = [
       "Looking only at the average and missing the marginal band.",
       "Raising the cutoff without pricing what it costs in profit.",
       "Giving no trigger or next step."
+    ]
+  },
+  {
+    "id": "chargeback-rate",
+    "title": "Chargeback Rate Doubled",
+    "track": [
+      "banking"
+    ],
+    "framework": "metric",
+    "difficulty": "Medium",
+    "minutes": 25,
+    "prompt": "A merchant's chargeback rate rose from 0.4% to 0.8% in two months. Investigate and recommend.",
+    "clarify": [
+      {
+        "q": "Is the rate chargebacks per transaction or per dollar value?",
+        "a": "Per transaction: chargebacks divided by transactions."
+      },
+      {
+        "q": "Is it counted by dispute date or transaction date?",
+        "a": "Dispute date. Ask to re-cut by transaction month, because timing can move the rate."
+      },
+      {
+        "q": "Which reason codes make up the rise?",
+        "a": "Fraud, 'I don't recognize this charge' and product not received. Ask for the split."
+      },
+      {
+        "q": "Did volume, products or traffic sources change?",
+        "a": "Yes. A new social media channel launched and doubled in volume."
+      },
+      {
+        "q": "Did any fraud rule, billing descriptor or shipping partner change?",
+        "a": "A fraud rule was loosened for the new channel. The descriptor shows a parent company name."
+      },
+      {
+        "q": "How big is the business and what is a chargeback worth?",
+        "a": "1M transactions a month at $60 each. Each chargeback costs the $60 order plus a $15 fee, so $75."
+      },
+      {
+        "q": "What is the card scheme limit?",
+        "a": "Assume a monitoring line around 1.0%. Real programs vary."
+      }
+    ],
+    "tables": [
+      {
+        "title": "What the interviewer shares if you ask (assumptions)",
+        "headers": [
+          "Item",
+          "Value",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Rate",
+            "0.4% to 0.8%",
+            "4,000 to 8,000 chargebacks"
+          ],
+          [
+            "Volume",
+            "1M transactions a month, $60 order",
+            "Same total volume"
+          ],
+          [
+            "Old split",
+            "Core 900K at 0.35%, social 100K at 0.85%",
+            "3,150 + 850 = 4,000"
+          ],
+          [
+            "New split",
+            "Core 800K at 0.35%, social 200K at 2.6%",
+            "2,800 + 5,200 = 8,000"
+          ],
+          [
+            "Social reasons",
+            "Fraud 3,100, not recognized 1,300, not received 800",
+            "5,200 total"
+          ],
+          [
+            "Social margin",
+            "25% of sales",
+            "$3.0M a month"
+          ]
+        ]
+      }
+    ],
+    "answer": {
+      "speak": [
+        [
+          "C: Clarify",
+          "I'll define the rate as chargebacks divided by transactions, which went from 0.4% to 0.8% in two months. I want to know the date basis, because counting by dispute date can make the rate move when only timing did. On 1M transactions that is 4,000 extra chargebacks, about $300K a month at $75 each."
+        ],
+        [
+          "L: Lay out",
+          "Three causes: riskier traffic, looser fraud defenses, or shoppers confused by the billing descriptor or late delivery."
+        ],
+        [
+          "E: Evaluate",
+          "I'll segment by traffic source first, then split by reason code. The core channels are flat at 0.35%. The new social channel went from 0.85% to 2.6%, and it doubled in volume."
+        ],
+        [
+          "A: Assess",
+          "Social is 20% of transactions but 65% of chargebacks. Inside it, 3,100 are true fraud, 1,300 are 'I don't recognize this charge' and 800 are not received. Three fixes remove about 2,500 a month."
+        ],
+        [
+          "R: Recommend",
+          "The rise is concentrated in one segment, which explains most of the increase. Fixing it brings the rate from 0.8% to about 0.55% and saves roughly $189K a month. I'd keep the channel, because it still earns far more than it costs in chargebacks, and track the rate by segment weekly. Card schemes watch the ratio, so staying under about 1% protects the ability to process. Next step: pull the fraud rule change log by Friday."
+        ]
+      ],
+      "exampleChart": "flowchart TD\n    A[\"Case prompt: chargeback rate rose 0.4% → 0.8% in two months\"]:::gray\n    A --> S1[\"Step 1: WHAT is causing the rise?\"]:::purple\n    S1 --> B1[\"Size it<br/>4,000 → 8,000 a month<br/>+4,000 × $75 = $300K a month\"]:::blue\n    S1 --> B2[\"Split by traffic source<br/>Core 0.35% flat<br/>Social 0.85% → 2.6%, volume doubled\"]:::coral\n    B1 --> D1[\"Mix vs rate<br/>New volumes at old rates = 4,500<br/>Mix +500, rate +3,500\"]:::teal\n    B2 --> D2[\"Concentration<br/>Social: 5,200 of 8,000<br/>= 65% of chargebacks from 20% of volume\"]:::teal\n    D1 --> CHK[\"Check: +500 + 3,500 = +4,000<br/>matches 8,000 − 4,000\"]:::amber\n    D2 --> CHK\n    CHK --> S2[\"Step 2: WHY is it happening? Check four areas\"]:::purple\n    S2 --> P1[\"Traffic<br/>new social channel,<br/>riskier shoppers\"]:::blue\n    S2 --> P2[\"Fraud defenses<br/>rule change?<br/>3,100 true fraud\"]:::coral\n    S2 --> P3[\"Billing descriptor<br/>not recognized<br/>1,300\"]:::pink\n    S2 --> P4[\"Delivery<br/>not received<br/>800\"]:::amber\n    S3[\"Step 3: Ideas and recommendation\"]:::purple\n    P1 --> S3\n    P2 --> S3\n    P3 --> S3\n    P4 --> S3\n    S3 --> I1[\"Fix fraud rules<br/>1,736 fewer a month\"]:::blue\n    S3 --> I2[\"Clearer billing descriptor<br/>546 fewer a month\"]:::blue\n    S3 --> I3[\"Delivery proof<br/>240 fewer a month\"]:::blue\n    PLAN[\"Plan: 1,736 + 546 + 240 = 2,522 fewer<br/>8,000 − 2,522 = 5,478, rate 0.55%<br/>2,522 × $75 = $189K saved a month\"]:::amber\n    I1 --> PLAN\n    I2 --> PLAN\n    I3 --> PLAN\n    PLAN --> T1[\"If social doubles to 400K of 1M<br/>rate 1.25%, over the 1.0% line\"]:::coral\n    PLAN --> T2[\"If the fixes work only half<br/>rate 0.67%, saves $95K a month\"]:::coral\n    PLAN --> T3[\"Keep the channel?<br/>earns $3.0M vs $390K chargebacks\"]:::coral\n    RISK[\"Other risks: dispute-date timing, card scheme monitoring near 1%\"]:::gray\n    T1 --> RISK\n    T2 --> RISK\n    T3 --> RISK\n    classDef gray fill:#F1EFE8,stroke:#888780,color:#444441\n    classDef purple fill:#EEEDFE,stroke:#7F77DD,color:#3C3489\n    classDef blue fill:#E6F1FB,stroke:#378ADD,color:#0C447C\n    classDef teal fill:#E1F5EE,stroke:#1D9E75,color:#085041\n    classDef coral fill:#FAECE7,stroke:#D85A30,color:#712B13\n    classDef pink fill:#FBEAF0,stroke:#D4537E,color:#72243E\n    classDef amber fill:#FAEEDA,stroke:#BA7517,color:#633806\n",
+      "exampleCharts": [],
+      "exampleTables": [
+        {
+          "title": "Step by step: what to do and why",
+          "headers": [
+            "Step",
+            "What you do",
+            "Why it matters",
+            "In this case"
+          ],
+          "rows": [
+            [
+              "C Clarify",
+              "Define the rate, the date basis and the size",
+              "Timing can fake a rise",
+              "0.4% to 0.8%, +4,000 a month, $300K"
+            ],
+            [
+              "L Lay out",
+              "Riskier traffic, looser defenses, shopper confusion",
+              "Gives a map of causes",
+              "New channel, fraud rule, descriptor, delivery"
+            ],
+            [
+              "E Evaluate",
+              "Segment by source, then split by reason code",
+              "The total hides the one segment",
+              "Core flat at 0.35%, social 2.6%"
+            ],
+            [
+              "A Assess",
+              "Size concentration, fixes and the threshold",
+              "Shows what to fix and how much",
+              "65% of chargebacks from 20% of volume"
+            ],
+            [
+              "R Recommend",
+              "Fix, do not shut. Add a trigger and weekly tracking",
+              "Gives a decision",
+              "0.55%, $189K a month"
+            ]
+          ]
+        },
+        {
+          "title": "The numbers, one simple example",
+          "headers": [
+            "Step",
+            "What we are working out",
+            "The math",
+            "Result"
+          ],
+          "rows": [
+            [
+              "1",
+              "Extra chargebacks and cost",
+              "8,000 - 4,000, then x ($60 + $15)",
+              "4,000 and $300K a month"
+            ],
+            [
+              "2",
+              "Mix effect: new volumes at old rates",
+              "2,800 + 200K x 0.85%",
+              "4,500, so +500"
+            ],
+            [
+              "3",
+              "Rate effect",
+              "8,000 - 4,500",
+              "+3,500"
+            ],
+            [
+              "4",
+              "Social share of chargebacks",
+              "5,200 / 8,000",
+              "65% from 20% of volume"
+            ],
+            [
+              "5",
+              "Fraud fix",
+              "3,100 x 70% x 80%",
+              "1,736"
+            ],
+            [
+              "6",
+              "Descriptor fix",
+              "1,300 x 60% x 70%",
+              "546"
+            ],
+            [
+              "7",
+              "Delivery fix",
+              "800 x 50% x 60%",
+              "240"
+            ],
+            [
+              "8",
+              "New rate and savings",
+              "8,000 - 2,522 = 5,478; 2,522 x $75",
+              "0.55% and $189K a month"
+            ]
+          ]
+        },
+        {
+          "title": "Try changing one number",
+          "headers": [
+            "If this changes...",
+            "Result",
+            "What it tells you"
+          ],
+          "rows": [
+            [
+              "Social volume doubles again to 400K",
+              "600K x 0.35% + 400K x 2.6% = 12,500, or 1.25%",
+              "Over the 1.0% line. Cap the channel"
+            ],
+            [
+              "The fixes work only half as well",
+              "8,000 - 1,261 = 6,739, or 0.67%. Saves $95K",
+              "Still under 1.0%. Add more controls"
+            ],
+            [
+              "Dispute dates, not transaction dates",
+              "Re-cut by purchase month",
+              "Timing can fake part of the rise"
+            ],
+            [
+              "Why not shut the channel?",
+              "Profit $3.0M vs chargeback cost $390K",
+              "It still pays. Fix it"
+            ]
+          ]
+        },
+        {
+          "title": "Algebra and break-even you may be asked",
+          "headers": [
+            "Question you may be asked",
+            "Set up the equation",
+            "Solve"
+          ],
+          "rows": [
+            [
+              "What social chargeback rate reaches 1.0% overall?",
+              "2,800 + 200K x r = 10,000",
+              "r = 7,200 / 200,000 = 3.6%"
+            ],
+            [
+              "At what rate does the channel stop paying?",
+              "200K x $60 x 25% = 200K x r x $75",
+              "r = 3.0M / 15M = 20%"
+            ],
+            [
+              "How many extra chargebacks use up the room to 1.0%?",
+              "10,000 - 8,000",
+              "2,000, which is 0.2 points"
+            ]
+          ]
+        },
+        {
+          "title": "What could go wrong, and what to do",
+          "headers": [
+            "Risk",
+            "In plain words",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Channel keeps growing",
+              "Volume doubles again",
+              "Cap it until the rate falls"
+            ],
+            [
+              "Tighter rules block good shoppers",
+              "False declines cost sales",
+              "Test on a slice and track approval rate"
+            ],
+            [
+              "Friendly fraud stays high",
+              "Shoppers dispute real orders",
+              "Clear descriptor, alerts, dispute automation"
+            ],
+            [
+              "Scheme penalties",
+              "Ratio crosses the monitoring line",
+              "Weekly tracking and a trigger at 3% in social"
+            ],
+            [
+              "Date basis hides the trend",
+              "Timing moves the rate",
+              "Cohort by transaction month"
+            ]
+          ]
+        },
+        {
+          "title": "Terms in plain words",
+          "headers": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Chargeback",
+              "A shopper's bank takes the money back after a dispute"
+            ],
+            [
+              "Chargeback rate",
+              "Chargebacks divided by transactions"
+            ],
+            [
+              "Reason code",
+              "The dispute reason the bank gives"
+            ],
+            [
+              "Friendly fraud",
+              "The shopper disputes a purchase they really made"
+            ],
+            [
+              "Billing descriptor",
+              "The merchant name shown on the card statement"
+            ],
+            [
+              "Scheme threshold",
+              "The ratio card networks watch before penalties"
+            ],
+            [
+              "Mix shift",
+              "The share of each group changes"
+            ]
+          ]
+        }
+      ],
+      "table": {
+        "title": "Cheat sheet: chargeback case",
+        "headers": [
+          "Do this",
+          "Why",
+          "Example here"
+        ],
+        "rows": [
+          [
+            "Define the rate and date basis",
+            "Timing can fake a rise",
+            "Dispute vs transaction date"
+          ],
+          [
+            "Segment first",
+            "Totals hide the driver",
+            "Core 0.35% flat, social 2.6%"
+          ],
+          [
+            "Split reason codes",
+            "Each needs a different fix",
+            "Fraud, not recognized, not received"
+          ],
+          [
+            "Tie it to dollars",
+            "Decisions are about money",
+            "$300K cost, $189K saved"
+          ],
+          [
+            "Recommend with a trigger",
+            "Clear decision rule",
+            "Act if social tops 3%"
+          ]
+        ]
+      },
+      "chartTitle": "Worked answer: 3 steps"
+    },
+    "followups": [
+      {
+        "q": "How do you tell true fraud from friendly fraud?",
+        "a": "Use the reason code and evidence: device and address match, delivery proof, repeat disputers. True fraud has stolen-card signals; friendly fraud has a delivered order and a real customer."
+      },
+      {
+        "q": "Would you tighten rules for the whole business?",
+        "a": "No. Only the risky segment. Core channels are flat at 0.35%, so broad rules would block good shoppers."
+      },
+      {
+        "q": "What would you watch weekly?",
+        "a": "Chargeback rate by segment, approval rate, reason code mix and dispute win rate."
+      },
+      {
+        "q": "What if the scheme puts the merchant in a monitoring program?",
+        "a": "Act at once: cap the risky channel, add 3-D Secure, and show the scheme the fix plan. Losing the ability to process is a bigger cost than the channel profit."
+      },
+      {
+        "q": "How would you improve dispute responses?",
+        "a": "Automate evidence packs with delivery proof, order details and the descriptor, and respond within the deadline."
+      }
+    ],
+    "pitfalls": [
+      "Looking only at the overall rate and not segmenting.",
+      "Treating all chargebacks as fraud.",
+      "Ignoring the date basis.",
+      "Shutting down a profitable channel instead of fixing it.",
+      "Forgetting card scheme thresholds."
+    ]
+  },
+  {
+    "id": "fraud-rules-conversion",
+    "title": "Fraud Rules vs Conversion",
+    "track": [
+      "banking"
+    ],
+    "framework": "metric",
+    "difficulty": "Medium",
+    "minutes": 25,
+    "prompt": "A merchant's fraud rules decline 3% of attempts. Should we loosen them?",
+    "clarify": [
+      {
+        "q": "How many attempts a month, and what are the order value and margin?",
+        "a": "1,000,000 attempts a month, $80 order, 20% margin."
+      },
+      {
+        "q": "How many attempts would the looser threshold release?",
+        "a": "10,000 more attempts a month."
+      },
+      {
+        "q": "How was the fraud share of the released attempts estimated?",
+        "a": "About 5%, so 500 fraud and 9,500 legitimate. It is an estimate, because outcomes are only seen for approved attempts."
+      },
+      {
+        "q": "What does one fraud cost?",
+        "a": "The $80 lost sale plus a $15 chargeback fee, so $95."
+      },
+      {
+        "q": "What are the current chargeback rate and the scheme line?",
+        "a": "Assume 0.4% today and a monitoring line around 1.0%."
+      },
+      {
+        "q": "Is there manual review capacity?",
+        "a": "A small team. Extra reviews would need staff or automation."
+      }
+    ],
+    "tables": [
+      {
+        "title": "What the interviewer shares if you ask (assumptions)",
+        "headers": [
+          "Item",
+          "Value",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Attempts",
+            "1,000,000 a month",
+            "3% declined = 30,000"
+          ],
+          [
+            "Order and margin",
+            "$80 at 20%",
+            "$16 gain per legitimate sale"
+          ],
+          [
+            "Released by the change",
+            "10,000 attempts",
+            "95% legitimate, 5% fraud"
+          ],
+          [
+            "Cost of one fraud",
+            "$80 + $15 = $95",
+            "Lost sale plus fee"
+          ],
+          [
+            "Chargeback rate today",
+            "0.4%",
+            "Scheme line about 1.0%"
+          ]
+        ]
+      }
+    ],
+    "answer": {
+      "speak": [
+        [
+          "C: Clarify",
+          "The rules decline 3% of 1M attempts, so 30,000 a month. The change releases 10,000 of them. An order is $80 at 20% margin, and a chargeback costs a $15 fee on top of the lost sale."
+        ],
+        [
+          "L: Lay out",
+          "A gain from legitimate sales we stop declining, a cost from the fraud that gets through, and hidden costs: shopper trust, scheme thresholds and review load."
+        ],
+        [
+          "E: Evaluate",
+          "Of 10,000 released, 9,500 are legitimate and 500 are fraud. The gain is 9,500 x $80 x 20% = $152,000. The fraud cost is 500 x $95 = $47,500. The net is about +$104,500 a month."
+        ],
+        [
+          "A: Assess",
+          "Each legitimate sale earns $16 and each fraud costs $95, so we break even at 14.4% fraud. The 5% is the weak link, because we only see outcomes for approved attempts. The extra 500 fraud adds 0.05 points to the chargeback rate."
+        ],
+        [
+          "R: Recommend",
+          "On these assumptions loosening is worth about $100K a month, but the fraud estimate is the weak link, so I'd run a controlled test on a slice before changing the rule broadly. Release a random 10%, about 1,000 attempts, and watch fraud, chargebacks and review load. Roll out if fraud stays under 10%."
+        ]
+      ],
+      "exampleChart": "flowchart TD\n    A[\"Case prompt: fraud rules decline 3% of attempts. Should we loosen them?\"]:::gray\n    A --> S1[\"Step 1: WHAT is the trade-off worth?\"]:::purple\n    S1 --> B1[\"Size it<br/>3% × 1,000,000 = 30,000 declined<br/>change releases 10,000\"]:::blue\n    S1 --> B2[\"Of the 10,000 released<br/>9,500 legitimate, 500 fraud (5%)<br/>order $80, margin 20%, loss $95\"]:::coral\n    B1 --> D1[\"Gain: 9,500 × $80 × 20%<br/>= $152,000\"]:::teal\n    B2 --> D2[\"Cost: 500 × ($80 + $15)<br/>= $47,500\"]:::teal\n    D1 --> CHK[\"Net: $152,000 − $47,500<br/>= +$104,500 a month\"]:::amber\n    D2 --> CHK\n    CHK --> S2[\"Step 2: WHAT could make this wrong? Check four areas\"]:::purple\n    S2 --> P1[\"Fraud share of released<br/>5% is a guess<br/>break-even is 14.4%\"]:::coral\n    S2 --> P2[\"Scheme thresholds<br/>+500 fraud adds<br/>0.05 points\"]:::blue\n    S2 --> P3[\"Review load<br/>more manual<br/>reviews\"]:::amber\n    S2 --> P4[\"Shopper trust<br/>false declines and<br/>fraud both hurt\"]:::pink\n    S3[\"Step 3: Ideas and recommendation\"]:::purple\n    P1 --> S3\n    P2 --> S3\n    P3 --> S3\n    P4 --> S3\n    S3 --> I1[\"Test first<br/>release a random 1,000 (10%)\"]:::blue\n    S3 --> I2[\"Watch fraud, chargebacks, review load<br/>judge after the 60-90 day lag\"]:::blue\n    S3 --> I3[\"Roll out only if fraud stays under 10%\"]:::blue\n    PLAN[\"Plan: worth about $100K a month on assumptions<br/>$16 gain vs $95 loss, so break-even at 16 ÷ 111 = 14.4%<br/>Prove the 5% before loosening broadly\"]:::amber\n    I1 --> PLAN\n    I2 --> PLAN\n    I3 --> PLAN\n    PLAN --> T1[\"If fraud is 10%<br/>per 10,000: +$49,000, still positive\"]:::coral\n    PLAN --> T2[\"If fraud is 15%<br/>per 10,000: −$6,500, worst test case −$650\"]:::coral\n    PLAN --> T3[\"If chargebacks arrive late<br/>read early signals, wait for the lag\"]:::coral\n    RISK[\"Other risks: scheme line crossed, review team overloaded\"]:::gray\n    T1 --> RISK\n    T2 --> RISK\n    T3 --> RISK\n    classDef gray fill:#F1EFE8,stroke:#888780,color:#444441\n    classDef purple fill:#EEEDFE,stroke:#7F77DD,color:#3C3489\n    classDef blue fill:#E6F1FB,stroke:#378ADD,color:#0C447C\n    classDef teal fill:#E1F5EE,stroke:#1D9E75,color:#085041\n    classDef coral fill:#FAECE7,stroke:#D85A30,color:#712B13\n    classDef pink fill:#FBEAF0,stroke:#D4537E,color:#72243E\n    classDef amber fill:#FAEEDA,stroke:#BA7517,color:#633806\n",
+      "exampleCharts": [],
+      "exampleTables": [
+        {
+          "title": "Step by step: what to do and why",
+          "headers": [
+            "Step",
+            "What you do",
+            "Why it matters",
+            "In this case"
+          ],
+          "rows": [
+            [
+              "C Clarify",
+              "Restate the volume, the change and the unit economics",
+              "You need $ per sale and per fraud",
+              "30,000 declined, 10,000 released, $16 vs $95"
+            ],
+            [
+              "L Lay out",
+              "Gain, cost and hidden costs",
+              "Keeps both sides in view",
+              "Sales vs fraud, trust, scheme, review load"
+            ],
+            [
+              "E Evaluate",
+              "Net the gain against the cost",
+              "A decision is a net number",
+              "+$104,500 a month"
+            ],
+            [
+              "A Assess",
+              "Find break-even and the weak assumption",
+              "Shows how safe the answer is",
+              "14.4% break-even vs 5% guess"
+            ],
+            [
+              "R Recommend",
+              "Answer first, then a controlled test and guardrails",
+              "Tests the weak link",
+              "Random 10% slice, stop at 10% fraud"
+            ]
+          ]
+        },
+        {
+          "title": "The numbers, one simple example",
+          "headers": [
+            "Step",
+            "What we are working out",
+            "The math",
+            "Result"
+          ],
+          "rows": [
+            [
+              "1",
+              "Declined today",
+              "3% x 1,000,000",
+              "30,000"
+            ],
+            [
+              "2",
+              "Legitimate and fraud released",
+              "10,000 x 95%, 10,000 x 5%",
+              "9,500 and 500"
+            ],
+            [
+              "3",
+              "Gain",
+              "9,500 x $80 x 20%",
+              "$152,000"
+            ],
+            [
+              "4",
+              "Cost of fraud",
+              "500 x ($80 + $15)",
+              "$47,500"
+            ],
+            [
+              "5",
+              "Net",
+              "$152,000 - $47,500",
+              "+$104,500 a month"
+            ],
+            [
+              "6",
+              "Break-even fraud share",
+              "(1 - f) x $16 = f x $95",
+              "f = 14.4%"
+            ],
+            [
+              "7",
+              "Chargeback rate effect",
+              "500 / 1,000,000",
+              "+0.05 points"
+            ]
+          ]
+        },
+        {
+          "title": "Try changing one number",
+          "headers": [
+            "If this changes...",
+            "Result",
+            "What it tells you"
+          ],
+          "rows": [
+            [
+              "Fraud among released is 15%",
+              "8,500 x $16 - 1,500 x $95 = -$6,500",
+              "Do not loosen"
+            ],
+            [
+              "Fraud is 10%",
+              "9,000 x $16 - 1,000 x $95 = +$49,000",
+              "Still worth it"
+            ],
+            [
+              "Margin is 10%",
+              "9,500 x $8 - $47,500 = +$28,500. Break-even 7.8%",
+              "Thinner. The fraud estimate matters more"
+            ],
+            [
+              "Release 20,000 instead of 10,000 with 8% fraud",
+              "18,400 x $16 - 1,600 x $95 = $142,400",
+              "The next attempts are riskier. Loosen in steps"
+            ]
+          ]
+        },
+        {
+          "title": "Algebra and break-even you may be asked",
+          "headers": [
+            "Question you may be asked",
+            "Set up the equation",
+            "Solve"
+          ],
+          "rows": [
+            [
+              "At what fraud share do we break even?",
+              "(1 - f) x 16 = f x 95",
+              "f = 16 / 111 = 14.4%"
+            ],
+            [
+              "At what margin does 5% fraud break even?",
+              "9,500 x 80 x m = 47,500",
+              "m = 47,500 / 760,000 = 6.25%"
+            ],
+            [
+              "How big a slice shows fraud within +/- 1.4 points?",
+              "1.96 x square root(0.05 x 0.95 / n) = 0.014",
+              "n = about 930, so test about 1,000"
+            ]
+          ]
+        },
+        {
+          "title": "What could go wrong, and what to do",
+          "headers": [
+            "Risk",
+            "In plain words",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Fraud is higher than 5%",
+              "We never saw outcomes for the declined",
+              "Test a random slice first"
+            ],
+            [
+              "Chargebacks arrive late",
+              "Disputes take 60 to 90 days",
+              "Judge after the lag, use early signals meanwhile"
+            ],
+            [
+              "Scheme line is crossed",
+              "The ratio is watched",
+              "Track chargeback rate weekly, pause if it climbs"
+            ],
+            [
+              "Review team overloaded",
+              "Extra manual reviews",
+              "Add staff or automation first"
+            ],
+            [
+              "Shopper trust",
+              "Fraud victims and false declines both hurt",
+              "Track approval rate and repeat purchase"
+            ]
+          ]
+        },
+        {
+          "title": "Terms in plain words",
+          "headers": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Decline",
+              "The merchant refuses the payment attempt"
+            ],
+            [
+              "False decline",
+              "A legitimate shopper is declined"
+            ],
+            [
+              "Marginal",
+              "The next unit, not the average"
+            ],
+            [
+              "Chargeback",
+              "The bank takes the money back after a dispute"
+            ],
+            [
+              "Selection bias",
+              "We only see outcomes for approved attempts"
+            ],
+            [
+              "Holdout / random slice",
+              "A small random group used to measure the effect"
+            ],
+            [
+              "Guardrail",
+              "A limit that stops the test if crossed"
+            ]
+          ]
+        }
+      ],
+      "table": {
+        "title": "Cheat sheet: fraud rules case",
+        "headers": [
+          "Do this",
+          "Why",
+          "Example here"
+        ],
+        "rows": [
+          [
+            "Find the gain per good sale and cost per fraud",
+            "This gives break-even",
+            "$16 vs $95, 14.4%"
+          ],
+          [
+            "Net them",
+            "A decision is a net number",
+            "+$104,500 a month"
+          ],
+          [
+            "Name the weak assumption",
+            "Shows judgment",
+            "The 5% fraud share"
+          ],
+          [
+            "Test on a random slice",
+            "Measures the real number",
+            "1,000 attempts, worst case -$650"
+          ],
+          [
+            "Set guardrails",
+            "Limits the downside",
+            "Stop at 10% fraud, watch chargebacks"
+          ]
+        ]
+      },
+      "chartTitle": "Worked answer: 3 steps"
+    },
+    "followups": [
+      {
+        "q": "Why is a fixed fraud-rate target the wrong rule?",
+        "a": "The right threshold is where the gain from one more legitimate sale equals the cost of one more fraud. That depends on margin and fraud cost, not on a fixed rate."
+      },
+      {
+        "q": "Why is the 5% uncertain?",
+        "a": "We only see outcomes for attempts we approved. The declined ones never completed, so their fraud rate is an estimate. A random slice gives a clean measurement."
+      },
+      {
+        "q": "How would you run the test?",
+        "a": "Release a random 10% of the attempts the change would release, about 1,000. Measure fraud, chargebacks and review load. Stop if the fraud share passes 10%."
+      },
+      {
+        "q": "What if one segment is much riskier?",
+        "a": "Loosen only for the safer segments, such as returning shoppers with a delivered history, and keep the risky ones."
+      },
+      {
+        "q": "What hidden costs would you mention?",
+        "a": "Shopper trust, scheme chargeback thresholds, manual review load, and the next released attempts being riskier than the first."
+      }
+    ],
+    "pitfalls": [
+      "Setting a fixed fraud-rate target instead of comparing marginal gain and cost.",
+      "Trusting the 5% when outcomes are only seen for approved attempts.",
+      "Ignoring hidden costs such as trust and scheme thresholds.",
+      "Changing the rule for everyone without a controlled test.",
+      "Judging the test before chargebacks have arrived."
+    ]
+  },
+  {
+    "id": "three-d-secure",
+    "title": "Rolling Out 3-D Secure",
+    "track": [
+      "banking"
+    ],
+    "framework": "metric",
+    "difficulty": "Medium",
+    "minutes": 25,
+    "prompt": "A merchant wants to apply 3-D Secure (extra shopper authentication) to more payments. Is it a good idea?",
+    "clarify": [
+      {
+        "q": "What share of checkouts would be routed to authentication?",
+        "a": "30% of 10M checkouts a month, so 3M."
+      },
+      {
+        "q": "How many shoppers abandon at the challenge?",
+        "a": "Abandonment rises by 3 points on the routed checkouts."
+      },
+      {
+        "q": "What are the order value and margin?",
+        "a": "$70 order, 20% margin."
+      },
+      {
+        "q": "How much fraud sits in the routed segment, and how much does 3-D Secure cover?",
+        "a": "About $9M of fraud and chargeback losses in the routed segment. Assume 3-D Secure covers about 80%."
+      },
+      {
+        "q": "Can low-risk shoppers skip the challenge?",
+        "a": "Not today. Everyone in the routed segment gets the challenge."
+      },
+      {
+        "q": "How is fraud spread across risk tiers?",
+        "a": "Low risk 7M checkouts with $0.7M fraud, medium 2M with $2.0M, high 1M with $7.0M."
+      }
+    ],
+    "tables": [
+      {
+        "title": "What the interviewer shares if you ask (assumptions)",
+        "headers": [
+          "Item",
+          "Value",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Checkouts",
+            "10M, of which 3M routed",
+            "30%"
+          ],
+          [
+            "Friction",
+            "+3 points abandonment",
+            "90,000 lost sales"
+          ],
+          [
+            "Order and margin",
+            "$70 at 20%",
+            "$0.42 margin lost per routed checkout"
+          ],
+          [
+            "Fraud coverage",
+            "80%",
+            "Assumed"
+          ],
+          [
+            "Fraud by tier",
+            "Low $0.7M, medium $2.0M, high $7.0M",
+            "Total $9.7M"
+          ]
+        ]
+      }
+    ],
+    "answer": {
+      "speak": [
+        [
+          "C: Clarify",
+          "The merchant wants 3-D Secure on more payments, today 3M of 10M checkouts. It cuts fraud and shifts liability toward the issuer, but it adds friction, so some shoppers abandon. I'll assume a $70 order, 20% margin, and that it covers about 80% of fraud."
+        ],
+        [
+          "L: Lay out",
+          "Benefit is fraud and chargebacks avoided. Cost is shoppers who abandon at the challenge. I'll track conversion, authorization rate, fraud, chargebacks and abandonment at the step."
+        ],
+        [
+          "E: Evaluate",
+          "Abandonment up 3 points on 3M checkouts is 90,000 lost sales, $6.3M of revenue but $1.26M of margin. If that segment has $9M of fraud, 3-D Secure avoids about $7.2M. The net is about +$5.9M."
+        ],
+        [
+          "A: Assess",
+          "By risk segment: low risk loses $2.4M, medium gains $0.8M and high risk gains $5.2M. The value is almost all in the high-risk group."
+        ],
+        [
+          "R: Recommend",
+          "I'd apply it selectively where the fraud avoided exceeds the sales lost to friction, and I'd prove that with a test by risk segment. Randomize at shopper level within each segment, track conversion fast and fraud after the chargeback lag."
+        ]
+      ],
+      "exampleChart": "flowchart TD\n    A[\"Case prompt: apply 3-D Secure to more payments. Is it a good idea?\"]:::gray\n    A --> S1[\"Step 1: WHAT is the trade-off worth?\"]:::purple\n    S1 --> B1[\"Cost: friction<br/>3M × 3 points = 90,000 lost sales<br/>× $70 × 20% = $1.26M\"]:::coral\n    S1 --> B2[\"Benefit: fraud avoided<br/>$9M fraud × 80% covered<br/>= $7.2M\"]:::blue\n    B1 --> D1[\"Net, routed segment<br/>$7.2M − $1.26M = +$5.94M\"]:::teal\n    B2 --> D2[\"By risk tier<br/>low −$2.38M, medium +$0.76M<br/>high +$5.18M\"]:::teal\n    D1 --> CHK[\"Check: −2.38 + 0.76 + 5.18 = +$3.56M for everyone<br/>medium + high alone = +$5.94M\"]:::amber\n    D2 --> CHK\n    CHK --> S2[\"Step 2: WHAT could make this wrong? Check four areas\"]:::purple\n    S2 --> P1[\"Friction<br/>abandonment may be<br/>worse than 3 points\"]:::coral\n    S2 --> P2[\"Coverage<br/>80% of fraud is<br/>an assumption\"]:::blue\n    S2 --> P3[\"Issuer behavior<br/>authorization rate<br/>may fall\"]:::pink\n    S2 --> P4[\"Timing<br/>chargebacks lag<br/>60-90 days\"]:::amber\n    S3[\"Step 3: Ideas and recommendation\"]:::purple\n    P1 --> S3\n    P2 --> S3\n    P3 --> S3\n    P4 --> S3\n    S3 --> I1[\"Apply by risk<br/>medium and high only, skip low risk\"]:::blue\n    S3 --> I2[\"Test by risk segment<br/>randomize at shopper level\"]:::blue\n    S3 --> I3[\"Read conversion first<br/>fraud after the lag\"]:::blue\n    PLAN[\"Plan: selective +$5.94M beats everyone +$3.56M<br/>the value is almost all in the high-risk tier<br/>Select by risk, prove it with a test\"]:::amber\n    I1 --> PLAN\n    I2 --> PLAN\n    I3 --> PLAN\n    PLAN --> T1[\"If friction is 5 points<br/>cost $2.1M, net +$5.1M, still positive\"]:::coral\n    PLAN --> T2[\"If coverage is only 60%<br/>avoided $5.4M, net +$4.14M\"]:::coral\n    PLAN --> T3[\"If low-risk shoppers get challenged<br/>that tier loses $2.38M\"]:::coral\n    RISK[\"Other risks: issuers decline more, fraud shows up late\"]:::gray\n    T1 --> RISK\n    T2 --> RISK\n    T3 --> RISK\n    classDef gray fill:#F1EFE8,stroke:#888780,color:#444441\n    classDef purple fill:#EEEDFE,stroke:#7F77DD,color:#3C3489\n    classDef blue fill:#E6F1FB,stroke:#378ADD,color:#0C447C\n    classDef teal fill:#E1F5EE,stroke:#1D9E75,color:#085041\n    classDef coral fill:#FAECE7,stroke:#D85A30,color:#712B13\n    classDef pink fill:#FBEAF0,stroke:#D4537E,color:#72243E\n    classDef amber fill:#FAEEDA,stroke:#BA7517,color:#633806\n",
+      "exampleCharts": [],
+      "exampleTables": [
+        {
+          "title": "Step by step: what to do and why",
+          "headers": [
+            "Step",
+            "What you do",
+            "Why it matters",
+            "In this case"
+          ],
+          "rows": [
+            [
+              "C Clarify",
+              "State the trade-off and the economics",
+              "Fraud avoided vs sales lost",
+              "3M routed, +3 points, $70, 20%, 80% covered"
+            ],
+            [
+              "L Lay out",
+              "Benefit, cost and metrics",
+              "Keeps both sides in view",
+              "Fraud avoided vs abandonment"
+            ],
+            [
+              "E Evaluate",
+              "Convert both sides to dollars of margin",
+              "Compare like with like",
+              "$7.2M vs $1.26M"
+            ],
+            [
+              "A Assess",
+              "Net value by risk tier",
+              "Shows where it pays",
+              "Low -$2.38M, high +$5.18M"
+            ],
+            [
+              "R Recommend",
+              "Apply selectively and test by segment",
+              "Proves the effect",
+              "Medium + high only, randomized by shopper"
+            ]
+          ]
+        },
+        {
+          "title": "The numbers, one simple example",
+          "headers": [
+            "Step",
+            "What we are working out",
+            "The math",
+            "Result"
+          ],
+          "rows": [
+            [
+              "1",
+              "Lost sales",
+              "3M x 3 points",
+              "90,000"
+            ],
+            [
+              "2",
+              "Revenue lost",
+              "90,000 x $70",
+              "$6.3M"
+            ],
+            [
+              "3",
+              "Margin lost",
+              "$6.3M x 20%",
+              "$1.26M"
+            ],
+            [
+              "4",
+              "Fraud avoided",
+              "$9M x 80%",
+              "$7.2M"
+            ],
+            [
+              "5",
+              "Net, routed segment",
+              "$7.2M - $1.26M",
+              "+$5.94M"
+            ],
+            [
+              "6",
+              "Net, low-risk tier",
+              "$0.7M x 80% - 7M x $0.42",
+              "-$2.38M"
+            ],
+            [
+              "7",
+              "Net, everyone",
+              "$7.76M - $4.2M",
+              "+$3.56M"
+            ]
+          ]
+        },
+        {
+          "title": "Try changing one number",
+          "headers": [
+            "If this changes...",
+            "Result",
+            "What it tells you"
+          ],
+          "rows": [
+            [
+              "Abandonment is 6 points",
+              "Friction $2.52M. $7.2M - $2.52M = +$4.68M",
+              "Still worth it"
+            ],
+            [
+              "3-D Secure covers only 50%",
+              "$9M x 50% = $4.5M. $4.5M - $1.26M = +$3.24M",
+              "Smaller, still positive"
+            ],
+            [
+              "Routed fraud is only $1M",
+              "$0.8M - $1.26M = -$0.46M",
+              "Do not apply there"
+            ],
+            [
+              "Routed fraud is $10M",
+              "$8.0M - $1.26M = +$6.74M",
+              "Clearly worth it"
+            ]
+          ]
+        },
+        {
+          "title": "Algebra and break-even you may be asked",
+          "headers": [
+            "Question you may be asked",
+            "Set up the equation",
+            "Solve"
+          ],
+          "rows": [
+            [
+              "What routed fraud makes it break even?",
+              "Fraud x 80% = $1.26M",
+              "Fraud = $1.575M"
+            ],
+            [
+              "How many points of abandonment make it break even on $9M fraud?",
+              "3M x a x $70 x 20% = $7.2M",
+              "a = 17.1 points"
+            ],
+            [
+              "Break-even fraud per routed checkout",
+              "Fraud per checkout x 80% = $0.42",
+              "$0.525 per checkout"
+            ]
+          ]
+        },
+        {
+          "title": "What could go wrong, and what to do",
+          "headers": [
+            "Risk",
+            "In plain words",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Friction is worse than expected",
+              "More shoppers leave",
+              "Test and use risk-based frictionless flows"
+            ],
+            [
+              "Low-risk shoppers get challenged",
+              "Cost with little benefit",
+              "Exclude low-risk tiers"
+            ],
+            [
+              "Coverage is lower than assumed",
+              "Fraud still gets through",
+              "Measure chargebacks by arm"
+            ],
+            [
+              "Fraud shows up late",
+              "Chargebacks lag 60 to 90 days",
+              "Read conversion first, fraud later"
+            ],
+            [
+              "Issuers decline more",
+              "Authorization rate falls",
+              "Track authorization rate by issuer"
+            ]
+          ]
+        },
+        {
+          "title": "Terms in plain words",
+          "headers": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "3-D Secure",
+              "An extra step where the shopper proves identity to their bank"
+            ],
+            [
+              "Liability shift",
+              "The bank, not the merchant, bears fraud losses on authenticated payments"
+            ],
+            [
+              "Friction",
+              "Extra steps that make shoppers drop out"
+            ],
+            [
+              "Abandonment",
+              "Shopper leaves before paying"
+            ],
+            [
+              "Frictionless flow",
+              "Authentication with no challenge for low-risk payments"
+            ],
+            [
+              "Authorization rate",
+              "Share of payments the bank approves"
+            ],
+            [
+              "Randomize by shopper",
+              "Assign each shopper, not each payment, to a group"
+            ]
+          ]
+        }
+      ],
+      "table": {
+        "title": "Cheat sheet: 3-D Secure case",
+        "headers": [
+          "Do this",
+          "Why",
+          "Example here"
+        ],
+        "rows": [
+          [
+            "State the trade-off",
+            "Shows balance",
+            "Less fraud vs more abandonment"
+          ],
+          [
+            "Convert both sides to margin dollars",
+            "Like with like",
+            "$7.2M vs $1.26M"
+          ],
+          [
+            "Net it by risk tier",
+            "Shows where it pays",
+            "High risk +$5.18M, low -$2.38M"
+          ],
+          [
+            "Apply selectively",
+            "Avoid low-value friction",
+            "+$5.94M vs +$3.56M for everyone"
+          ],
+          [
+            "Test by segment",
+            "Proves it",
+            "Randomize by shopper, about 4,200 per arm"
+          ]
+        ]
+      },
+      "chartTitle": "Worked answer: 3 steps"
+    },
+    "followups": [
+      {
+        "q": "Why compare margin, not revenue?",
+        "a": "A lost sale costs its margin, while a fraud costs the full loss. Revenue overstates the friction by five times at a 20% margin."
+      },
+      {
+        "q": "How would you run the test?",
+        "a": "Randomize shoppers 50/50 inside each risk segment, control against 3-D Secure. About 4,200 per arm shows a 3-point conversion drop. Read conversion in days and fraud after the 60 to 90 day lag."
+      },
+      {
+        "q": "Why randomize by shopper, not by transaction?",
+        "a": "One shopper could see both experiences, which muddies results and annoys them. Shopper-level groups keep each person in one arm."
+      },
+      {
+        "q": "What other metrics would you watch?",
+        "a": "Authorization rate by issuer, abandonment at the challenge step, chargebacks, cost per authentication and repeat purchase."
+      },
+      {
+        "q": "What would change your mind?",
+        "a": "Routed fraud below about $1.6M, abandonment above about 17 points, or coverage far below 80%."
+      }
+    ],
+    "pitfalls": [
+      "Deciding on fraud rate or conversion alone.",
+      "Applying it to every payment instead of by risk segment.",
+      "Comparing lost revenue with fraud loss instead of lost margin.",
+      "Randomizing by transaction instead of by shopper.",
+      "Judging fraud before the chargeback lag has passed."
+    ]
+  },
+  {
+    "id": "cross-border-approval",
+    "title": "International Shoppers Approve Less",
+    "track": [
+      "banking"
+    ],
+    "framework": "metric",
+    "difficulty": "Medium",
+    "minutes": 25,
+    "prompt": "A merchant's cross-border payments have an approval rate 8 points lower than domestic ones. What do you do?",
+    "clarify": [
+      {
+        "q": "How are approval rates measured?",
+        "a": "Approved attempts divided by attempts, same month, all payment methods."
+      },
+      {
+        "q": "What is the volume and order value?",
+        "a": "5M attempts a month, 20% cross-border (1M), $70 average order."
+      },
+      {
+        "q": "Is it mix? Compare card type, issuer and amount band.",
+        "a": "Cross-border has more orders of $100 and over (30% vs 20%). Domestic approves 94% under $100 and 84% at $100 and over."
+      },
+      {
+        "q": "Which corridors (issuer countries) are involved?",
+        "a": "Five corridors, A to E. A 300K attempts at 77%, B 200K at 80%, C 200K at 88%, D 150K at 90%, E 150K at 92%."
+      },
+      {
+        "q": "What are the decline reasons in A and B?",
+        "a": "Mostly issuer 'do not honor' declines. Ask for the split with the data room."
+      },
+      {
+        "q": "Where is the payment processed, and in which currency is the shopper charged?",
+        "a": "A distant acquirer processes everything. Shoppers are charged in the merchant's currency."
+      },
+      {
+        "q": "What is the margin?",
+        "a": "Assume 20% on sales."
+      }
+    ],
+    "tables": [
+      {
+        "title": "What the interviewer shares if you ask (assumptions)",
+        "headers": [
+          "Item",
+          "Value",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Approval",
+            "Domestic 92%, cross-border 84%",
+            "8 point gap"
+          ],
+          [
+            "Volume",
+            "5M attempts a month, 1M cross-border",
+            "$70 order"
+          ],
+          [
+            "Corridors",
+            "A 300K at 77%, B 200K at 80%, C 200K at 88%, D 150K at 90%, E 150K at 92%",
+            "Weighted 84%"
+          ],
+          [
+            "Mix",
+            "Cross-border 30% orders of $100 and over, domestic 20%",
+            "Domestic 94% under $100, 84% at $100 and over"
+          ],
+          [
+            "Margin",
+            "20%",
+            "Assumed"
+          ]
+        ]
+      }
+    ],
+    "answer": {
+      "speak": [
+        [
+          "C: Clarify",
+          "Domestic approval is 92% and cross-border is 84%, an 8 point gap. Cross-border is 20% of 5M attempts, so 1M a month at $70. Before anything else I'll check it is not mix, by comparing the same card type, issuer and amount band."
+        ],
+        [
+          "L: Lay out",
+          "Three places the gap can come from: issuers declining foreign-looking payments, the merchant side such as fraud rules, currency and data, or routing through a distant acquirer instead of processing locally."
+        ],
+        [
+          "E: Evaluate",
+          "Like for like the gap is still 7 points, so mix explains only 1. By corridor, A is at 77% and B at 80%, while D and E are close to domestic."
+        ],
+        [
+          "A: Assess",
+          "Those two corridors hold 69,000 of the 80,000 lost approvals, 86%, from half of the cross-border volume. Closing half the total gap is 40,000 approvals, about $2.8M of sales a month."
+        ],
+        [
+          "R: Recommend",
+          "Most of the gap is concentrated in a few corridors. A pilot in those, tested against a holdout, could recover roughly $2.8M a month. I'd start with local processing, local currency and better authorization data in A and B, and watch fraud and chargebacks. Next step: pull decline reasons for A and B this week."
+        ]
+      ],
+      "exampleChart": "flowchart TD\n    A[\"Case prompt: cross-border approval is 8 points below domestic. What do you do?\"]:::gray\n    A --> S1[\"Step 1: WHAT is causing the gap?\"]:::purple\n    S1 --> B1[\"Size it<br/>domestic 92% vs cross-border 84%<br/>8 points × 1M = 80,000 lost approvals\"]:::blue\n    S1 --> B2[\"Mix check<br/>domestic at cross-border mix = 91.0%<br/>like for like gap 7 points, mix explains 1\"]:::coral\n    B1 --> D1[\"By corridor<br/>A 45,000 + B 24,000 = 69,000<br/>of 80,000 lost approvals\"]:::teal\n    B2 --> D2[\"Concentration<br/>69,000 ÷ 80,000 = 86%<br/>from 50% of cross-border volume\"]:::teal\n    D1 --> CHK[\"Check: A is 77%, B is 80%<br/>D and E are close to domestic\"]:::amber\n    D2 --> CHK\n    CHK --> S2[\"Step 2: WHY is it happening? Check four areas\"]:::purple\n    S2 --> P1[\"Issuers<br/>decline foreign-looking<br/>payments\"]:::blue\n    S2 --> P2[\"Merchant rules<br/>fraud rules on<br/>foreign cards\"]:::coral\n    S2 --> P3[\"Currency and data<br/>missing or weak<br/>authorization data\"]:::pink\n    S2 --> P4[\"Routing<br/>distant acquirer,<br/>not local processing\"]:::amber\n    S3[\"Step 3: Ideas and recommendation\"]:::purple\n    P1 --> S3\n    P2 --> S3\n    P3 --> S3\n    P4 --> S3\n    S3 --> I1[\"Local processing<br/>in corridors A and B\"]:::blue\n    S3 --> I2[\"Local currency<br/>and better authorization data\"]:::blue\n    S3 --> I3[\"Pilot against a holdout<br/>about 2,900 per arm\"]:::blue\n    PLAN[\"Plan: half the total gap = 40,000 × $70 = $2.8M a month<br/>pilot in A and B: 34,500 × $70 = $2.4M<br/>Start where 86% of the loss sits\"]:::amber\n    I1 --> PLAN\n    I2 --> PLAN\n    I3 --> PLAN\n    PLAN --> T1[\"If it is fraud rules, not routing<br/>check decline reasons first\"]:::coral\n    PLAN --> T2[\"If local processing costs more<br/>compare cost per approved payment\"]:::coral\n    PLAN --> T3[\"If more approvals add fraud<br/>track fraud and chargebacks by arm\"]:::coral\n    RISK[\"Other risks: currency change hurts conversion, pilot too small\"]:::gray\n    T1 --> RISK\n    T2 --> RISK\n    T3 --> RISK\n    classDef gray fill:#F1EFE8,stroke:#888780,color:#444441\n    classDef purple fill:#EEEDFE,stroke:#7F77DD,color:#3C3489\n    classDef blue fill:#E6F1FB,stroke:#378ADD,color:#0C447C\n    classDef teal fill:#E1F5EE,stroke:#1D9E75,color:#085041\n    classDef coral fill:#FAECE7,stroke:#D85A30,color:#712B13\n    classDef pink fill:#FBEAF0,stroke:#D4537E,color:#72243E\n    classDef amber fill:#FAEEDA,stroke:#BA7517,color:#633806\n",
+      "exampleCharts": [],
+      "exampleTables": [
+        {
+          "title": "Step by step: what to do and why",
+          "headers": [
+            "Step",
+            "What you do",
+            "Why it matters",
+            "In this case"
+          ],
+          "rows": [
+            [
+              "C Clarify",
+              "Define the gap and size the base",
+              "A fair comparison comes first",
+              "92% vs 84%, 1M cross-border"
+            ],
+            [
+              "L Lay out",
+              "Issuer side, merchant side, routing",
+              "Gives a map of causes",
+              "Declines, fraud rules and data, distant acquirer"
+            ],
+            [
+              "E Evaluate",
+              "Rule out mix, then split by corridor",
+              "The average hides where the gap sits",
+              "Mix 1 point, corridors A and B"
+            ],
+            [
+              "A Assess",
+              "Size the loss and the prize",
+              "Shows what to fix first",
+              "86% of loss in A and B, $2.8M"
+            ],
+            [
+              "R Recommend",
+              "Pilot in the top corridors with a holdout",
+              "Proves the lever before scaling",
+              "Local processing, currency, data"
+            ]
+          ]
+        },
+        {
+          "title": "The numbers, one simple example",
+          "headers": [
+            "Step",
+            "What we are working out",
+            "The math",
+            "Result"
+          ],
+          "rows": [
+            [
+              "1",
+              "Domestic at the cross-border mix",
+              "0.7 x 94% + 0.3 x 84%",
+              "91.0%"
+            ],
+            [
+              "2",
+              "Like for like gap and mix effect",
+              "91.0% - 84.0%; 8 - 7",
+              "7 points; mix 1 point"
+            ],
+            [
+              "3",
+              "Lost approvals by corridor, gap to 92%",
+              "A 300K x 15 pts, B 200K x 12, C 200K x 4, D 150K x 2",
+              "45,000, 24,000, 8,000, 3,000 = 80,000"
+            ],
+            [
+              "4",
+              "Share in A and B",
+              "(45,000 + 24,000) / 80,000",
+              "86% from 50% of volume"
+            ],
+            [
+              "5",
+              "Prize: half the gap",
+              "4 points x 1M x $70",
+              "40,000 approvals, $2.8M"
+            ],
+            [
+              "6",
+              "Profit",
+              "$2.8M x 20%",
+              "$560K a month"
+            ],
+            [
+              "7",
+              "Pilot in A and B: half their gap",
+              "69,000 / 2 x $70",
+              "34,500 approvals, $2.4M"
+            ]
+          ]
+        },
+        {
+          "title": "Try changing one number",
+          "headers": [
+            "If this changes...",
+            "Result",
+            "What it tells you"
+          ],
+          "rows": [
+            [
+              "The pilot recovers only a quarter of A and B",
+              "69,000 x 25% = 17,250 x $70 = $1.2M",
+              "Still positive"
+            ],
+            [
+              "Decline reasons point to fraud rules",
+              "Local routing will not move approvals",
+              "Review the rules for A and B"
+            ],
+            [
+              "More approvals add 1% fraud",
+              "40,000 x 1% = 400 fraud x $85 = $34K",
+              "Small next to $2.8M"
+            ],
+            [
+              "Only corridor A is fixed, half its gap",
+              "45,000 / 2 x $70 = $1.575M",
+              "Most of the prize in one corridor"
+            ]
+          ]
+        },
+        {
+          "title": "Algebra and break-even you may be asked",
+          "headers": [
+            "Question you may be asked",
+            "Set up the equation",
+            "Solve"
+          ],
+          "rows": [
+            [
+              "How many approvals close half the gap?",
+              "0.04 x 1,000,000",
+              "40,000"
+            ],
+            [
+              "What lift in A and B alone recovers $2.0M?",
+              "500,000 x lift x $70 = $2.0M",
+              "lift = 5.7 points"
+            ],
+            [
+              "Sample for a 3 point lift (78.5% base, 80% power)",
+              "(1.96 + 0.84)^2 x 2 x 0.785 x 0.215 / 0.03^2",
+              "about 2,900 per arm"
+            ]
+          ]
+        },
+        {
+          "title": "What could go wrong, and what to do",
+          "headers": [
+            "Risk",
+            "In plain words",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "It is fraud rules, not routing",
+              "Local processing will not help",
+              "Check decline reasons first"
+            ],
+            [
+              "More approvals add fraud",
+              "Looser approvals bring bad payments",
+              "Track fraud and chargebacks by arm"
+            ],
+            [
+              "Local processing costs more",
+              "Fees and set-up",
+              "Compare cost per approved payment"
+            ],
+            [
+              "Currency change hurts conversion",
+              "Prices look different",
+              "Test local currency on a slice"
+            ],
+            [
+              "Pilot sample too small",
+              "Noisy result",
+              "Use about 2,900 per arm or more"
+            ]
+          ]
+        },
+        {
+          "title": "Terms in plain words",
+          "headers": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Cross-border",
+              "Shopper's card is issued in a different country from the merchant"
+            ],
+            [
+              "Corridor",
+              "A pair of countries, here the issuer's country and the merchant's"
+            ],
+            [
+              "Approval rate",
+              "Approved attempts divided by attempts"
+            ],
+            [
+              "Local processing",
+              "Sending the payment through an acquirer in the shopper's region"
+            ],
+            [
+              "Acquirer",
+              "The bank or provider that processes the merchant's payments"
+            ],
+            [
+              "Holdout",
+              "A group kept on the old setup to compare against"
+            ],
+            [
+              "Mix",
+              "The share of each group, such as order sizes"
+            ]
+          ]
+        }
+      ],
+      "table": {
+        "title": "Cheat sheet: approval gap case",
+        "headers": [
+          "Do this",
+          "Why",
+          "Example here"
+        ],
+        "rows": [
+          [
+            "Confirm it is not mix",
+            "Avoids chasing the wrong cause",
+            "Gap 7 points like for like"
+          ],
+          [
+            "Split by corridor",
+            "Averages hide the source",
+            "A and B hold 86%"
+          ],
+          [
+            "Check decline reasons",
+            "Choose the right lever",
+            "Issuer declines vs fraud rules"
+          ],
+          [
+            "Size the prize",
+            "Prioritize",
+            "40,000 approvals, $2.8M"
+          ],
+          [
+            "Pilot with a holdout",
+            "Prove it",
+            "A and B, about 2,900 per arm"
+          ]
+        ]
+      },
+      "chartTitle": "Worked answer: 3 steps"
+    },
+    "followups": [
+      {
+        "q": "How do you confirm it is not mix?",
+        "a": "Compare like for like: same card type, issuer and amount band. Reweight domestic to the cross-border mix. Here that moves domestic from 92% to 91%, so mix explains 1 of the 8 points."
+      },
+      {
+        "q": "What would local processing change?",
+        "a": "Issuers trust payments that look domestic, so they decline fewer of them. Local acquirers also send data in the format issuers expect."
+      },
+      {
+        "q": "How would you run the pilot?",
+        "a": "Corridors A and B, random 50/50 split against a holdout on the current route. About 2,900 per arm is enough to see a 3 point lift, so one week works."
+      },
+      {
+        "q": "What if approvals rise but fraud rises too?",
+        "a": "Compare the cost: 400 extra fraud at $85 is $34K against $2.4M of recovered sales. Set a fraud guardrail and stop the pilot if it is crossed."
+      },
+      {
+        "q": "Is $2.8M profit?",
+        "a": "No, it is sales. At a 20% margin, profit is about $560K a month. I would say so."
+      }
+    ],
+    "pitfalls": [
+      "Comparing raw approval rates without checking mix.",
+      "Looking at the cross-border average instead of by corridor.",
+      "Assuming the cause is routing before looking at decline reasons.",
+      "Rolling out everywhere without a holdout.",
+      "Quoting recovered sales as if they were profit."
+    ]
+  },
+  {
+    "id": "volume-drop",
+    "title": "Merchant Volume Dropped 15%",
+    "track": [
+      "banking"
+    ],
+    "framework": "metric",
+    "difficulty": "Medium",
+    "minutes": 25,
+    "prompt": "A merchant's processed volume fell 15% month over month. Is it a payments problem?",
+    "clarify": [
+      {
+        "q": "Is the drop in processed (approved) volume? Same days in both months?",
+        "a": "Processed volume, same number of days. $108.0M last month, $91.8M this month."
+      },
+      {
+        "q": "What are attempts, approval rate and order value in each month?",
+        "a": "Last month 2.0M attempts, 90% approval, $60 order. This month 1.8M attempts, 85%, $60."
+      },
+      {
+        "q": "What happened in the period: releases, outages, promotions, price changes?",
+        "a": "A checkout release shipped on day 1. No promotion or price change."
+      },
+      {
+        "q": "What did the same month do last year?",
+        "a": "About -2% against the previous month, so seasonality explains little."
+      },
+      {
+        "q": "Which payment methods does the merchant offer?",
+        "a": "Cards and a digital wallet, each about half of attempts last month."
+      },
+      {
+        "q": "Has any payment method or checkout screen changed?",
+        "a": "Ask for the split by method. This is where to look."
+      }
+    ],
+    "tables": [
+      {
+        "title": "What the interviewer shares if you ask (assumptions)",
+        "headers": [
+          "Item",
+          "Value",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Volume",
+            "$108.0M to $91.8M",
+            "-15%, -$16.2M"
+          ],
+          [
+            "Attempts",
+            "2.0M to 1.8M",
+            "-10%"
+          ],
+          [
+            "Approval",
+            "90% to 85%",
+            "-5 points"
+          ],
+          [
+            "Order value",
+            "$60 to $60",
+            "Flat"
+          ],
+          [
+            "Cards",
+            "1.0M attempts at 85% both months",
+            "$51.0M both months"
+          ],
+          [
+            "Wallet",
+            "1.0M at 95% to 0.8M at 85%",
+            "$57.0M to $40.8M"
+          ]
+        ]
+      }
+    ],
+    "answer": {
+      "speak": [
+        [
+          "C: Clarify",
+          "Volume fell 15% month over month, from $108.0M to $91.8M. I'll split volume into attempts times approval rate times average order value, and check season, promotions, outages and releases."
+        ],
+        [
+          "L: Lay out",
+          "If attempts fell, it points to traffic, demand or checkout. If approval fell, it is a payments problem. If order value fell, it is mix or pricing."
+        ],
+        [
+          "E: Evaluate",
+          "Attempts fell 10%, which is $10.8M or two thirds of the drop. Approval fell from 90% to 85%, which is $5.4M or one third. Order value was flat, so none."
+        ],
+        [
+          "A: Assess",
+          "Segmenting by payment method changes the story. Cards are flat. The wallet fell from $57.0M to $40.8M, which is the whole drop. Its approval fell 10 points and its attempts fell 20%."
+        ],
+        [
+          "R: Recommend",
+          "At the top level two thirds of the drop is fewer attempts, but all of it sits in one payment method, so most of this is ours to fix. I'd check the release log, the checkout screens and wallet error rates first. Restoring the wallet recovers up to $16.2M a month, and I'd add an alert on approval and attempts by payment method."
+        ]
+      ],
+      "exampleChart": "flowchart TD\n    A[\"Case prompt: processed volume fell 15% month over month. Is it a payments problem?\"]:::gray\n    A --> S1[\"Step 1: WHAT is causing the drop?\"]:::purple\n    S1 --> B1[\"Size it<br/>$108.0M × 85% = $91.8M<br/>= −$16.2M (−15%)\"]:::blue\n    S1 --> B2[\"Top-level bridge<br/>attempts −$10.8M (67%)<br/>approval −$5.4M (33%), order value $0\"]:::coral\n    B1 --> D1[\"Segment by payment method<br/>cards flat at $51.0M<br/>wallet $57.0M → $40.8M = −$16.2M\"]:::teal\n    B2 --> D2[\"Inside the wallet<br/>lost attempts −$11.4M<br/>lower approval −$4.8M\"]:::teal\n    D1 --> CHK[\"Check: −$11.4M − $4.8M = −$16.2M<br/>the whole drop is one method\"]:::amber\n    D2 --> CHK\n    CHK --> S2[\"Step 2: WHY is it happening? Check four areas\"]:::purple\n    S2 --> P1[\"Releases<br/>checkout or wallet<br/>change in the log?\"]:::blue\n    S2 --> P2[\"Wallet errors<br/>approval fell<br/>10 points\"]:::coral\n    S2 --> P3[\"Wallet traffic<br/>attempts fell 20%,<br/>demand or checkout?\"]:::pink\n    S2 --> P4[\"Season and outages<br/>cards flat,<br/>so not season\"]:::amber\n    S3[\"Step 3: Ideas and recommendation\"]:::purple\n    P1 --> S3\n    P2 --> S3\n    P3 --> S3\n    P4 --> S3\n    S3 --> I1[\"Check release log, checkout screens,<br/>wallet error rates first\"]:::blue\n    S3 --> I2[\"Restore the wallet<br/>fix half = $8.1M a month\"]:::blue\n    S3 --> I3[\"Add an alert<br/>approval and attempts by method\"]:::blue\n    PLAN[\"Plan: most of this is ours to fix<br/>full recovery up to $16.2M a month<br/>delay costs $16.2M ÷ 30 = $540K a day\"]:::amber\n    I1 --> PLAN\n    I2 --> PLAN\n    I3 --> PLAN\n    PLAN --> T1[\"If you stop at the top-level bridge<br/>it points away from payments\"]:::coral\n    PLAN --> T2[\"If you reverse the bridge order<br/>shares become 37% and 63%, say approximate\"]:::coral\n    PLAN --> T3[\"If you blame season<br/>cards are flat, so it is not season\"]:::coral\n    RISK[\"Other risks: wrong owner for the fix, no alert for the next issue\"]:::gray\n    T1 --> RISK\n    T2 --> RISK\n    T3 --> RISK\n    classDef gray fill:#F1EFE8,stroke:#888780,color:#444441\n    classDef purple fill:#EEEDFE,stroke:#7F77DD,color:#3C3489\n    classDef blue fill:#E6F1FB,stroke:#378ADD,color:#0C447C\n    classDef teal fill:#E1F5EE,stroke:#1D9E75,color:#085041\n    classDef coral fill:#FAECE7,stroke:#D85A30,color:#712B13\n    classDef pink fill:#FBEAF0,stroke:#D4537E,color:#72243E\n    classDef amber fill:#FAEEDA,stroke:#BA7517,color:#633806\n",
+      "exampleCharts": [],
+      "exampleTables": [
+        {
+          "title": "Step by step: what to do and why",
+          "headers": [
+            "Step",
+            "What you do",
+            "Why it matters",
+            "In this case"
+          ],
+          "rows": [
+            [
+              "C Clarify",
+              "Define the drop and write the volume formula",
+              "Gives you terms to test",
+              "$108.0M to $91.8M, attempts x approval x order value"
+            ],
+            [
+              "L Lay out",
+              "Attempts, approval, order value",
+              "Each points to a different owner",
+              "Traffic, payments, pricing"
+            ],
+            [
+              "E Evaluate",
+              "Bridge the drop by term",
+              "Finds which term moved",
+              "Attempts 67%, approval 33%, order value 0%"
+            ],
+            [
+              "A Assess",
+              "Segment by method, device, country",
+              "The top level can mislead",
+              "Wallet is 100% of the drop"
+            ],
+            [
+              "R Recommend",
+              "Name the fix, the owner and an alert",
+              "Gives a decision and early warning",
+              "Check the wallet release, alert by method"
+            ]
+          ]
+        },
+        {
+          "title": "The numbers, one simple example",
+          "headers": [
+            "Step",
+            "What we are working out",
+            "The math",
+            "Result"
+          ],
+          "rows": [
+            [
+              "1",
+              "Volume last month and this month",
+              "2.0M x 90% x $60; 1.8M x 85% x $60",
+              "$108.0M and $91.8M"
+            ],
+            [
+              "2",
+              "Attempts effect",
+              "1.8M x 90% x $60 - $108.0M",
+              "-$10.8M (67%)"
+            ],
+            [
+              "3",
+              "Approval effect",
+              "1.8M x (85% - 90%) x $60",
+              "-$5.4M (33%)"
+            ],
+            [
+              "4",
+              "Order value effect",
+              "1.8M x 85% x ($60 - $60)",
+              "$0"
+            ],
+            [
+              "5",
+              "Wallet change",
+              "0.8M x 85% x $60 - 1.0M x 95% x $60",
+              "-$16.2M"
+            ],
+            [
+              "6",
+              "Inside the wallet: lost attempts and lower approval",
+              "200,000 x 95% x $60; 800,000 x 10 points x $60",
+              "-$11.4M and -$4.8M"
+            ],
+            [
+              "7",
+              "Cost of delay",
+              "$16.2M / 30",
+              "$540K a day"
+            ]
+          ]
+        },
+        {
+          "title": "Try changing one number",
+          "headers": [
+            "If this changes...",
+            "Result",
+            "What it tells you"
+          ],
+          "rows": [
+            [
+              "It is seasonality or weak demand",
+              "Cards would fall too. They are flat at $51.0M",
+              "Not demand. Only the wallet moved"
+            ],
+            [
+              "Wallet attempts fell for traffic reasons",
+              "Only approval is ours: $4.8M, 30% of the drop",
+              "Still worth fixing"
+            ],
+            [
+              "The fix recovers only half",
+              "$16.2M / 2 = $8.1M a month",
+              "Each day of delay costs about $540K"
+            ],
+            [
+              "Bridge in the reverse order (approval first)",
+              "-$6.0M approval, -$10.2M attempts, 37% / 63%",
+              "Shares move with the order. Say so"
+            ]
+          ]
+        },
+        {
+          "title": "Algebra and break-even you may be asked",
+          "headers": [
+            "Question you may be asked",
+            "Set up the equation",
+            "Solve"
+          ],
+          "rows": [
+            [
+              "What approval rate would give a 10% drop, attempts at 1.8M?",
+              "1.8M x a x $60 = $97.2M",
+              "a = 90%"
+            ],
+            [
+              "How many wallet attempts must return to restore volume at 85% approval?",
+              "x x 85% x $60 = $16.2M",
+              "x = 317,647"
+            ],
+            [
+              "What alert threshold catches this in a day?",
+              "Approval down 3 points or attempts down 10% by method",
+              "The wallet fell 10 points and 20%"
+            ]
+          ]
+        },
+        {
+          "title": "What could go wrong, and what to do",
+          "headers": [
+            "Risk",
+            "In plain words",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Stopping at the top-level bridge",
+              "It points away from payments",
+              "Segment by method, device and country"
+            ],
+            [
+              "Blaming season",
+              "Season hits every method",
+              "Check that cards moved too"
+            ],
+            [
+              "Order of the bridge changes the shares",
+              "Attribution is not unique",
+              "Test the reverse order, say it is approximate"
+            ],
+            [
+              "Fix without an alert",
+              "The next issue is found late",
+              "Alert on approval and attempts by method"
+            ],
+            [
+              "Wrong owner",
+              "Handing a payments bug to the merchant",
+              "Check the release log first"
+            ]
+          ]
+        },
+        {
+          "title": "Terms in plain words",
+          "headers": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Processed volume",
+              "Money from approved payments"
+            ],
+            [
+              "Attempt",
+              "One try to pay"
+            ],
+            [
+              "Approval rate",
+              "Approved attempts divided by attempts"
+            ],
+            [
+              "Bridge",
+              "A step-by-step split of a change into causes"
+            ],
+            [
+              "Segment",
+              "A slice such as payment method or country"
+            ],
+            [
+              "Baseline",
+              "What is normal for a segment"
+            ],
+            [
+              "Release",
+              "A software change shipped to checkout"
+            ]
+          ]
+        }
+      ],
+      "table": {
+        "title": "Cheat sheet: volume drop case",
+        "headers": [
+          "Do this",
+          "Why",
+          "Example here"
+        ],
+        "rows": [
+          [
+            "Write the formula",
+            "Gives terms to test",
+            "Attempts x approval x order value"
+          ],
+          [
+            "Bridge by term",
+            "Finds the driver",
+            "67% attempts, 33% approval"
+          ],
+          [
+            "Segment next",
+            "Top level can mislead",
+            "Wallet is the whole drop"
+          ],
+          [
+            "Check season and releases",
+            "Rules out other causes",
+            "Cards flat, release on day 1"
+          ],
+          [
+            "Recommend a fix and an alert",
+            "Closes the loop",
+            "Wallet fix, alert by method"
+          ]
+        ]
+      },
+      "chartTitle": "Worked answer: 3 steps"
+    },
+    "followups": [
+      {
+        "q": "Why is the top-level bridge not enough?",
+        "a": "It showed two thirds of the drop as fewer attempts, which looks like demand. By payment method all of it sits in the wallet while cards are flat, so it is a payments issue."
+      },
+      {
+        "q": "Why did wallet attempts fall?",
+        "a": "Likely the wallet button stopped showing after the day 1 release for some shoppers. Check the release log, checkout screens and wallet error rates."
+      },
+      {
+        "q": "How would you know it is not seasonality?",
+        "a": "Season affects every method. Cards are flat, and last year this month was only about -2%."
+      },
+      {
+        "q": "What would you alert on?",
+        "a": "Approval by method down 3 points, or attempts by method down 10%, day over day, with a minimum volume per segment."
+      },
+      {
+        "q": "What would you hand to the merchant?",
+        "a": "Anything outside payments, such as traffic, marketing or pricing. Here the evidence points to the checkout and wallet, which is ours."
+      }
+    ],
+    "pitfalls": [
+      "Stopping at the top-level bridge and calling most of it not payments.",
+      "Not segmenting by payment method, device and country.",
+      "Ignoring season and releases.",
+      "Attributing the drop with one order of the bridge and not checking the reverse.",
+      "Recommending a fix without an early-warning alert."
+    ]
+  },
+  {
+    "id": "merchant-dashboard",
+    "title": "Design a Merchant Performance Dashboard",
+    "track": [
+      "banking"
+    ],
+    "framework": "metric",
+    "difficulty": "Medium",
+    "minutes": 25,
+    "prompt": "Design a self-service dashboard so merchants and account managers can monitor payment performance.",
+    "clarify": [
+      {
+        "q": "Who uses it and what do they decide with it?",
+        "a": "Account managers decide which merchant to call. Merchants decide where to optimize. Finance watches cost and risk watches fraud."
+      },
+      {
+        "q": "How many merchants and account managers?",
+        "a": "About 2,000 merchants and 40 account managers."
+      },
+      {
+        "q": "What do they ask the data team for today?",
+        "a": "About 1,200 ad-hoc data requests a month, about 2 hours each."
+      },
+      {
+        "q": "How fresh must the data be, and who may see what?",
+        "a": "No more than 1 hour old. Each merchant sees only its own data; account managers see their portfolio."
+      },
+      {
+        "q": "Which metrics already have a definition, and who owns it?",
+        "a": "Approval rate is counted three different ways across teams. Nobody owns the definitions yet."
+      }
+    ],
+    "tables": [
+      {
+        "title": "What the interviewer shares if you ask (assumptions)",
+        "headers": [
+          "Item",
+          "Value",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Merchants",
+            "2,000",
+            "Top merchants first"
+          ],
+          [
+            "Account managers",
+            "40",
+            "Weekly use expected"
+          ],
+          [
+            "Ad-hoc requests",
+            "1,200 a month",
+            "2 hours each"
+          ],
+          [
+            "Time to detect a payments problem",
+            "5 days",
+            "Target 1 day"
+          ],
+          [
+            "Incidents a month",
+            "12",
+            "$20K a day while open (illustrative)"
+          ]
+        ]
+      }
+    ],
+    "answer": {
+      "chartTitle": "Worked answer: 3 steps",
+      "speak": [
+        [
+          "C: Clarify",
+          "Two user groups: account managers deciding which merchant to call, and merchants deciding where to optimize. Success is fewer ad-hoc data requests and faster detection of problems."
+        ],
+        [
+          "L: Lay out",
+          "Headline metrics, drill-downs that answer where and why, and alerts. Under them, a data layer: one definition per metric, fresh validated data, and access limited to each merchant's own data."
+        ],
+        [
+          "E: Evaluate",
+          "Trust comes from definitions, data engineering and alert design. The same payments can show 75% or 90% approval depending on whether you count attempts or orders, so every metric needs one written definition on the page. Alerts need a minimum volume, or small segments flood the team."
+        ],
+        [
+          "A: Assess",
+          "I'd measure three things: ad-hoc requests, down 60% from 1,200 to 480 a month, time to detect, from 5 days to 1, and adoption, 1,200 of 2,000 merchants active each month."
+        ],
+        [
+          "R: Recommend",
+          "I'd build it around the decisions users make, with one governed definition per metric, drill-downs that answer where and why, and alerts that cut time to detection. Phase 1 covers headline metrics, drill-downs and alerts for the top merchants. Phase 2 adds peer benchmarks and exports."
+        ],
+        [
+          "Your experience (add your own numbers)",
+          "This is close to the reporting layer I built on Snowflake and Tableau at Capital One and the automated dashboards at Discover. [Add one fact: how many users, what it replaced, or how much time it saved.]"
+        ]
+      ],
+      "exampleChart": "flowchart TD\n    A[\"Case prompt: design a self-service dashboard for merchants and account managers\"]:::gray\n    A --> S1[\"Step 1: WHAT must it do, and for whom?\"]:::purple\n    S1 --> B1[\"Users and decisions<br/>account manager: which merchant to call<br/>merchant: where to optimize\"]:::blue\n    S1 --> B2[\"What is on the page<br/>approval, declines by reason, conversion,<br/>fraud and chargebacks, cost, volume\"]:::coral\n    B1 --> D1[\"Drill-downs<br/>issuer, country, scheme,<br/>method, time, peers\"]:::teal\n    B2 --> D2[\"Alerts<br/>segment baseline with<br/>a minimum volume\"]:::teal\n    D1 --> CHK[\"Check: every panel maps to a decision<br/>nothing on the page without a user\"]:::amber\n    D2 --> CHK\n    CHK --> S2[\"Step 2: WHY will users trust it? Check four areas\"]:::purple\n    S2 --> P1[\"Definitions<br/>same 100 orders: 75%, 90%, 80%<br/>one written definition\"]:::blue\n    S2 --> P2[\"Freshness<br/>data no more than 1 hour old,<br/>age shown on page\"]:::coral\n    S2 --> P3[\"Alert noise<br/>fixed 5-point rule: about 480<br/>false alerts a day\"]:::pink\n    S2 --> P4[\"Access<br/>merchant sees only<br/>their own data\"]:::amber\n    S3[\"Step 3: Ideas and recommendation\"]:::purple\n    P1 --> S3\n    P2 --> S3\n    P3 --> S3\n    P4 --> S3\n    S3 --> I1[\"Phase 1: headline, drill-downs, alerts<br/>for the top merchants\"]:::blue\n    S3 --> I2[\"Phase 2: peer benchmarks<br/>and self-service exports\"]:::blue\n    S3 --> I3[\"Measure it<br/>requests, time to detect, adoption\"]:::blue\n    PLAN[\"Plan: requests 1,200 → 480 = 1,440 hours saved<br/>time to detect 5 days → 1 = $960K a month<br/>adoption 1,200 of 2,000 merchants\"]:::amber\n    I1 --> PLAN\n    I2 --> PLAN\n    I3 --> PLAN\n    PLAN --> T1[\"If alerts flood the team<br/>minimum 1,000 attempts, 3 sd rule\"]:::coral\n    PLAN --> T2[\"If two teams quote 75% and 90%<br/>one written definition on the page\"]:::coral\n    PLAN --> T3[\"If data is 6 hours late<br/>show freshness, pause alerts\"]:::coral\n    RISK[\"Other risks: too many metrics, no owner for definitions\"]:::gray\n    T1 --> RISK\n    T2 --> RISK\n    T3 --> RISK\n    classDef gray fill:#F1EFE8,stroke:#888780,color:#444441\n    classDef purple fill:#EEEDFE,stroke:#7F77DD,color:#3C3489\n    classDef blue fill:#E6F1FB,stroke:#378ADD,color:#0C447C\n    classDef teal fill:#E1F5EE,stroke:#1D9E75,color:#085041\n    classDef coral fill:#FAECE7,stroke:#D85A30,color:#712B13\n    classDef pink fill:#FBEAF0,stroke:#D4537E,color:#72243E\n    classDef amber fill:#FAEEDA,stroke:#BA7517,color:#633806\n",
+      "exampleCharts": [],
+      "exampleTables": [
+        {
+          "title": "Step by step: what to do and why",
+          "headers": [
+            "Step",
+            "What you do",
+            "Why it matters",
+            "In this case"
+          ],
+          "rows": [
+            [
+              "C Clarify",
+              "Name the users and the decision each makes",
+              "Every panel must serve a decision",
+              "Account manager: who to call. Merchant: where to optimize"
+            ],
+            [
+              "L Lay out",
+              "Headline, drill-downs, alerts, definitions",
+              "Gives a simple page structure",
+              "Six headline metrics, drill-downs by issuer, country, scheme, method, time"
+            ],
+            [
+              "E Evaluate",
+              "Check what makes it trusted",
+              "A dashboard nobody trusts is not used",
+              "Definitions, freshness, alert noise, access"
+            ],
+            [
+              "A Assess",
+              "Pick success measures",
+              "Proves it worked",
+              "Requests, time to detect, adoption"
+            ],
+            [
+              "R Recommend",
+              "Phase it and name the owners",
+              "Delivers value early",
+              "Phase 1 top merchants, Phase 2 peers and exports"
+            ]
+          ]
+        },
+        {
+          "title": "The numbers, one simple example",
+          "headers": [
+            "Step",
+            "What we are working out",
+            "The math",
+            "Result"
+          ],
+          "rows": [
+            [
+              "1",
+              "Same 100 orders, three definitions",
+              "90 / 120; 90 / 100; 80 / 100",
+              "75%, 90%, 80%"
+            ],
+            [
+              "2",
+              "Spread of approval at 100 attempts a day (90% baseline)",
+              "sqrt(0.9 x 0.1 / 100)",
+              "3.0 points"
+            ],
+            [
+              "3",
+              "Spread at 1,000 and 10,000 attempts",
+              "sqrt(0.09 / 1,000); sqrt(0.09 / 10,000)",
+              "0.95 and 0.3 points"
+            ],
+            [
+              "4",
+              "False alerts a day, fixed 5-point rule, 10,000 small segments",
+              "5 / 3.0 = 1.67 spreads, about 4.8% of segments",
+              "about 480"
+            ],
+            [
+              "5",
+              "Hours saved",
+              "1,200 x 60% = 720 fewer requests x 2 hours",
+              "1,440 hours"
+            ],
+            [
+              "6",
+              "Value of faster detection",
+              "12 incidents x 4 days x $20K a day",
+              "$960K a month"
+            ],
+            [
+              "7",
+              "Adoption",
+              "1,200 / 2,000",
+              "60% of merchants"
+            ]
+          ]
+        },
+        {
+          "title": "Try changing one number",
+          "headers": [
+            "If this changes...",
+            "Result",
+            "What it tells you"
+          ],
+          "rows": [
+            [
+              "Minimum volume is 1,000, not 100",
+              "Spread 0.95 points, 3 spreads = 2.8 points",
+              "Alerts on real moves only"
+            ],
+            [
+              "Only 30% of requests go away",
+              "360 fewer x 2 hours = 720 hours",
+              "Still worth building, smaller"
+            ],
+            [
+              "Detection improves only 2 days",
+              "12 x 2 x $20K = $480K a month",
+              "Half the value"
+            ],
+            [
+              "Adoption stalls at 30%",
+              "600 of 2,000 merchants",
+              "Review the decisions the page serves"
+            ]
+          ]
+        },
+        {
+          "title": "Algebra and break-even you may be asked",
+          "headers": [
+            "Question you may be asked",
+            "Set up the equation",
+            "Solve"
+          ],
+          "rows": [
+            [
+              "How big must a segment be so a 5-point drop is 3 spreads?",
+              "3 x sqrt(0.09 / n) = 0.05",
+              "n = 324 attempts"
+            ],
+            [
+              "Incidents a month to pay for a team costing $240K a month?",
+              "incidents x 4 days x $20K = $240K",
+              "3 incidents"
+            ],
+            [
+              "Requests that must disappear to save 720 hours?",
+              "requests x 2 hours = 720",
+              "360 requests (30%)"
+            ]
+          ]
+        },
+        {
+          "title": "What could go wrong, and what to do",
+          "headers": [
+            "Risk",
+            "In plain words",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Alerts flood the team",
+              "Small segments swing by chance",
+              "Minimum volume 1,000, 3 spread rule, weekly roll-up for small segments"
+            ],
+            [
+              "Two teams quote different rates",
+              "Same data, different definitions",
+              "One written definition per metric, with an owner"
+            ],
+            [
+              "Data is late",
+              "Alerts fire on stale data",
+              "Show data age, pause alerts when lag passes 1 hour"
+            ],
+            [
+              "Too many metrics",
+              "Nobody knows where to look",
+              "Six headline metrics, the rest in drill-downs"
+            ],
+            [
+              "No proof it worked",
+              "Launch is not success",
+              "Track requests, time to detect, adoption monthly"
+            ]
+          ]
+        },
+        {
+          "title": "Terms in plain words",
+          "headers": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Self-service",
+              "Users answer their own questions without asking the data team"
+            ],
+            [
+              "Authorization (approval) rate",
+              "Approved attempts divided by attempts"
+            ],
+            [
+              "Baseline",
+              "What is normal for a segment"
+            ],
+            [
+              "Standard deviation (spread)",
+              "How much a rate normally wobbles by chance"
+            ],
+            [
+              "Freshness",
+              "How old the data on the page is"
+            ],
+            [
+              "Row-level security",
+              "Each merchant sees only its own rows"
+            ],
+            [
+              "Peer benchmark",
+              "Comparison with similar merchants"
+            ]
+          ]
+        }
+      ],
+      "table": {
+        "title": "Cheat sheet: merchant dashboard case",
+        "headers": [
+          "Do this",
+          "Why",
+          "Example here"
+        ],
+        "rows": [
+          [
+            "Start from decisions",
+            "Keeps the page useful",
+            "Which merchant to call, where to optimize"
+          ],
+          [
+            "One definition per metric",
+            "Builds trust",
+            "75% vs 90% on the same data"
+          ],
+          [
+            "Volume floor on alerts",
+            "Cuts noise",
+            "Minimum 1,000 attempts"
+          ],
+          [
+            "Freshness and access",
+            "Keeps data safe and current",
+            "1 hour, merchant-level access"
+          ],
+          [
+            "Measure adoption",
+            "Proves value",
+            "1,200 of 2,000 merchants"
+          ]
+        ]
+      }
+    },
+    "followups": [
+      {
+        "q": "Why start from decisions and not metrics?",
+        "a": "A page built from the data tends to show everything. A page built from decisions shows what each user needs to act on."
+      },
+      {
+        "q": "How do you stop alert fatigue?",
+        "a": "A minimum volume, a statistical threshold, a short persistence window, and weekly roll-ups for small segments."
+      },
+      {
+        "q": "How do you handle two definitions of approval?",
+        "a": "Agree one, write it on the page with an owner and version, and show the others only when labeled."
+      },
+      {
+        "q": "How do you keep merchants from seeing each other's data?",
+        "a": "Row-level security by merchant ID, with a test that merchant A cannot see merchant B."
+      },
+      {
+        "q": "How do you know it worked?",
+        "a": "Fewer ad-hoc requests, faster time to detect, and monthly active merchants."
+      }
+    ],
+    "pitfalls": [
+      "Starting from the data instead of the decisions.",
+      "Different definitions of the same metric in different places.",
+      "Alerts on small segments with no minimum volume.",
+      "Ignoring freshness, validation and access control.",
+      "Measuring success by launch, not by adoption and fewer requests."
+    ]
+  },
+  {
+    "id": "detect-anomaly",
+    "title": "Detect an Approval Drop Automatically",
+    "track": [
+      "banking"
+    ],
+    "framework": "metric",
+    "difficulty": "Medium",
+    "minutes": 25,
+    "prompt": "How would you build an alert for a sudden drop in approvals from one issuer?",
+    "clarify": [
+      {
+        "q": "Which segments matter: issuer only, or issuer by country and scheme?",
+        "a": "Start with issuer, then add country and scheme. About 500 issuer segments."
+      },
+      {
+        "q": "How fast must we know, and what does a miss cost?",
+        "a": "Within a few hours. Issuer X at 2,000 attempts an hour and $70 an order loses about $8,400 an hour for a 6-point drop."
+      },
+      {
+        "q": "How much volume does a typical issuer have?",
+        "a": "Wide range: from about 100 attempts an hour to 2,000 or more."
+      },
+      {
+        "q": "Is the normal rate different by time of day or weekday?",
+        "a": "Yes. Night and weekend rates differ, so the baseline must follow hour and weekday."
+      },
+      {
+        "q": "Who responds, and is there a runbook?",
+        "a": "The payments operations on-call. No runbook yet."
+      }
+    ],
+    "tables": [
+      {
+        "title": "What the interviewer shares if you ask (assumptions)",
+        "headers": [
+          "Item",
+          "Value",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Issuer X baseline",
+            "90% approval",
+            "By hour and weekday"
+          ],
+          [
+            "Issuer X volume",
+            "2,000 attempts an hour",
+            "$70 average order"
+          ],
+          [
+            "Issuer segments",
+            "about 500",
+            "Checked hourly, 12,000 checks a day"
+          ],
+          [
+            "Small issuer",
+            "100 attempts an hour",
+            "Noisy"
+          ]
+        ]
+      }
+    ],
+    "answer": {
+      "chartTitle": "Worked answer: 3 steps",
+      "speak": [
+        [
+          "Define",
+          "Approval rate by issuer, also by country and scheme, with a baseline by hour and weekday so normal patterns do not fire."
+        ],
+        [
+          "Detect",
+          "Compare the current rate to the expected range at 3 spreads, and ignore segments under about 500 attempts an hour."
+        ],
+        [
+          "Reduce noise",
+          "Require the drop for 2 hours in a row, group related alerts, and rank by lost value."
+        ],
+        [
+          "Respond",
+          "A short runbook: who is told, the first checks (reason codes, recent changes, routing), and fix options."
+        ],
+        [
+          "Evaluate and trade-off",
+          "I'd track false alarms and misses and tune. Sensitive alerts catch problems early but create noise, so the level depends on the cost of a miss."
+        ],
+        [
+          "Headline",
+          "A segment-level baseline with a volume floor and a persistence window, ranked by lost value, balances speed against noise."
+        ]
+      ],
+      "exampleChart": "flowchart TD\n    A[\"Case prompt: build an alert for a sudden drop in approvals from one issuer\"]:::gray\n    A --> S1[\"Step 1: WHAT are we detecting?\"]:::purple\n    S1 --> B1[\"Metric and segment<br/>approval rate by issuer<br/>(also country, scheme)\"]:::blue\n    S1 --> B2[\"Baseline<br/>expected rate by hour and weekday<br/>example: issuer X, 90%, 2,000 attempts an hour\"]:::coral\n    B1 --> D1[\"Normal wobble<br/>sqrt(0.9 × 0.1 ÷ 2,000) = 0.67 points<br/>3 spreads = 2.0 points\"]:::teal\n    B2 --> D2[\"A real drop<br/>90% → 84% = −6 points<br/>= 9 spreads, not chance\"]:::teal\n    D1 --> CHK[\"Check: 6 points is above 2.0, so it fires<br/>lost value 2,000 × 6% × $70 = $8,400 an hour\"]:::amber\n    D2 --> CHK\n    CHK --> S2[\"Step 2: WHY would the alert fail? Check four areas\"]:::purple\n    S2 --> P1[\"Low-volume noise<br/>100 an hour: 3 spreads = 9 points<br/>floor of 500: 4.0 points\"]:::blue\n    S2 --> P2[\"Time patterns<br/>night and weekend differ<br/>baseline by hour and weekday\"]:::coral\n    S2 --> P3[\"Alert fatigue<br/>12,000 checks a day<br/>3 spreads: 16 false alerts a day\"]:::pink\n    S2 --> P4[\"Sensitivity<br/>2 spreads: 273 false alerts a day<br/>3 spreads: 16\"]:::amber\n    S3[\"Step 3: Ideas and recommendation\"]:::purple\n    P1 --> S3\n    P2 --> S3\n    P3 --> S3\n    P4 --> S3\n    S3 --> I1[\"Detect<br/>segment baseline, 3 spreads,<br/>floor of 500 attempts an hour\"]:::blue\n    S3 --> I2[\"Reduce noise<br/>2 hours in a row, group related alerts,<br/>rank by lost value\"]:::blue\n    S3 --> I3[\"Respond and tune<br/>runbook: reason codes, changes, routing<br/>track false alarms and misses\"]:::blue\n    PLAN[\"Plan: 2 hours in a row cuts 16 false alerts to about 0.02 a day<br/>detect in 2 hours: $16,800 lost<br/>a next-day report: $8,400 × 24 = $201,600\"]:::amber\n    I1 --> PLAN\n    I2 --> PLAN\n    I3 --> PLAN\n    PLAN --> T1[\"If the drop is only 2 points<br/>inside 3 spreads (2.0), no alert<br/>add a weekly trend check\"]:::coral\n    PLAN --> T2[\"If a small issuer falls 20 points<br/>below the floor, no alert<br/>roll up weekly\"]:::coral\n    PLAN --> T3[\"If a miss is very costly<br/>use 2 spreads for top issuers<br/>accept more noise there\"]:::coral\n    RISK[\"Other risks: baseline drift, a planned outage looks like a drop\"]:::gray\n    T1 --> RISK\n    T2 --> RISK\n    T3 --> RISK\n    classDef gray fill:#F1EFE8,stroke:#888780,color:#444441\n    classDef purple fill:#EEEDFE,stroke:#7F77DD,color:#3C3489\n    classDef blue fill:#E6F1FB,stroke:#378ADD,color:#0C447C\n    classDef teal fill:#E1F5EE,stroke:#1D9E75,color:#085041\n    classDef coral fill:#FAECE7,stroke:#D85A30,color:#712B13\n    classDef pink fill:#FBEAF0,stroke:#D4537E,color:#72243E\n    classDef amber fill:#FAEEDA,stroke:#BA7517,color:#633806\n",
+      "exampleCharts": [],
+      "exampleTables": [
+        {
+          "title": "Step by step: what to do and why",
+          "headers": [
+            "Step",
+            "What you do",
+            "Why it matters",
+            "In this case"
+          ],
+          "rows": [
+            [
+              "Define",
+              "Pick the metric and segment",
+              "An alert needs one clear thing to watch",
+              "Approval rate by issuer, then country and scheme"
+            ],
+            [
+              "Baseline",
+              "Expected rate by hour and weekday",
+              "Normal patterns must not fire",
+              "Issuer X 90% at 2,000 attempts an hour"
+            ],
+            [
+              "Detect",
+              "Compare to the expected range, with a volume floor",
+              "Separates chance from a real drop",
+              "3 spreads, floor of 500 attempts an hour"
+            ],
+            [
+              "Reduce noise",
+              "Persistence window, grouping, ranking by value",
+              "Keeps the team trusting alerts",
+              "2 hours in a row, rank by lost value"
+            ],
+            [
+              "Respond and tune",
+              "Runbook, then track false alarms and misses",
+              "Closes the loop",
+              "Reason codes, recent changes, routing"
+            ]
+          ]
+        },
+        {
+          "title": "The numbers, one simple example",
+          "headers": [
+            "Step",
+            "What we are working out",
+            "The math",
+            "Result"
+          ],
+          "rows": [
+            [
+              "1",
+              "Normal wobble at 2,000 attempts an hour",
+              "sqrt(0.9 x 0.1 / 2,000)",
+              "0.67 points"
+            ],
+            [
+              "2",
+              "Alert line at 3 spreads",
+              "3 x 0.67",
+              "2.0 points"
+            ],
+            [
+              "3",
+              "A real drop",
+              "90% - 84%",
+              "6 points = 9 spreads"
+            ],
+            [
+              "4",
+              "Lost value per hour",
+              "2,000 x 6% x $70",
+              "$8,400"
+            ],
+            [
+              "5",
+              "False alerts a day at 3 spreads, one check",
+              "12,000 checks x 0.135%",
+              "about 16"
+            ],
+            [
+              "6",
+              "False alerts at 2 spreads",
+              "12,000 x 2.28%",
+              "about 273"
+            ],
+            [
+              "7",
+              "False alerts, 3 spreads, 2 hours in a row",
+              "12,000 x 0.135% x 0.135%",
+              "about 0.02"
+            ],
+            [
+              "8",
+              "Cost of finding it late",
+              "$8,400 x 2 hours; $8,400 x 24 hours",
+              "$16,800 vs $201,600"
+            ]
+          ]
+        },
+        {
+          "title": "Try changing one number",
+          "headers": [
+            "If this changes...",
+            "Result",
+            "What it tells you"
+          ],
+          "rows": [
+            [
+              "Volume is 100 an hour, not 2,000",
+              "One spread 3.0 points, 3 spreads 9 points",
+              "Small segments need a floor or a weekly roll-up"
+            ],
+            [
+              "Floor is 500 an hour",
+              "One spread 1.34 points, 3 spreads 4.0 points",
+              "Detects drops of 4 points or more"
+            ],
+            [
+              "Alert at 2 spreads",
+              "About 273 false alerts a day",
+              "Too noisy"
+            ],
+            [
+              "Drop is 2 points at 2,000 an hour",
+              "Inside 3 spreads (2.0)",
+              "Not alerted. Add a weekly trend check"
+            ]
+          ]
+        },
+        {
+          "title": "Algebra and break-even you may be asked",
+          "headers": [
+            "Question you may be asked",
+            "Set up the equation",
+            "Solve"
+          ],
+          "rows": [
+            [
+              "What volume makes a 5-point drop equal 3 spreads?",
+              "3 x sqrt(0.09 / n) = 0.05",
+              "n = 324 attempts an hour"
+            ],
+            [
+              "How many hours of delay equal a day of lost value?",
+              "$8,400 x h = $201,600",
+              "h = 24"
+            ],
+            [
+              "What drop does a 500-an-hour floor detect at 3 spreads?",
+              "3 x sqrt(0.09 / 500)",
+              "4.0 points"
+            ]
+          ]
+        },
+        {
+          "title": "What could go wrong, and what to do",
+          "headers": [
+            "Risk",
+            "In plain words",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Alerts flood the team",
+              "Chance swings in small segments",
+              "Volume floor, 3 spreads, 2 hours in a row"
+            ],
+            [
+              "Baseline ignores time patterns",
+              "Night looks like a drop",
+              "Baseline by hour and weekday"
+            ],
+            [
+              "Planned outage looks like a drop",
+              "Not a real problem",
+              "Suppress during maintenance windows"
+            ],
+            [
+              "Small issuers never alert",
+              "Below the floor",
+              "Weekly roll-up for small segments"
+            ],
+            [
+              "Nobody acts",
+              "No owner or runbook",
+              "Name an owner, write the first checks"
+            ]
+          ]
+        },
+        {
+          "title": "Terms in plain words",
+          "headers": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Baseline",
+              "What is normal for a segment"
+            ],
+            [
+              "Spread (standard deviation)",
+              "How much a rate normally wobbles by chance"
+            ],
+            [
+              "Control limit",
+              "The edge of the expected range"
+            ],
+            [
+              "Volume floor",
+              "Minimum attempts before an alert can fire"
+            ],
+            [
+              "Persistence window",
+              "How long the drop must last before alerting"
+            ],
+            [
+              "Alert fatigue",
+              "Too many alerts, so people ignore them"
+            ],
+            [
+              "Runbook",
+              "A short checklist for what to do when it fires"
+            ]
+          ]
+        }
+      ],
+      "table": {
+        "title": "Cheat sheet: detect a drop case",
+        "headers": [
+          "Do this",
+          "Why",
+          "Example here"
+        ],
+        "rows": [
+          [
+            "Define metric and segment",
+            "Clear target",
+            "Approval by issuer"
+          ],
+          [
+            "Baseline by hour and weekday",
+            "No false alerts from normal patterns",
+            "Issuer X 90%"
+          ],
+          [
+            "Volume floor",
+            "Cuts noise",
+            "500 attempts an hour"
+          ],
+          [
+            "Persistence and ranking",
+            "Cuts fatigue, focuses on value",
+            "2 hours, rank by lost value"
+          ],
+          [
+            "Track false alarms and misses",
+            "Keeps it tuned",
+            "Review monthly"
+          ]
+        ]
+      }
+    },
+    "followups": [
+      {
+        "q": "Why not just alert at a fixed drop, like 5 points?",
+        "a": "At 100 attempts an hour one spread is 3 points, so a 5-point swing is common by chance. A fixed rule floods small segments and misses nothing big only by accident."
+      },
+      {
+        "q": "What does the persistence window cost you?",
+        "a": "Speed: 2 hours delay costs about $16,800 for issuer X. It cuts false alerts from about 16 a day to about 0.02."
+      },
+      {
+        "q": "How do you rank alerts?",
+        "a": "By estimated lost value: drop size times volume times order value. A big issuer first."
+      },
+      {
+        "q": "How do you know the alert is good?",
+        "a": "Track false alarms and missed events, and tune the threshold and window against the cost of a miss."
+      },
+      {
+        "q": "What is your first check when it fires?",
+        "a": "Decline reason codes, recent changes on our side, then routing to the issuer."
+      }
+    ],
+    "pitfalls": [
+      "A fixed threshold with no volume floor.",
+      "One baseline for all hours and weekdays.",
+      "Alerting on every segment with no ranking by value.",
+      "No owner or runbook for the alert.",
+      "Never measuring false alarms and misses."
+    ]
+  },
+  {
+    "id": "prioritize-initiatives",
+    "title": "Prioritize Three Initiatives",
+    "track": [
+      "banking",
+      "tech"
+    ],
+    "framework": "metric",
+    "difficulty": "Easy",
+    "minutes": 20,
+    "prompt": "You can fund one initiative this quarter. Which one? A: Smart retries, +0.30pp lift on $4B a year, 70% confidence, 2 weeks. B: New routing logic, +0.50pp on $1B, 50%, 6 weeks. C: Fix a data field, +0.10pp on $8B, 90%, 1 week.",
+    "clarify": [
+      {
+        "q": "Is the lift in approval rate points on the volume shown, and is volume annual?",
+        "a": "Yes. Lift in approval rate points, volume per year."
+      },
+      {
+        "q": "Can we fund more than one if the effort is small?",
+        "a": "One initiative is funded this quarter. Ask what is possible after."
+      },
+      {
+        "q": "What is the value of an extra approved dollar?",
+        "a": "Use extra approved volume for ranking, then convert with margin per approved dollar."
+      },
+      {
+        "q": "Are there dependencies between the initiatives?",
+        "a": "Possibly. The data fix in C might raise A's baseline."
+      },
+      {
+        "q": "How reliable are the lift and confidence numbers?",
+        "a": "They are estimates from past tests and judgment."
+      }
+    ],
+    "tables": [
+      {
+        "title": "What the interviewer shares if you ask",
+        "headers": [
+          "Initiative",
+          "Expected lift",
+          "Annual volume",
+          "Confidence",
+          "Effort"
+        ],
+        "rows": [
+          [
+            "A: Smart retries",
+            "+0.30pp",
+            "$4B",
+            "70%",
+            "2 weeks"
+          ],
+          [
+            "B: New routing logic",
+            "+0.50pp",
+            "$1B",
+            "50%",
+            "6 weeks"
+          ],
+          [
+            "C: Fix data field",
+            "+0.10pp",
+            "$8B",
+            "90%",
+            "1 week"
+          ]
+        ]
+      }
+    ],
+    "answer": {
+      "chartTitle": "Worked answer: 3 steps",
+      "speak": [
+        [
+          "Clarify",
+          "One quarter, one funded initiative. I'll compare value per week of effort, adjusted for confidence."
+        ],
+        [
+          "Evaluate",
+          "Extra approved volume: A $12M, B $5M, C $8M. Weighted by confidence: A $8.4M, B $2.5M, C $7.2M."
+        ],
+        [
+          "Assess",
+          "Per week of effort: C $7.2M, A $4.2M, B about $0.4M."
+        ],
+        [
+          "Recommend",
+          "Do C first, since it is fast and highly likely, then A. B has the lowest value per week and the lowest confidence, so run a small pilot before committing."
+        ],
+        [
+          "Caveats",
+          "These are estimates, so I'd validate the lift assumptions, check dependencies (the fix in C might raise A's baseline), and revisit after results."
+        ]
+      ],
+      "exampleChart": "flowchart TD\n    A[\"Case prompt: you can fund one initiative this quarter. Which one?\"]:::gray\n    A --> S1[\"Step 1: WHAT is each worth?\"]:::purple\n    S1 --> B1[\"Extra approved volume<br/>A: 0.30% × $4B = $12M<br/>B: 0.50% × $1B = $5M<br/>C: 0.10% × $8B = $8M\"]:::blue\n    S1 --> B2[\"Effort<br/>A: 2 weeks<br/>B: 6 weeks<br/>C: 1 week\"]:::coral\n    B1 --> D1[\"Confidence-weighted<br/>A: $12M × 70% = $8.4M<br/>B: $5M × 50% = $2.5M<br/>C: $8M × 90% = $7.2M\"]:::teal\n    B2 --> D2[\"Per week of effort<br/>A: $8.4M ÷ 2 = $4.2M<br/>B: $2.5M ÷ 6 = $0.4M<br/>C: $7.2M ÷ 1 = $7.2M\"]:::teal\n    D1 --> CHK[\"Rank per week: C $7.2M, A $4.2M, B $0.4M<br/>B is lowest on value and confidence\"]:::amber\n    D2 --> CHK\n    CHK --> S2[\"Step 2: WHAT could change the ranking? Check four areas\"]:::purple\n    S2 --> P1[\"Lift estimates<br/>they are guesses,<br/>validate the assumptions\"]:::blue\n    S2 --> P2[\"Dependencies<br/>the fix in C may<br/>raise A's baseline\"]:::coral\n    S2 --> P3[\"Volume is not profit<br/>convert with margin<br/>per $ approved\"]:::pink\n    S2 --> P4[\"Capacity<br/>one funded this quarter,<br/>others wait\"]:::amber\n    S3[\"Step 3: Ideas and recommendation\"]:::purple\n    P1 --> S3\n    P2 --> S3\n    P3 --> S3\n    P4 --> S3\n    S3 --> I1[\"Do C first<br/>1 week, 90% confidence, $7.2M\"]:::blue\n    S3 --> I2[\"Then A<br/>2 weeks, 70% confidence, $8.4M\"]:::blue\n    S3 --> I3[\"Pilot B<br/>small test before 6 weeks of work\"]:::blue\n    PLAN[\"Plan: C + A = $7.2M + $8.4M = $15.6M weighted in 3 weeks<br/>B alone: 6 weeks for $2.5M<br/>Revisit after results\"]:::amber\n    I1 --> PLAN\n    I2 --> PLAN\n    I3 --> PLAN\n    PLAN --> T1[\"If C's lift is half (0.05pp)<br/>$4M × 90% = $3.6M a week<br/>A at $4.2M moves first\"]:::coral\n    PLAN --> T2[\"If C raises A's baseline<br/>A's lift may shrink<br/>re-estimate A after C\"]:::coral\n    PLAN --> T3[\"If B's confidence were 80%<br/>$4.0M ÷ 6 = $0.67M a week<br/>still last\"]:::coral\n    RISK[\"Other risks: estimates are guesses, results arrive late\"]:::gray\n    T1 --> RISK\n    T2 --> RISK\n    T3 --> RISK\n    classDef gray fill:#F1EFE8,stroke:#888780,color:#444441\n    classDef purple fill:#EEEDFE,stroke:#7F77DD,color:#3C3489\n    classDef blue fill:#E6F1FB,stroke:#378ADD,color:#0C447C\n    classDef teal fill:#E1F5EE,stroke:#1D9E75,color:#085041\n    classDef coral fill:#FAECE7,stroke:#D85A30,color:#712B13\n    classDef pink fill:#FBEAF0,stroke:#D4537E,color:#72243E\n    classDef amber fill:#FAEEDA,stroke:#BA7517,color:#633806\n",
+      "exampleCharts": [],
+      "exampleTables": [
+        {
+          "title": "Step by step: what to do and why",
+          "headers": [
+            "Step",
+            "What you do",
+            "Why it matters",
+            "In this case"
+          ],
+          "rows": [
+            [
+              "Value",
+              "Lift x volume",
+              "Puts all options in dollars",
+              "A $12M, B $5M, C $8M"
+            ],
+            [
+              "Risk",
+              "Multiply by confidence",
+              "Likely value, not best case",
+              "A $8.4M, B $2.5M, C $7.2M"
+            ],
+            [
+              "Effort",
+              "Divide by weeks",
+              "Fits a limited quarter",
+              "A $4.2M, B $0.4M, C $7.2M a week"
+            ],
+            [
+              "Rank",
+              "Highest value per week first",
+              "Clear order",
+              "C, then A, then B"
+            ],
+            [
+              "Caveats",
+              "Estimates, dependencies, revisit",
+              "Honest about uncertainty",
+              "C may raise A's baseline"
+            ]
+          ]
+        },
+        {
+          "title": "The numbers, one simple example",
+          "headers": [
+            "Step",
+            "What we are working out",
+            "The math",
+            "Result"
+          ],
+          "rows": [
+            [
+              "1",
+              "Extra approved volume",
+              "0.30% x $4B; 0.50% x $1B; 0.10% x $8B",
+              "$12M, $5M, $8M"
+            ],
+            [
+              "2",
+              "Confidence-weighted",
+              "$12M x 70%; $5M x 50%; $8M x 90%",
+              "$8.4M, $2.5M, $7.2M"
+            ],
+            [
+              "3",
+              "Per week of effort",
+              "$8.4M / 2; $2.5M / 6; $7.2M / 1",
+              "$4.2M, $0.4M, $7.2M"
+            ],
+            [
+              "4",
+              "C then A together",
+              "$7.2M + $8.4M in 3 weeks",
+              "$15.6M"
+            ]
+          ]
+        },
+        {
+          "title": "Try changing one number",
+          "headers": [
+            "If this changes...",
+            "Result",
+            "What it tells you"
+          ],
+          "rows": [
+            [
+              "C's lift is half (0.05pp)",
+              "$4M x 90% = $3.6M a week",
+              "A at $4.2M moves first"
+            ],
+            [
+              "B's confidence is 80%",
+              "$4.0M / 6 = $0.67M a week",
+              "Still last"
+            ],
+            [
+              "C raises A's baseline",
+              "A's lift may shrink",
+              "Re-estimate A after C"
+            ],
+            [
+              "Only value matters, not effort",
+              "A has the highest weighted value, $8.4M",
+              "Effort changes the order"
+            ]
+          ]
+        },
+        {
+          "title": "Algebra and break-even you may be asked",
+          "headers": [
+            "Question you may be asked",
+            "Set up the equation",
+            "Solve"
+          ],
+          "rows": [
+            [
+              "What confidence makes B tie with A per week?",
+              "$5M x c / 6 = $4.2M",
+              "c = 504%, impossible, so B cannot tie"
+            ],
+            [
+              "What lift for C makes it tie A per week?",
+              "$8B x lift x 90% = $4.2M",
+              "lift = 0.058pp"
+            ],
+            [
+              "How many weeks for B to tie C?",
+              "$2.5M / w = $7.2M",
+              "w = 0.35 weeks"
+            ]
+          ]
+        },
+        {
+          "title": "What could go wrong, and what to do",
+          "headers": [
+            "Risk",
+            "In plain words",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Lift estimates are guesses",
+              "Real lift may differ",
+              "Validate with a test or past results"
+            ],
+            [
+              "Dependencies",
+              "C may change A's baseline",
+              "Re-estimate A after C"
+            ],
+            [
+              "Volume is not profit",
+              "Extra approved dollars are not margin",
+              "Convert with margin per approved dollar"
+            ],
+            [
+              "Ranking on raw volume only",
+              "Picks the long, risky one",
+              "Use confidence and effort"
+            ],
+            [
+              "No revisit",
+              "Results arrive late",
+              "Check results and re-rank"
+            ]
+          ]
+        },
+        {
+          "title": "Terms in plain words",
+          "headers": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Lift",
+              "Gain in approval rate, in percentage points"
+            ],
+            [
+              "Confidence",
+              "How likely the lift is to happen as estimated"
+            ],
+            [
+              "Expected value",
+              "Value times probability"
+            ],
+            [
+              "Effort",
+              "Weeks of work to deliver"
+            ],
+            [
+              "Value per week",
+              "Expected value divided by effort"
+            ],
+            [
+              "Pilot",
+              "A small test before committing"
+            ],
+            [
+              "Baseline",
+              "Where the metric starts before the change"
+            ]
+          ]
+        }
+      ],
+      "table": {
+        "title": "Cheat sheet: prioritization case",
+        "headers": [
+          "Do this",
+          "Why",
+          "Example here"
+        ],
+        "rows": [
+          [
+            "Lift x volume",
+            "Common dollars",
+            "A $12M, B $5M, C $8M"
+          ],
+          [
+            "x Confidence",
+            "Likely value",
+            "A $8.4M, B $2.5M, C $7.2M"
+          ],
+          [
+            "/ Effort",
+            "Fits the quarter",
+            "C $7.2M a week"
+          ],
+          [
+            "Say the caveats",
+            "Shows judgment",
+            "Dependencies, validate lifts"
+          ],
+          [
+            "Pilot the weak one",
+            "Limits risk",
+            "Pilot B"
+          ]
+        ]
+      }
+    },
+    "followups": [
+      {
+        "q": "Why not pick A, the highest weighted value?",
+        "a": "A is worth $8.4M but takes 2 weeks. C is worth $7.2M in 1 week, and after C you can still fit A in the quarter. Together $15.6M in 3 weeks."
+      },
+      {
+        "q": "What would make you pick B?",
+        "a": "A much better confidence, a pilot proving the lift, or a strategic reason. At 80% confidence it is still only $0.67M a week."
+      },
+      {
+        "q": "How do you test the lift assumptions?",
+        "a": "Look at past tests, run a small holdout, and read results by segment before scaling."
+      },
+      {
+        "q": "What if the fix in C raises A's baseline?",
+        "a": "A's lift would shrink because there is less left to gain. Re-estimate A after C ships."
+      },
+      {
+        "q": "How do you turn extra approved volume into profit?",
+        "a": "Multiply by margin per approved dollar, and subtract any extra fraud or cost."
+      }
+    ],
+    "pitfalls": [
+      "Ranking by raw lift or raw volume only.",
+      "Ignoring confidence and effort.",
+      "Treating estimates as facts.",
+      "Missing dependencies between initiatives.",
+      "Calling volume profit."
     ]
   }
 ];

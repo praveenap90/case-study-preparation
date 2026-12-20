@@ -8449,5 +8449,1826 @@ DATA.guess = {
     ]
    ]
   }
+ },
+ "cheaper-routing": {
+  "title": "Annual savings from cheaper routing",
+  "lead": "Split the segment by card group, work each group's volume, share that moves and saving, add them up, then set an approval guardrail per group. Figures are illustrative assumptions.",
+  "chart": "flowchart TD\nC[\"C: Clarify<br/>Annual savings from moving part of a card segment to a cheaper route<br/>Assume $5B a year, 40% can move, 0.10 points cheaper on average\"]\nC --> P[\"Card segment volume<br/>$5B a year\"]\nP --> G1[\"Domestic debit: $2B<br/>50% moves = $1.0B<br/>x 0.12 points = <b>$1.20M</b>\"]\nP --> G2[\"Domestic credit: $2B<br/>40% moves = $0.8B<br/>x 0.08 points = <b>$0.64M</b>\"]\nP --> G3[\"Cross-border: $1B<br/>20% moves = $0.2B<br/>x 0.08 points = <b>$0.16M</b>\"]\nE[\"E: Evaluate<br/>Add the groups, then set an approval guardrail for each\"]\nG1 --> E\nG2 --> E\nG3 --> E\nE --> R[\"Annual saving<br/>$1.20M + $0.64M + $0.16M = <b>$2.0M a year</b><br/>moved $2.0B of $5B = 40%, blended 0.10 points\"]\nR --> Z1[\"Guardrail: debit<br/>break-even approval drop<br/>0.12 / 20% margin = <b>0.6 points</b>\"]\nR --> Z2[\"Guardrail: credit<br/>0.08 / 20% = <b>0.4 points</b>\"]\nR --> Z3[\"Guardrail: cross-border<br/>0.08 / 20% = <b>0.4 points</b>\"]\nX[\"Pilot each group<br/>Stop a group if approval falls more than its break-even\"]\nZ1 --> X\nZ2 --> X\nZ3 --> X\nclassDef c1 fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#000;\nclassDef c2 fill:#E8F5E9,stroke:#43A047,stroke-width:2px,color:#000;\nclassDef c3 fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#000;\nclassDef c4 fill:#EDE7F6,stroke:#5E35B1,stroke-width:2px,color:#000;\nclassDef c5 fill:#FFFDE7,stroke:#F9A825,stroke-width:2px,color:#000;\n\nclass C,P c1;\nclass G1,G2,G3 c2;\nclass E c3;\nclass R c5;\nclass Z1,Z2,Z3 c4;\nclass X c1;",
+  "pushChart": "flowchart LR\nB[\"Base answer<br/>$2M a year\"] --> P{\"Interviewer pushback\"}\nP --> Q1[\"Only 20% can move<br/>$5B x 20% x 0.001<br/>= about <b>$1M</b>\"]\nP --> Q2[\"60% can move<br/>$5B x 60% x 0.001<br/>= about <b>$3M</b>\"]\nP --> Q3[\"Route is only 0.05 points cheaper<br/>$5B x 40% x 0.0005<br/>= about <b>$1M</b>\"]\nP --> Q4[\"Both are lower: 20% and 0.05 points<br/>$5B x 20% x 0.0005<br/>= about <b>$0.5M</b>\"]\nP --> Q5[\"Approval falls 0.5 points<br/>$2B x 0.5% x 20% = $2M lost<br/>net = about <b>$0</b>\"]\nQ1 --> R[\"Updated range<br/>about $0.5M to $3M a year\"]\nQ2 --> R\nQ3 --> R\nQ4 --> R\nQ5 --> R\nR --> S[\"Say: the answer is most sensitive to<br/>how much volume can move and whether approval holds\"]\nclassDef base fill:#dbeafe,stroke:#2563eb,color:#000\nclassDef push fill:#fee2e2,stroke:#dc2626,color:#000\nclassDef out fill:#dcfce7,stroke:#16a34a,color:#000\nclass B base\nclass P,Q1,Q2,Q3,Q4,Q5 push\nclass R,S out",
+  "table": {
+   "title": "Savings by card group",
+   "headers": [
+    "Card group",
+    "Volume",
+    "Share that moves",
+    "Volume moved",
+    "Saving each",
+    "Saving a year",
+    "Share of saving"
+   ],
+   "rows": [
+    [
+     "Domestic debit",
+     "$2B",
+     "50%",
+     "$1.0B",
+     "0.12 points",
+     "$1.20M",
+     "60%"
+    ],
+    [
+     "Domestic credit",
+     "$2B",
+     "40%",
+     "$0.8B",
+     "0.08 points",
+     "$0.64M",
+     "32%"
+    ],
+    [
+     "Cross-border",
+     "$1B",
+     "20%",
+     "$0.2B",
+     "0.08 points",
+     "$0.16M",
+     "8%"
+    ],
+    [
+     "Total",
+     "$5B",
+     "40%",
+     "$2.0B",
+     "0.10 blended",
+     "$2.00M",
+     "100%"
+    ]
+   ]
+  },
+  "pushMath": {
+   "title": "Pushback math (base about $2M a year)",
+   "headers": [
+    "Pushback",
+    "Calculation",
+    "Result"
+   ],
+   "rows": [
+    [
+     "Only 20% can move",
+     "$5B x 20% x 0.001",
+     "about $1M"
+    ],
+    [
+     "60% can move",
+     "$5B x 60% x 0.001",
+     "about $3M"
+    ],
+    [
+     "Route is only 0.05 points cheaper",
+     "$5B x 40% x 0.0005",
+     "about $1M"
+    ],
+    [
+     "Both lower: 20% and 0.05 points",
+     "$5B x 20% x 0.0005",
+     "about $0.5M"
+    ],
+    [
+     "Approval falls 0.5 points (20% margin assumed)",
+     "$2B x 0.5% x 20% = $2M lost vs $2M saved",
+     "net about $0"
+    ]
+   ]
+  },
+  "sample": [
+   [
+    "Clarify",
+    "I'll estimate the annual savings from moving part of a card segment to a route that is 0.10 percentage points cheaper. Is it fine to assume $5B a year on the segment?"
+   ],
+   [
+    "Approach",
+    "Top-down: segment volume, times the share that can move, times the saving per dollar."
+   ],
+   [
+    "Inputs",
+    "$5B a year, split as $2B domestic debit, $2B domestic credit and $1B cross-border. About 50%, 40% and 20% of each can move, at savings of 0.12, 0.08 and 0.08 points. These splits are my assumptions, chosen so the total is 40% moved at 0.10 points."
+   ],
+   [
+    "Calculation",
+    "Debit: $1.0B moved x 0.12% is $1.20M. Credit: $0.8B x 0.08% is $0.64M. Cross-border: $0.2B x 0.08% is $0.16M. Total $2.0M a year, from $2.0B moved."
+   ],
+   [
+    "Cross-check",
+    "Approval is the guardrail. With a 20% margin, the saving is erased if approval falls more than saving divided by margin: 0.6 points for debit, 0.4 for credit and cross-border. So I'd pilot each group and stop it if approval drops past that."
+   ],
+   [
+    "Sanity check",
+    "The risk is approval. With a 20% margin, an approval drop of 0.5 points on the moved volume erases the saving, so I'd pilot on a slice and compare approval before moving more."
+   ]
+  ],
+  "extraTables": [
+   {
+    "title": "Why saving share is not volume share",
+    "headers": [
+     "Group",
+     "Share of segment volume",
+     "Share of saving",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Domestic debit",
+      "40%",
+      "60%",
+      "Half of it can move and it saves the most per dollar"
+     ],
+     [
+      "Domestic credit",
+      "40%",
+      "32%",
+      "Same volume, but a smaller saving per dollar"
+     ],
+     [
+      "Cross-border",
+      "20%",
+      "8%",
+      "Little of it can move"
+     ]
+    ]
+   },
+   {
+    "title": "Approval guardrail by group (20% margin, an assumption)",
+    "headers": [
+     "Group",
+     "Saving each",
+     "Break-even approval drop",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "Domestic debit",
+      "0.12 points",
+      "0.6 points",
+      "Stop if approval falls more than 0.6 points"
+     ],
+     [
+      "Domestic credit",
+      "0.08 points",
+      "0.4 points",
+      "Stop if approval falls more than 0.4 points"
+     ],
+     [
+      "Cross-border",
+      "0.08 points",
+      "0.4 points",
+      "Stop if approval falls more than 0.4 points"
+     ]
+    ]
+   },
+   {
+    "title": "The math, step by step",
+    "headers": [
+     "Step",
+     "What we work out",
+     "The math",
+     "Result"
+    ],
+    "rows": [
+     [
+      "1",
+      "Volume moved by group",
+      "$2B x 50% + $2B x 40% + $1B x 20%",
+      "$1.0B + $0.8B + $0.2B = $2.0B"
+     ],
+     [
+      "2",
+      "Saving by group",
+      "$1.0B x 0.12% + $0.8B x 0.08% + $0.2B x 0.08%",
+      "$1.20M + $0.64M + $0.16M"
+     ],
+     [
+      "3",
+      "Total saving",
+      "$1.20M + $0.64M + $0.16M",
+      "$2.0M a year"
+     ],
+     [
+      "4",
+      "Blended saving",
+      "$2.0M / $2.0B moved",
+      "0.10 points"
+     ],
+     [
+      "5",
+      "Share of segment",
+      "$2.0M / $5B",
+      "4 basis points"
+     ]
+    ]
+   }
+  ]
+ },
+ "chargeback-cost": {
+  "title": "Cost of chargebacks",
+  "lead": "Split transactions by channel, price the chargebacks in each, add them up, then price the cut by channel. Figures are illustrative assumptions.",
+  "chart": "flowchart TD\nC[\"C: Clarify<br/>Monthly cost of chargebacks, and the value of a cut<br/>Assume 20M transactions, $50 order, 0.5% rate, $65 per chargeback\"]\nC --> P[\"Transactions<br/>20M a month\"]\nP --> G1[\"Online (card not present): 8M<br/>x 0.9% = 72,000 chargebacks<br/>x $65 = <b>$4.68M</b>\"]\nP --> G2[\"In-app and subscriptions: 4M<br/>x 0.5% = 20,000 chargebacks<br/>x $65 = <b>$1.30M</b>\"]\nP --> G3[\"In-store: 8M<br/>x 0.1% = 8,000 chargebacks<br/>x $65 = <b>$0.52M</b>\"]\nE[\"E: Evaluate<br/>Add the groups, then price the cut by group\"]\nG1 --> E\nG2 --> E\nG3 --> E\nE --> R[\"Monthly cost<br/>72,000 + 20,000 + 8,000 = 100,000 chargebacks (0.5%)<br/>$4.68M + $1.30M + $0.52M = <b>$6.5M a month</b>\"]\nR --> Z1[\"Cut online to 0.5%<br/>32,000 fewer x $65<br/>saves <b>$2.08M</b>\"]\nR --> Z2[\"Cut in-app to 0.3%<br/>8,000 fewer x $65<br/>saves <b>$0.52M</b>\"]\nR --> Z3[\"In-store stays 0.1%<br/>no change<br/>saves <b>$0</b>\"]\nX[\"Total saving<br/>$2.08M + $0.52M = <b>$2.6M a month</b><br/>60,000 chargebacks = 0.3%, $3.9M a month\"]\nZ1 --> X\nZ2 --> X\nZ3 --> X\nclassDef c1 fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#000;\nclassDef c2 fill:#E8F5E9,stroke:#43A047,stroke-width:2px,color:#000;\nclassDef c3 fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#000;\nclassDef c4 fill:#EDE7F6,stroke:#5E35B1,stroke-width:2px,color:#000;\nclassDef c5 fill:#FFFDE7,stroke:#F9A825,stroke-width:2px,color:#000;\n\nclass C,P c1;\nclass G1,G2,G3 c2;\nclass E c3;\nclass R c5;\nclass Z1,Z2,Z3 c4;\nclass X c1;",
+  "pushChart": "flowchart LR\nB[\"Base answer<br/>$6.5M a month<br/>0.5% rate\"] --> P{\"Interviewer pushback\"}\nP --> Q1[\"Fees are $25, not $15<br/>100,000 x ($50 + $25)<br/>= about <b>$7.5M</b>\"]\nP --> Q2[\"Order is $80<br/>100,000 x ($80 + $15)<br/>= about <b>$9.5M</b>\"]\nP --> Q3[\"Rate is 0.8%<br/>20M x 0.8% = 160,000 x $65<br/>= about <b>$10.4M</b>\"]\nP --> Q4[\"Rate near the 1% scheme line<br/>200,000 x $65<br/>= about <b>$13.0M</b>\"]\nP --> Q5[\"Cut to only 0.4%<br/>20,000 fewer x $65<br/>saving about <b>$1.3M</b>\"]\nQ1 --> R[\"Updated range<br/>about $6.5M to $13M a month<br/>cut saves about $1.3M to $2.6M\"]\nQ2 --> R\nQ3 --> R\nQ4 --> R\nQ5 --> R\nR --> S[\"Say: the answer is most sensitive to<br/>the chargeback rate and the cost per chargeback\"]\nclassDef base fill:#dbeafe,stroke:#2563eb,color:#000\nclassDef push fill:#fee2e2,stroke:#dc2626,color:#000\nclassDef out fill:#dcfce7,stroke:#16a34a,color:#000\nclass B base\nclass P,Q1,Q2,Q3,Q4,Q5 push\nclass R,S out",
+  "table": {
+   "title": "Chargebacks by channel",
+   "headers": [
+    "Channel",
+    "Transactions",
+    "Rate",
+    "Chargebacks",
+    "Cost each",
+    "Cost a month",
+    "Share of cost"
+   ],
+   "rows": [
+    [
+     "Online (card not present)",
+     "8M",
+     "0.9%",
+     "72,000",
+     "$65",
+     "$4.68M",
+     "72%"
+    ],
+    [
+     "In-app and subscriptions",
+     "4M",
+     "0.5%",
+     "20,000",
+     "$65",
+     "$1.30M",
+     "20%"
+    ],
+    [
+     "In-store",
+     "8M",
+     "0.1%",
+     "8,000",
+     "$65",
+     "$0.52M",
+     "8%"
+    ],
+    [
+     "Total",
+     "20M",
+     "0.5% blended",
+     "100,000",
+     "$65",
+     "$6.50M",
+     "100%"
+    ]
+   ]
+  },
+  "pushMath": {
+   "title": "Pushback math (base about $6.5M a month)",
+   "headers": [
+    "Pushback",
+    "Calculation",
+    "Result"
+   ],
+   "rows": [
+    [
+     "Fees are $25",
+     "100,000 x ($50 + $25)",
+     "about $7.5M"
+    ],
+    [
+     "Order is $80",
+     "100,000 x ($80 + $15)",
+     "about $9.5M"
+    ],
+    [
+     "Rate is 0.8%",
+     "20M x 0.8% x $65",
+     "about $10.4M"
+    ],
+    [
+     "Rate is 1.0%",
+     "20M x 1.0% x $65",
+     "about $13.0M"
+    ],
+    [
+     "Cut to only 0.4%",
+     "(100,000 - 80,000) x $65",
+     "saving about $1.3M"
+    ]
+   ]
+  },
+  "sample": [
+   [
+    "Opening statement",
+    "I'll estimate what chargebacks cost a merchant each month, and what a cut in the rate would be worth. I'll count the chargebacks first, then price each one, then check the size. I'll say my assumptions out loud, and you can change any of them."
+   ],
+   [
+    "Approach (and why)",
+    "I'll split transactions by channel, because online, in-app and in-store have very different chargeback rates, then price each group at $65 per chargeback and add them. One blended rate hides where the cost sits and where a cut is easiest."
+   ],
+   [
+    "Inputs",
+    "20M transactions a month: 8M online at 0.9%, 4M in-app and subscriptions at 0.5%, and 8M in-store at 0.1%. A chargeback costs the $50 sale plus about $15 in fees, so $65. The channel split is my assumption, chosen so the blended rate is 0.5%."
+   ],
+   [
+    "Calculation",
+    "Online: 72,000 x $65 is $4.68M. In-app: 20,000 x $65 is $1.30M. In-store: 8,000 x $65 is $0.52M. Total 100,000 chargebacks and $6.5M a month, about $78M a year."
+   ],
+   [
+    "Cross-check",
+    "To reach 0.3%, I'd target the channels where the cost sits: online to 0.5% saves $2.08M and in-app to 0.3% saves $0.52M, and in-store stays put. That is 40,000 fewer chargebacks, a saving of $2.6M a month."
+   ],
+   [
+    "Sanity check",
+    "Sales are 20M x $50 = $1B a month, so $6.5M is 0.65% of sales. That is small as a share, but it is real money, and each chargeback costs more than the order itself."
+   ],
+   [
+    "So what",
+    "If we cut the rate to 0.3%, that is 60,000 chargebacks and $3.9M, so a saving of $2.6M a month, about $31M a year."
+   ],
+   [
+    "Closing statement",
+    "So chargebacks cost about $6.5M a month. The two inputs that move the answer most are the chargeback rate and the cost of one chargeback, so those are the first two I'd confirm with real data. A cut to 0.3% is worth about $2.6M a month, which tells us how much we could spend on fraud tools, as long as stricter rules do not add false declines that give the gain back."
+   ],
+   [
+    "Why give the approach first",
+    "Saying the path before the numbers lets the interviewer follow you, correct a wrong assumption early, and see that you have a structure. The number matters less than a clear, checkable path."
+   ]
+  ],
+  "extraTables": [
+   {
+    "title": "Why cost share is not transaction share",
+    "headers": [
+     "Channel",
+     "Share of transactions",
+     "Share of cost",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Online",
+      "40%",
+      "72%",
+      "Card-not-present is easiest to dispute and to defraud"
+     ],
+     [
+      "In-app and subscriptions",
+      "20%",
+      "20%",
+      "Matches its share of transactions"
+     ],
+     [
+      "In-store",
+      "40%",
+      "8%",
+      "Chip and PIN make disputes rare"
+     ]
+    ]
+   },
+   {
+    "title": "Price the cut to 0.3% by channel",
+    "headers": [
+     "Channel",
+     "Rate now",
+     "Rate target",
+     "Chargebacks avoided",
+     "Saving a month"
+    ],
+    "rows": [
+     [
+      "Online",
+      "0.9%",
+      "0.5%",
+      "32,000",
+      "$2.08M"
+     ],
+     [
+      "In-app and subscriptions",
+      "0.5%",
+      "0.3%",
+      "8,000",
+      "$0.52M"
+     ],
+     [
+      "In-store",
+      "0.1%",
+      "0.1%",
+      "0",
+      "$0"
+     ],
+     [
+      "Total",
+      "0.5%",
+      "0.3%",
+      "40,000",
+      "$2.60M"
+     ]
+    ]
+   },
+   {
+    "title": "The math, step by step",
+    "headers": [
+     "Step",
+     "What we work out",
+     "The math",
+     "Result"
+    ],
+    "rows": [
+     [
+      "1",
+      "Chargebacks by channel",
+      "8M x 0.9% + 4M x 0.5% + 8M x 0.1%",
+      "72,000 + 20,000 + 8,000"
+     ],
+     [
+      "2",
+      "Total and blended rate",
+      "100,000 / 20M",
+      "0.5%"
+     ],
+     [
+      "3",
+      "Cost of one chargeback",
+      "$50 sale + $15 fees",
+      "$65"
+     ],
+     [
+      "4",
+      "Monthly cost",
+      "100,000 x $65",
+      "$6.5M"
+     ],
+     [
+      "5",
+      "Chargebacks at target rates",
+      "8M x 0.5% + 4M x 0.3% + 8M x 0.1%",
+      "40,000 + 12,000 + 8,000 = 60,000 (0.3%)"
+     ],
+     [
+      "6",
+      "Monthly saving",
+      "40,000 x $65",
+      "$2.6M (about $31M a year)"
+     ]
+    ]
+   }
+  ]
+ },
+ "false-declines": {
+  "title": "Cost of false declines",
+  "lead": "Split legitimate attempts by customer type, work each group's false declines and lost shoppers, add them up, then find where the prize is. Figures are illustrative assumptions.",
+  "chart": "flowchart TD\nC[\"C: Clarify<br/>Monthly sales lost to false declines<br/>Assume 4M legitimate attempts, 2% wrongly declined, $80 order\"]\nC --> P[\"Legitimate attempts<br/>4M a month\"]\nP --> G1[\"New customers: 0.8M<br/>5% wrongly declined = 40,000<br/>80% never return = 32,000<br/>x $80 = <b>$2.56M</b>\"]\nP --> G2[\"Returning customers: 3.2M<br/>1.25% wrongly declined = 40,000<br/>40% never return = 16,000<br/>x $80 = <b>$1.28M</b>\"]\nE[\"E: Evaluate<br/>Add the groups, then find where the prize is\"]\nG1 --> E\nG2 --> E\nE --> R[\"Lost sales<br/>$2.56M + $1.28M = <b>about $3.8M a month</b><br/>80,000 declined (2%), 48,000 lost for good (60%)\"]\nR --> Z1[\"Halve new-customer false declines<br/>to 2.5%: 16,000 fewer lost<br/>saves <b>$1.28M</b>\"]\nR --> Z2[\"Halve returning false declines<br/>to 0.625%: 8,000 fewer lost<br/>saves <b>$0.64M</b>\"]\nX[\"Start with new customers<br/>twice the saving of the returning fix, from 20% of attempts\"]\nZ1 --> X\nZ2 --> X\nclassDef c1 fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#000;\nclassDef c2 fill:#E8F5E9,stroke:#43A047,stroke-width:2px,color:#000;\nclassDef c3 fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#000;\nclassDef c4 fill:#EDE7F6,stroke:#5E35B1,stroke-width:2px,color:#000;\nclassDef c5 fill:#FFFDE7,stroke:#F9A825,stroke-width:2px,color:#000;\n\nclass C,P c1;\nclass G1,G2 c2;\nclass E c3;\nclass R c5;\nclass Z1,Z2 c4;\nclass X c1;",
+  "pushChart": "flowchart LR\nB[\"Base answer<br/>about $3.8M a month<br/>60% never return\"] --> P{\"Interviewer pushback\"}\nP --> Q1[\"Only 30% never return<br/>80,000 x 30% = 24,000 x $80<br/>= about <b>$1.9M</b>\"]\nP --> Q2[\"80% never return<br/>80,000 x 80% = 64,000 x $80<br/>= about <b>$5.1M</b>\"]\nP --> Q3[\"Order is $120<br/>48,000 x $120<br/>= about <b>$5.8M</b>\"]\nP --> Q4[\"False decline rate is 1%<br/>40,000 x 60% = 24,000 x $80<br/>= about <b>$1.9M</b>\"]\nP --> Q5[\"Count profit, 20% margin<br/>$3.84M x 20%<br/>= about <b>$0.8M</b>\"]\nQ1 --> R[\"Updated range<br/>about $1.9M to $5.8M of sales a month<br/>or $0.8M of profit at base\"]\nQ2 --> R\nQ3 --> R\nQ4 --> R\nQ5 --> R\nR --> S[\"Say: the answer is most sensitive to<br/>the share of shoppers who never return\"]\nclassDef base fill:#dbeafe,stroke:#2563eb,color:#000\nclassDef push fill:#fee2e2,stroke:#dc2626,color:#000\nclassDef out fill:#dcfce7,stroke:#16a34a,color:#000\nclass B base\nclass P,Q1,Q2,Q3,Q4,Q5 push\nclass R,S out",
+  "table": {
+   "title": "False declines by customer type",
+   "headers": [
+    "Customer type",
+    "Attempts",
+    "False decline rate",
+    "Wrongly declined",
+    "Never return",
+    "Lost shoppers",
+    "Lost sales a month"
+   ],
+   "rows": [
+    [
+     "New customers",
+     "0.8M",
+     "5%",
+     "40,000",
+     "80%",
+     "32,000",
+     "$2.56M"
+    ],
+    [
+     "Returning customers",
+     "3.2M",
+     "1.25%",
+     "40,000",
+     "40%",
+     "16,000",
+     "$1.28M"
+    ],
+    [
+     "Total",
+     "4.0M",
+     "2% blended",
+     "80,000",
+     "60% blended",
+     "48,000",
+     "$3.84M"
+    ]
+   ]
+  },
+  "pushMath": {
+   "title": "Pushback math (base about $3.8M a month)",
+   "headers": [
+    "Pushback",
+    "Calculation",
+    "Result"
+   ],
+   "rows": [
+    [
+     "Only 30% never return",
+     "24,000 x $80",
+     "about $1.9M"
+    ],
+    [
+     "80% never return",
+     "64,000 x $80",
+     "about $5.1M"
+    ],
+    [
+     "Order is $120",
+     "48,000 x $120",
+     "about $5.8M"
+    ],
+    [
+     "False decline rate is 1%",
+     "40,000 x 60% x $80",
+     "about $1.9M"
+    ],
+    [
+     "Count profit, 20% margin (assumption)",
+     "$3.84M x 20%",
+     "about $0.8M"
+    ]
+   ]
+  },
+  "sample": [
+   [
+    "Opening statement",
+    "I'll estimate how much money false declines cost a merchant each month, meaning good shoppers our fraud rules wrongly turn away. I'll count how many are declined, price them, then work out how many we lose for good. I'll state my assumptions, and you can change any of them."
+   ],
+   [
+    "Approach (and why)",
+    "I'll split legitimate attempts by customer type, because new and returning shoppers differ in how often they are wrongly declined and how often they never come back. I'll work each group, then add them. One blended rate hides where the loss sits."
+   ],
+   [
+    "Inputs",
+    "4M legitimate attempts a month and an $80 order. New customers are 0.8M attempts with a 5% false decline rate and 80% never returning. Returning customers are 3.2M with 1.25% and 40%. The split is my assumption, chosen so the blended rates are 2% and 60%."
+   ],
+   [
+    "Calculation",
+    "New: 40,000 wrongly declined, 32,000 never return, x $80 is $2.56M. Returning: 40,000 wrongly declined, 16,000 never return, x $80 is $1.28M. Total 80,000 declined, 48,000 lost, about $3.8M a month, or about $46M a year."
+   ],
+   [
+    "Cross-check",
+    "New customers are 20% of attempts but two thirds of the lost sales. Halving their false decline rate saves $1.28M a month, twice what the same fix saves for returning customers, so I'd start there."
+   ],
+   [
+    "Sanity check",
+    "Legitimate sales are 4M x $80 = $320M a month, so $3.8M is about 1.2% of them. That is believable. It is sales, not profit: at a 20% margin it is about $0.8M."
+   ],
+   [
+    "So what",
+    "False declines look free because nobody complains, but they cost real sales. The size of this number tells us how much fraud we can afford to let through before loosening rules stops paying."
+   ],
+   [
+    "Closing statement",
+    "So false declines cost about $3.8M of sales a month. The input that moves it most is the share of shoppers who never return, so I'd measure that first by tracking declined shoppers over the next 30 days. I'd weigh this against fraud loss and chargebacks before changing any rule, because the right setting is where the two costs meet."
+   ],
+   [
+    "Why give the approach first",
+    "Saying the path before the numbers lets the interviewer follow you, correct a wrong assumption early, and see that you have a structure. The number matters less than a clear, checkable path."
+   ]
+  ],
+  "extraTables": [
+   {
+    "title": "Why lost-sales share is not attempts share",
+    "headers": [
+     "Group",
+     "Share of attempts",
+     "Share of lost sales",
+     "Why"
+    ],
+    "rows": [
+     [
+      "New customers",
+      "20%",
+      "67%",
+      "Higher decline rate, and they have no reason to try again"
+     ],
+     [
+      "Returning customers",
+      "80%",
+      "33%",
+      "Lower decline rate, and many come back"
+     ]
+    ]
+   },
+   {
+    "title": "Where the prize is (halving each false decline rate)",
+    "headers": [
+     "Group",
+     "Lost shoppers now",
+     "After halving",
+     "Shoppers saved",
+     "Sales saved a month"
+    ],
+    "rows": [
+     [
+      "New customers",
+      "32,000",
+      "16,000",
+      "16,000",
+      "$1.28M"
+     ],
+     [
+      "Returning customers",
+      "16,000",
+      "8,000",
+      "8,000",
+      "$0.64M"
+     ],
+     [
+      "Both",
+      "48,000",
+      "24,000",
+      "24,000",
+      "$1.92M"
+     ]
+    ]
+   },
+   {
+    "title": "The math, step by step",
+    "headers": [
+     "Step",
+     "What we work out",
+     "The math",
+     "Result"
+    ],
+    "rows": [
+     [
+      "1",
+      "Wrongly declined",
+      "0.8M x 5% + 3.2M x 1.25%",
+      "40,000 + 40,000 = 80,000 (2%)"
+     ],
+     [
+      "2",
+      "Attempted sales blocked",
+      "80,000 x $80",
+      "$6.4M"
+     ],
+     [
+      "3",
+      "Shoppers who never return",
+      "40,000 x 80% + 40,000 x 40%",
+      "32,000 + 16,000 = 48,000 (60%)"
+     ],
+     [
+      "4",
+      "Lost sales",
+      "48,000 x $80",
+      "$3.84M a month"
+     ],
+     [
+      "5",
+      "A year",
+      "$3.84M x 12",
+      "about $46M"
+     ]
+    ]
+   }
+  ]
+ },
+ "transaction-storage": {
+  "title": "Storage for payment transaction data",
+  "lead": "Split transactions by type, size the data from each, add them up, then count logs, derived tables and copies. Figures are illustrative assumptions.",
+  "chart": "flowchart TD\nC[\"C: Clarify<br/>Storage for a year of payment transaction data<br/>Assume 55M transactions a day, 2 KB each on average\"]\nC --> P[\"Transactions<br/>55M a day\"]\nP --> G1[\"Card payments: 70% = 38.5M<br/>x 1.8 KB = 69.3 GB a day<br/>x 365 = <b>25.3 TB</b>\"]\nP --> G2[\"Wallet payments: 20% = 11M<br/>x 2.0 KB = 22.0 GB a day<br/>x 365 = <b>8.0 TB</b>\"]\nP --> G3[\"Bank transfers: 10% = 5.5M<br/>x 3.4 KB = 18.7 GB a day<br/>x 365 = <b>6.8 TB</b>\"]\nE[\"E: Evaluate<br/>Add the groups, then count logs, derived tables and copies\"]\nG1 --> E\nG2 --> E\nG3 --> E\nE --> R[\"Raw data<br/>69.3 + 22.0 + 18.7 = <b>110 GB a day</b><br/>25.3 + 8.0 + 6.8 = <b>about 40 TB a year</b>\"]\nR --> Z1[\"Raw event data<br/>about <b>40 TB</b> a year\"]\nR --> Z2[\"With logs and derived tables x3<br/>40 TB x 3 = <b>120 TB</b>\"]\nR --> Z3[\"On disk with 3 copies<br/>120 TB x 3 = <b>360 TB</b>\"]\nX[\"Real footprint<br/>about 360 TB a year, about $8K a month at $23 per TB (assumed)\"]\nZ1 --> X\nZ2 --> X\nZ3 --> X\nclassDef c1 fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#000;\nclassDef c2 fill:#E8F5E9,stroke:#43A047,stroke-width:2px,color:#000;\nclassDef c3 fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#000;\nclassDef c4 fill:#EDE7F6,stroke:#5E35B1,stroke-width:2px,color:#000;\nclassDef c5 fill:#FFFDE7,stroke:#F9A825,stroke-width:2px,color:#000;\n\nclass C,P c1;\nclass G1,G2,G3 c2;\nclass E c3;\nclass R c5;\nclass Z1,Z2,Z3 c4;\nclass X c1;",
+  "pushChart": "flowchart LR\nB[\"Base answer<br/>110 GB a day<br/>about 40 TB a year\"] --> P{\"Interviewer pushback\"}\nP --> Q1[\"Each record is 5 KB<br/>55M x 5 KB = 275 GB a day<br/>= about <b>100 TB a year</b>\"]\nP --> Q2[\"Volume doubles to 110M a day<br/>220 GB a day<br/>= about <b>80 TB a year</b>\"]\nP --> Q3[\"Keep 7 years of history<br/>40 TB x 7<br/>= about <b>280 TB</b>\"]\nP --> Q4[\"Add logs and derived tables x3<br/>40 TB x 3<br/>= about <b>120 TB a year</b>\"]\nP --> Q5[\"Keep 3 copies of everything<br/>120 TB x 3<br/>= about <b>360 TB</b>\"]\nQ1 --> R[\"Updated range<br/>about 40 TB raw to 360 TB on disk a year\"]\nQ2 --> R\nQ3 --> R\nQ4 --> R\nQ5 --> R\nR --> S[\"Say: the answer is most sensitive to<br/>record size and how many copies and derived tables we keep\"]\nclassDef base fill:#dbeafe,stroke:#2563eb,color:#000\nclassDef push fill:#fee2e2,stroke:#dc2626,color:#000\nclassDef out fill:#dcfce7,stroke:#16a34a,color:#000\nclass B base\nclass P,Q1,Q2,Q3,Q4,Q5 push\nclass R,S out",
+  "table": {
+   "title": "Data by transaction type",
+   "headers": [
+    "Transaction type",
+    "Share of transactions",
+    "Transactions a day",
+    "Size each",
+    "Data a day",
+    "Data a year"
+   ],
+   "rows": [
+    [
+     "Card payments",
+     "70%",
+     "38.5M",
+     "1.8 KB",
+     "69.3 GB",
+     "25.3 TB"
+    ],
+    [
+     "Wallet payments",
+     "20%",
+     "11M",
+     "2.0 KB",
+     "22.0 GB",
+     "8.0 TB"
+    ],
+    [
+     "Bank transfers",
+     "10%",
+     "5.5M",
+     "3.4 KB",
+     "18.7 GB",
+     "6.8 TB"
+    ],
+    [
+     "Total",
+     "100%",
+     "55M",
+     "2.0 KB average",
+     "110 GB",
+     "about 40 TB"
+    ]
+   ]
+  },
+  "pushMath": {
+   "title": "Pushback math (base about 40 TB a year)",
+   "headers": [
+    "Pushback",
+    "Calculation",
+    "Result"
+   ],
+   "rows": [
+    [
+     "Each record is 5 KB",
+     "55M x 5 KB = 275 GB x 365",
+     "about 100 TB a year"
+    ],
+    [
+     "Volume doubles",
+     "110M x 2 KB = 220 GB x 365",
+     "about 80 TB a year"
+    ],
+    [
+     "Keep 7 years",
+     "40 TB x 7",
+     "about 280 TB"
+    ],
+    [
+     "Logs and derived tables x3",
+     "40 TB x 3",
+     "about 120 TB a year"
+    ],
+    [
+     "3 copies of that",
+     "120 TB x 3",
+     "about 360 TB"
+    ]
+   ]
+  },
+  "sample": [
+   [
+    "Opening statement",
+    "I'll estimate how much storage a year of payment transaction data needs. I'll size one record, multiply by daily volume, then by days, and finally check whether raw data is the whole story. I'll state my assumptions, and you can change any of them."
+   ],
+   [
+    "Approach (and why)",
+    "I'll split transactions by type, because card, wallet and bank transfer records differ in size, then add the data from each. An average size hides which type drives the storage, and it lets me check the total against 2 KB."
+   ],
+   [
+    "Inputs",
+    "About 55 million transactions a day, from the earlier estimate: 70% card payments at 1.8 KB, 20% wallet payments at 2.0 KB and 10% bank transfers at 3.4 KB. The split and sizes are my assumptions, chosen so the average is 2 KB."
+   ],
+   [
+    "Calculation",
+    "Card: 38.5M x 1.8 KB is 69.3 GB a day. Wallet: 11M x 2.0 KB is 22.0 GB. Transfers: 5.5M x 3.4 KB is 18.7 GB. Total 110 GB a day, and x 365 is about 40 TB a year."
+   ],
+   [
+    "Cross-check",
+    "Raw data is only the start. Logs and derived tables would triple it to about 120 TB, and 3 copies make about 360 TB, still only about $8K a month at an assumed $23 per TB."
+   ],
+   [
+    "Sanity check",
+    "55M a day is about 640 a second, or about 1.3 MB a second. That is a small stream, so 40 TB a year is believable for raw events. It is only the raw event data."
+   ],
+   [
+    "So what",
+    "Logs and derived tables would multiply it. If they triple it, that is about 120 TB, and with 3 copies for safety about 360 TB, which is still only about $8K a month on cloud storage (at an assumed $23 per TB)."
+   ],
+   [
+    "Closing statement",
+    "So the raw data is about 40 TB a year, and the real footprint is closer to 360 TB once we count logs, derived tables and copies. The inputs that move it most are record size and how many copies and derived tables we keep, so I'd confirm those two with the data team first. Storage is cheap here, so the real design questions are retention, query speed and cost of keeping history."
+   ],
+   [
+    "Why give the approach first",
+    "Saying the path before the numbers lets the interviewer follow you, correct a wrong assumption early, and see that you have a structure. The number matters less than a clear, checkable path."
+   ]
+  ],
+  "extraTables": [
+   {
+    "title": "Why data share is not transaction share",
+    "headers": [
+     "Type",
+     "Share of transactions",
+     "Share of data",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Card payments",
+      "70%",
+      "63%",
+      "Smaller records"
+     ],
+     [
+      "Wallet payments",
+      "20%",
+      "20%",
+      "About the average size"
+     ],
+     [
+      "Bank transfers",
+      "10%",
+      "17%",
+      "Larger records with more account details"
+     ]
+    ]
+   },
+   {
+    "title": "From raw data to disk",
+    "headers": [
+     "Layer",
+     "The math",
+     "Size"
+    ],
+    "rows": [
+     [
+      "Raw events",
+      "110 GB x 365",
+      "about 40 TB"
+     ],
+     [
+      "With logs and derived tables (x3, assumption)",
+      "40 TB x 3",
+      "about 120 TB"
+     ],
+     [
+      "With 3 copies (assumption)",
+      "120 TB x 3",
+      "about 360 TB"
+     ],
+     [
+      "Cost a month at $23 per TB (assumption)",
+      "360 TB x $23",
+      "about $8K"
+     ]
+    ]
+   },
+   {
+    "title": "The math, step by step",
+    "headers": [
+     "Step",
+     "What we work out",
+     "The math",
+     "Result"
+    ],
+    "rows": [
+     [
+      "1",
+      "Transactions by type",
+      "55M x 70% / 20% / 10%",
+      "38.5M, 11M, 5.5M"
+     ],
+     [
+      "2",
+      "Data a day by type",
+      "38.5M x 1.8 KB + 11M x 2.0 KB + 5.5M x 3.4 KB",
+      "69.3 + 22.0 + 18.7 = 110 GB"
+     ],
+     [
+      "3",
+      "Data a year",
+      "110 GB x 365",
+      "about 40 TB"
+     ],
+     [
+      "4",
+      "Rate a second",
+      "55M / 86,400",
+      "about 640 a second"
+     ],
+     [
+      "5",
+      "Real footprint",
+      "40 TB x 3 x 3",
+      "about 360 TB"
+     ]
+    ]
+   }
+  ]
+ },
+ "card-payments-day": {
+  "title": "Card payments in the US per day (quick version)",
+  "lead": "Split US adults by how often they pay by card, work each group, add them up, then view the total by debit and credit. Figures are illustrative assumptions.",
+  "chart": "flowchart TD\nC[\"C: Clarify<br/>Card payments in the US per day (debit and credit, in person and online)<br/>Quick top-down from adults, split by how often they pay by card\"]\nC --> P[\"US adults<br/>about 260M\"]\nP --> G1[\"Heavy users: 20% = 52M<br/>x 2.0 a day<br/>= <b>104M</b>\"]\nP --> G2[\"Regular users: 50% = 130M<br/>x 1.0 a day<br/>= <b>130M</b>\"]\nP --> G3[\"Light users: 30% = 78M<br/>x 0.35 a day<br/>= <b>27.3M</b>\"]\nE[\"E: Evaluate<br/>Add the groups, then split by debit and credit\"]\nG1 --> E\nG2 --> E\nG3 --> E\nE --> R[\"Card payments a day<br/>104M + 130M + 27.3M = 261.3M = <b>about 260M</b><br/>x 365 = 95.4B = <b>roughly 95B a year</b>\"]\nR --> Z1[\"Debit (assumed 60%)<br/>about 157M a day<br/>about 57B a year\"]\nR --> Z2[\"Credit (assumed 40%)<br/>about 105M a day<br/>about 38B a year\"]\nX[\"Same total, two views<br/>157M + 105M = <b>about 260M a day</b>\"]\nZ1 --> X\nZ2 --> X\nclassDef c1 fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#000;\nclassDef c2 fill:#E8F5E9,stroke:#43A047,stroke-width:2px,color:#000;\nclassDef c3 fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#000;\nclassDef c4 fill:#EDE7F6,stroke:#5E35B1,stroke-width:2px,color:#000;\nclassDef c5 fill:#FFFDE7,stroke:#F9A825,stroke-width:2px,color:#000;\n\nclass C,P c1;\nclass G1,G2,G3 c2;\nclass E c3;\nclass R c5;\nclass Z1,Z2 c4;\nclass X c1;",
+  "pushChart": "flowchart LR\nB[\"Base answer<br/>about 260M a day<br/>about 95B a year\"] --> P{\"Interviewer pushback\"}\nP --> Q1[\"Only 85% of adults use cards<br/>260M x 85% x 1 = 221M a day<br/>= about <b>81B a year</b>\"]\nP --> Q2[\"1.5 card payments a day<br/>260M x 1.5 = 390M a day<br/>= about <b>142B a year</b>\"]\nP --> Q3[\"0.7 card payments a day<br/>260M x 0.7 = 182M a day<br/>= about <b>66B a year</b>\"]\nP --> Q4[\"Cash use falls, 1.2 a day<br/>260M x 1.2 = 312M a day<br/>= about <b>114B a year</b>\"]\nP --> Q5[\"Debit vs credit 60 / 40<br/>156M debit + 104M credit<br/>= <b>260M, total unchanged</b>\"]\nQ1 --> R[\"Updated range<br/>about 180M to 390M a day<br/>about 66B to 142B a year\"]\nQ2 --> R\nQ3 --> R\nQ4 --> R\nQ5 --> R\nR --> S[\"Say: the answer is most sensitive to<br/>payments per person per day\"]\nclassDef base fill:#dbeafe,stroke:#2563eb,color:#000\nclassDef push fill:#fee2e2,stroke:#dc2626,color:#000\nclassDef out fill:#dcfce7,stroke:#16a34a,color:#000\nclass B base\nclass P,Q1,Q2,Q3,Q4,Q5 push\nclass R,S out",
+  "table": {
+   "title": "Card payments by type of user",
+   "headers": [
+    "User group",
+    "Share of adults",
+    "Adults",
+    "Payments each a day",
+    "Payments a day",
+    "Share of payments"
+   ],
+   "rows": [
+    [
+     "Heavy",
+     "20%",
+     "52M",
+     "2.0",
+     "104M",
+     "40%"
+    ],
+    [
+     "Regular",
+     "50%",
+     "130M",
+     "1.0",
+     "130M",
+     "50%"
+    ],
+    [
+     "Light",
+     "30%",
+     "78M",
+     "0.35",
+     "27.3M",
+     "10%"
+    ],
+    [
+     "Total",
+     "100%",
+     "260M",
+     "about 1.0",
+     "about 261M",
+     "100%"
+    ]
+   ]
+  },
+  "extraTables": [
+   {
+    "title": "Why payment share is not adult share",
+    "headers": [
+     "Group",
+     "Share of adults",
+     "Share of payments",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Heavy",
+      "20%",
+      "40%",
+      "Pay twice a day"
+     ],
+     [
+      "Regular",
+      "50%",
+      "50%",
+      "About once a day"
+     ],
+     [
+      "Light",
+      "30%",
+      "10%",
+      "Pay by card rarely"
+     ]
+    ]
+   },
+   {
+    "title": "Which assumptions are weakest",
+    "headers": [
+     "Assumption",
+     "Why it is weak",
+     "How to firm it up"
+    ],
+    "rows": [
+     [
+      "Payments per person per day, by group",
+      "The three rates are my guesses",
+      "Use data on payments per cardholder by habit"
+     ],
+     [
+      "Share of adults in each group",
+      "Hard to know without data",
+      "Use survey or issuer data"
+     ],
+     [
+      "Debit vs credit",
+      "The split changes the mix, not the total",
+      "Use the known share of card spending by type"
+     ],
+     [
+      "Cash use",
+      "Cash still pays for part of daily spending",
+      "Estimate the cash share of small purchases"
+     ]
+    ]
+   },
+   {
+    "title": "The math, step by step",
+    "headers": [
+     "Step",
+     "What we work out",
+     "The math",
+     "Result"
+    ],
+    "rows": [
+     [
+      "1",
+      "Adults by group",
+      "260M x 20% / 50% / 30%",
+      "52M, 130M, 78M"
+     ],
+     [
+      "2",
+      "Payments a day",
+      "52M x 2.0 + 130M x 1.0 + 78M x 0.35",
+      "104M + 130M + 27.3M"
+     ],
+     [
+      "3",
+      "Total a day",
+      "104M + 130M + 27.3M",
+      "about 261M, say 260M"
+     ],
+     [
+      "4",
+      "A year",
+      "261M x 365",
+      "about 95B"
+     ],
+     [
+      "5",
+      "Debit and credit (60/40, assumption)",
+      "261M x 60% and 40%",
+      "about 157M and 105M"
+     ]
+    ]
+   }
+  ],
+  "pushMath": {
+   "title": "Pushback math (base about 260M a day)",
+   "headers": [
+    "Pushback",
+    "Calculation",
+    "Result"
+   ],
+   "rows": [
+    [
+     "Only 85% of adults use cards",
+     "260M x 85% x 1",
+     "about 221M a day, 81B a year"
+    ],
+    [
+     "1.5 card payments a day",
+     "260M x 1.5",
+     "about 390M a day, 142B a year"
+    ],
+    [
+     "0.7 card payments a day",
+     "260M x 0.7",
+     "about 182M a day, 66B a year"
+    ],
+    [
+     "Cash use falls (1.2 a day)",
+     "260M x 1.2",
+     "about 312M a day, 114B a year"
+    ],
+    [
+     "Debit vs credit split",
+     "156M + 104M",
+     "260M, total unchanged"
+    ]
+   ]
+  },
+  "sample": [
+   [
+    "Opening statement",
+    "I'll estimate how many card payments happen in the US each day. I'll start from the number of adults, apply an average number of card payments per person, and then check the weakest assumptions. I'll say my assumptions as I go, and you can change any of them."
+   ],
+   [
+    "Approach (and why)",
+    "I'll split adults by how often they pay by card, because heavy, regular and light users behave very differently, then add up their payments. A single average hides who drives the total, and it lets me test the weakest assumption directly."
+   ],
+   [
+    "Inputs",
+    "About 260 million US adults: 20% heavy users at 2 card payments a day, 50% regular users at 1, and 30% light users at 0.35. These splits are my assumptions, chosen so the average is about 1 a day."
+   ],
+   [
+    "Calculation",
+    "Heavy: 52M x 2.0 is 104M. Regular: 130M x 1.0 is 130M. Light: 78M x 0.35 is 27.3M. Total about 261M, so about 260 million a day, and x 365 is roughly 95 billion a year."
+   ],
+   [
+    "Cross-check",
+    "As a second view, if 60% are debit and 40% credit, that is about 157M debit and 105M credit a day. The mix changes, the total does not. Heavy users are 20% of adults but 40% of payments, so the heavy-user rate is the first number I'd firm up."
+   ],
+   [
+    "Sanity check",
+    "One a day per adult feels right: a coffee, groceries or an online order on some days and none on others. The true figure may differ, so I'd give a range of about 180M to 390M a day."
+   ],
+   [
+    "Weakest assumptions",
+    "The weakest is frequency per person, because an average hides heavy and light users. Next is the debit versus credit split, which changes the mix but not the total. Then cash use, because cash still covers part of daily spending, and the share of adults who hold a card."
+   ],
+   [
+    "Closing statement",
+    "So about 260 million card payments a day, roughly 95 billion a year, with a range of about 66B to 142B a year. The input that moves it most is payments per person per day, so I'd firm that up first, for example by checking the heavy-user rate against real data. This is a quick first pass, and a longer version that adds recurring payments would come out higher."
+   ],
+   [
+    "Why give the approach first",
+    "Saying the path before the numbers lets the interviewer follow you, correct a wrong assumption early, and see that you have a structure. The number matters less than a clear, checkable path."
+   ]
+  ]
+ },
+ "peak-load": {
+  "title": "Peak load capacity",
+  "lead": "Split the average load by traffic type, apply a peak multiplier to each, add them up, then add headroom. Figures are illustrative assumptions.",
+  "chart": "flowchart TD\nC[\"C: Clarify<br/>Capacity to provision for payment processing<br/>Average load from G2, peak from a shopping event\"]\nC --> P[\"Average load<br/>about 630 transactions a second<br/>(55M a day / 86,400 s)\"]\nP --> G1[\"Online shopping: 50%<br/>315 a second x 4 at peak<br/>= <b>1,260 a second</b>\"]\nP --> G2[\"In-store: 40%<br/>252 a second x 2 at peak<br/>= <b>504 a second</b>\"]\nP --> G3[\"Recurring and batch: 10%<br/>63 a second x 2 at peak<br/>= <b>126 a second</b>\"]\nE[\"E: Evaluate<br/>Add the groups, then add 2 x headroom for each\"]\nG1 --> E\nG2 --> E\nG3 --> E\nE --> R[\"Peak load<br/>1,260 + 504 + 126 = 1,890 = <b>about 1,900 a second</b><br/>blended peak multiplier 1,890 / 630 = 3 x\"]\nR --> Z1[\"Provision online<br/>1,260 x 2 = <b>2,520</b>\"]\nR --> Z2[\"Provision in-store<br/>504 x 2 = <b>1,008</b>\"]\nR --> Z3[\"Provision recurring<br/>126 x 2 = <b>252</b>\"]\nX[\"Capacity to provision<br/>2,520 + 1,008 + 252 = 3,780 = <b>about 4,000 a second</b><br/>peak runs at 1,890 / 3,780 = 50% of capacity\"]\nZ1 --> X\nZ2 --> X\nZ3 --> X\nclassDef c1 fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#000;\nclassDef c2 fill:#E8F5E9,stroke:#43A047,stroke-width:2px,color:#000;\nclassDef c3 fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#000;\nclassDef c4 fill:#EDE7F6,stroke:#5E35B1,stroke-width:2px,color:#000;\nclassDef c5 fill:#FFFDE7,stroke:#F9A825,stroke-width:2px,color:#000;\n\nclass C,P c1;\nclass G1,G2,G3 c2;\nclass E c3;\nclass R c5;\nclass Z1,Z2,Z3 c4;\nclass X c1;",
+  "pushChart": "flowchart LR\nB[\"Base answer<br/>peak about 1,900 a second<br/>provision about 4,000\"] --> P{\"Interviewer pushback\"}\nP --> Q1[\"Peak is 5 x average<br/>630 x 5 = 3,150<br/>x 2 = about <b>6,300 a second</b>\"]\nP --> Q2[\"Peak is only 2 x average<br/>630 x 2 = 1,260<br/>x 2 = about <b>2,500 a second</b>\"]\nP --> Q3[\"Headroom of 1.5 x<br/>1,900 x 1.5<br/>= about <b>2,900 a second</b>\"]\nP --> Q4[\"Volume grows 30% next year<br/>630 x 1.3 = 819, x 3 x 2<br/>= about <b>4,900 a second</b>\"]\nP --> Q5[\"One server handles 500 a second<br/>4,000 / 500<br/>= <b>8 servers</b>\"]\nQ1 --> R[\"Updated range<br/>about 2,500 to 6,300 a second\"]\nQ2 --> R\nQ3 --> R\nQ4 --> R\nQ5 --> R\nR --> S[\"Say: the answer is most sensitive to<br/>the peak multiplier\"]\nclassDef base fill:#dbeafe,stroke:#2563eb,color:#000\nclassDef push fill:#fee2e2,stroke:#dc2626,color:#000\nclassDef out fill:#dcfce7,stroke:#16a34a,color:#000\nclass B base\nclass P,Q1,Q2,Q3,Q4,Q5 push\nclass R,S out",
+  "table": {
+   "title": "Peak load by traffic type",
+   "headers": [
+    "Traffic type",
+    "Share of average",
+    "Average a second",
+    "Peak multiplier",
+    "Peak a second",
+    "With 2 x headroom"
+   ],
+   "rows": [
+    [
+     "Online shopping",
+     "50%",
+     "315",
+     "4 x",
+     "1,260",
+     "2,520"
+    ],
+    [
+     "In-store",
+     "40%",
+     "252",
+     "2 x",
+     "504",
+     "1,008"
+    ],
+    [
+     "Recurring and batch",
+     "10%",
+     "63",
+     "2 x",
+     "126",
+     "252"
+    ],
+    [
+     "Total",
+     "100%",
+     "630",
+     "3 x blended",
+     "1,890",
+     "3,780 (about 4,000)"
+    ]
+   ]
+  },
+  "pushMath": {
+   "title": "Pushback math (base: provision about 4,000 a second)",
+   "headers": [
+    "Pushback",
+    "Calculation",
+    "Result"
+   ],
+   "rows": [
+    [
+     "Peak is 5 x average",
+     "630 x 5 = 3,150, x 2",
+     "about 6,300 a second"
+    ],
+    [
+     "Peak is only 2 x average",
+     "630 x 2 = 1,260, x 2",
+     "about 2,500 a second"
+    ],
+    [
+     "Headroom of 1.5 x",
+     "1,900 x 1.5",
+     "about 2,900 a second"
+    ],
+    [
+     "Volume grows 30%",
+     "630 x 1.3 = 819, x 3 x 2",
+     "about 4,900 a second"
+    ],
+    [
+     "One server handles 500 a second",
+     "4,000 / 500",
+     "8 servers"
+    ]
+   ]
+  },
+  "sample": [
+   [
+    "Opening statement",
+    "I'll work out how many transactions a second we should provision for. I'll start from the average load, scale up to a peak for a major shopping event, then add headroom for safety. I'll state each assumption, and you can change any of them."
+   ],
+   [
+    "Approach (and why)",
+    "I'll split the average load by traffic type, because online shopping spikes much harder than in-store or recurring payments, then apply a peak multiplier to each and add them up. A single multiplier hides which traffic drives the peak, and systems fail at the peak, not the average."
+   ],
+   [
+    "Inputs",
+    "From the earlier estimate, about 630 transactions a second on average. I'll assume 50% is online shopping, which peaks at 4 times average in a major shopping event, 40% is in-store at 2 times, and 10% is recurring and batch at 2 times. Then 2 times headroom. The split and multipliers are my assumptions, chosen so the blended multiplier is 3."
+   ],
+   [
+    "Calculation",
+    "Online: 315 x 4 is 1,260. In-store: 252 x 2 is 504. Recurring: 63 x 2 is 126. Peak is about 1,890, or about 1,900 a second. With 2 times headroom that is 3,780, so I'd provision for about 4,000 a second."
+   ],
+   [
+    "Cross-check",
+    "Online is 50% of average load but 67% of the peak, so that is where capacity matters most. At 4,000 the peak runs at about 50% of capacity, a reasonable cushion, and I'd use auto-scaling for the online share so we don't pay for idle servers all year."
+   ],
+   [
+    "Sanity check",
+    "4,000 a second is about 6 times the average, so at the peak we would run at about 48% of capacity. That is a reasonable cushion. If one server handled 500 a second, that is 8 servers."
+   ],
+   [
+    "Trade-off",
+    "Too little capacity means outages exactly when sales matter most. Too much means paying for idle servers all year, so I'd use auto-scaling for the extra headroom instead of running it all the time."
+   ],
+   [
+    "Closing statement",
+    "So average is about 630 a second, the peak is about 1,900, and I'd provision for about 4,000. The input that moves this most is the peak multiplier, so I'd check last year's busiest second and busiest hour before settling on 3 times. Also, one busy second can run above the hourly peak, so I'd load-test to the 4,000 figure and add alerts at about 70% of capacity."
+   ],
+   [
+    "Why give the approach first",
+    "Saying the path before the numbers lets the interviewer follow you, correct a wrong assumption early, and see that you have a structure. The number matters less than a clear, checkable path."
+   ]
+  ],
+  "extraTables": [
+   {
+    "title": "Why peak share is not average share",
+    "headers": [
+     "Traffic type",
+     "Share of average",
+     "Share of peak",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Online shopping",
+      "50%",
+      "67%",
+      "A shopping event hits online traffic hardest"
+     ],
+     [
+      "In-store",
+      "40%",
+      "27%",
+      "Steady through the day"
+     ],
+     [
+      "Recurring and batch",
+      "10%",
+      "7%",
+      "Scheduled, so it barely spikes"
+     ]
+    ]
+   },
+   {
+    "title": "The math, step by step",
+    "headers": [
+     "Step",
+     "What we work out",
+     "The math",
+     "Result"
+    ],
+    "rows": [
+     [
+      "1",
+      "Average load",
+      "55M / 86,400",
+      "about 630 a second"
+     ],
+     [
+      "2",
+      "Average by type",
+      "630 x 50% / 40% / 10%",
+      "315, 252, 63"
+     ],
+     [
+      "3",
+      "Peak by type",
+      "315 x 4 + 252 x 2 + 63 x 2",
+      "1,260 + 504 + 126"
+     ],
+     [
+      "4",
+      "Peak load",
+      "1,260 + 504 + 126",
+      "1,890, about 1,900 a second"
+     ],
+     [
+      "5",
+      "Provision",
+      "1,890 x 2 = 3,780, rounded up",
+      "about 4,000 a second"
+     ],
+     [
+      "6",
+      "Servers (500 a second each, assumption)",
+      "4,000 / 500",
+      "8 servers"
+     ]
+    ]
+   }
+  ]
+ },
+ "processor-revenue": {
+  "title": "Revenue of a processor",
+  "lead": "Split volume by payment method, apply a net take rate to each, add the groups, then cross-check by merchant size. A practice assumption, not a statement about any company. Splits and rates are illustrative.",
+  "chart": "flowchart TD\nC[\"C: Clarify<br/>Annual revenue of a payment processor (net of pass-through fees)<br/>Practice assumption, not about any company\"]\nC --> P[\"Volume processed<br/>$1 trillion a year\"]\nP --> G1[\"Cards: 60%<br/>$600B x 0.25%<br/>= <b>$1.50B</b>\"]\nP --> G2[\"Wallets: 30%<br/>$300B x 0.15%<br/>= <b>$0.45B</b>\"]\nP --> G3[\"Bank transfers: 10%<br/>$100B x 0.05%<br/>= <b>$0.05B</b>\"]\nG1 --> E[\"E: Evaluate<br/>Add the groups, then cross-check by merchant size\"]\nG2 --> E\nG3 --> E\nE --> R[\"Revenue a year<br/>$1.50B + $0.45B + $0.05B = <b>$2.0B</b><br/>blended take rate $2.0B / $1T = 0.20%\"]\nR --> Z1[\"Check: large merchants 50%<br/>$500B x 0.12% = <b>$0.60B</b>\"]\nR --> Z2[\"Check: mid-size 30%<br/>$300B x 0.22% = <b>$0.66B</b>\"]\nR --> Z3[\"Check: small 20%<br/>$200B x 0.37% = <b>$0.74B</b>\"]\nZ1 --> X[\"Same answer two ways<br/>$0.60B + $0.66B + $0.74B = <b>$2.0B a year</b>\"]\nZ2 --> X\nZ3 --> X\nclassDef c1 fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#000;\nclassDef c2 fill:#E8F5E9,stroke:#43A047,stroke-width:2px,color:#000;\nclassDef c3 fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#000;\nclassDef c4 fill:#EDE7F6,stroke:#5E35B1,stroke-width:2px,color:#000;\nclassDef c5 fill:#FFFDE7,stroke:#F9A825,stroke-width:2px,color:#000;\nclass C,P c1;\nclass G1,G2,G3 c2;\nclass E c3;\nclass R c5;\nclass Z1,Z2,Z3 c4;\nclass X c1;",
+  "pushChart": "flowchart LR\nB[\"Base answer<br/>$2.0B a year<br/>$1T at 0.20% blended\"] --> P{\"Interviewer pushback\"}\nP --> Q1[\"Card take rate is 0.20%, not 0.25%<br/>$600B x 0.20% = $1.20B<br/>$1.20B + $0.45B + $0.05B = about <b>$1.7B</b>\"]\nP --> Q2[\"Mix shifts to wallets: cards 50%, wallets 40%<br/>$1.25B + $0.60B + $0.05B<br/>= about <b>$1.9B</b>\"]\nP --> Q3[\"Large merchants renegotiate to 0.10%<br/>$500B x 0.10% = $0.50B, was $0.60B<br/>= about <b>$1.9B</b>\"]\nP --> Q4[\"Bank transfers double to 20%, cards 50%<br/>$1.25B + $0.45B + $0.10B<br/>= about <b>$1.8B</b>\"]\nP --> Q5[\"Volume grows 20%<br/>$1.2T at 0.20%<br/>= about <b>$2.4B</b>\"]\nQ1 --> R[\"Updated range<br/>about $1.7B to $2.4B a year\"]\nQ2 --> R\nQ3 --> R\nQ4 --> R\nQ5 --> R\nR --> S[\"Say: the answer is most sensitive to<br/>the card take rate and the payment mix\"]\nclassDef base fill:#dbeafe,stroke:#2563eb,color:#000\nclassDef push fill:#fee2e2,stroke:#dc2626,color:#000\nclassDef out fill:#dcfce7,stroke:#16a34a,color:#000\nclass B base\nclass P,Q1,Q2,Q3,Q4,Q5 push\nclass R,S out",
+  "table": {
+   "title": "Revenue by payment method",
+   "headers": [
+    "Payment method",
+    "Share of volume",
+    "Volume",
+    "Net take rate",
+    "Revenue a year",
+    "Share of revenue"
+   ],
+   "rows": [
+    [
+     "Cards",
+     "60%",
+     "$600B",
+     "0.25%",
+     "$1.50B",
+     "75.0%"
+    ],
+    [
+     "Wallets",
+     "30%",
+     "$300B",
+     "0.15%",
+     "$0.45B",
+     "22.5%"
+    ],
+    [
+     "Bank transfers",
+     "10%",
+     "$100B",
+     "0.05%",
+     "$0.05B",
+     "2.5%"
+    ],
+    [
+     "Total",
+     "100%",
+     "$1T",
+     "0.20% blended",
+     "$2.00B",
+     "100%"
+    ]
+   ]
+  },
+  "extraTables": [
+   {
+    "title": "Cross-check: the same revenue by merchant size",
+    "headers": [
+     "Merchant size",
+     "Share of volume",
+     "Volume",
+     "Net take rate",
+     "Revenue a year",
+     "Share of revenue"
+    ],
+    "rows": [
+     [
+      "Large",
+      "50%",
+      "$500B",
+      "0.12%",
+      "$0.60B",
+      "30%"
+     ],
+     [
+      "Mid-size",
+      "30%",
+      "$300B",
+      "0.22%",
+      "$0.66B",
+      "33%"
+     ],
+     [
+      "Small",
+      "20%",
+      "$200B",
+      "0.37%",
+      "$0.74B",
+      "37%"
+     ],
+     [
+      "Total",
+      "100%",
+      "$1T",
+      "0.20% blended",
+      "$2.00B",
+      "100%"
+     ]
+    ]
+   },
+   {
+    "title": "Why revenue share is not the same as volume share",
+    "headers": [
+     "Group",
+     "Share of volume",
+     "Share of revenue",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Cards",
+      "60%",
+      "75.0%",
+      "Highest rate, so it earns more than its share of volume"
+     ],
+     [
+      "Wallets",
+      "30%",
+      "22.5%",
+      "Lower rate, so it earns less than its share"
+     ],
+     [
+      "Bank transfers",
+      "10%",
+      "2.5%",
+      "Lowest rate, so it earns far less than its share"
+     ],
+     [
+      "Small merchants",
+      "20%",
+      "37%",
+      "Pay the highest rate, so a small share of volume earns a large share of revenue"
+     ],
+     [
+      "Large merchants",
+      "50%",
+      "30%",
+      "Negotiate the lowest rate"
+     ]
+    ]
+   },
+   {
+    "title": "The math, step by step",
+    "headers": [
+     "Step",
+     "What we work out",
+     "The math",
+     "Result"
+    ],
+    "rows": [
+     [
+      "1",
+      "Volume by payment method",
+      "$1T x 60% / 30% / 10%",
+      "$600B, $300B, $100B"
+     ],
+     [
+      "2",
+      "Revenue by method",
+      "$600B x 0.25% + $300B x 0.15% + $100B x 0.05%",
+      "$1.50B + $0.45B + $0.05B"
+     ],
+     [
+      "3",
+      "Total revenue",
+      "$1.50B + $0.45B + $0.05B",
+      "$2.0B a year"
+     ],
+     [
+      "4",
+      "Blended take rate",
+      "$2.0B / $1T",
+      "0.20%"
+     ],
+     [
+      "5",
+      "Cross-check by merchant size",
+      "$500B x 0.12% + $300B x 0.22% + $200B x 0.37% = $0.60B + $0.66B + $0.74B",
+      "$2.0B a year"
+     ],
+     [
+      "6",
+      "Per day",
+      "$2.0B / 365",
+      "about $5.5M a day"
+     ]
+    ]
+   }
+  ],
+  "pushMath": {
+   "title": "Pushback math (base $2.0B a year)",
+   "headers": [
+    "Pushback",
+    "Calculation",
+    "Result"
+   ],
+   "rows": [
+    [
+     "Card take rate is 0.20%",
+     "$600B x 0.20% = $1.20B, + $0.45B + $0.05B",
+     "about $1.7B"
+    ],
+    [
+     "Mix shifts: cards 50%, wallets 40%",
+     "$500B x 0.25% + $400B x 0.15% + $100B x 0.05%",
+     "about $1.9B"
+    ],
+    [
+     "Large merchants renegotiate to 0.10%",
+     "$2.0B - $0.60B + $0.50B",
+     "about $1.9B"
+    ],
+    [
+     "Bank transfers 20%, cards 50%",
+     "$1.25B + $0.45B + $0.10B",
+     "about $1.8B"
+    ],
+    [
+     "Volume grows 20%",
+     "$1.2T x 0.20%",
+     "about $2.4B"
+    ]
+   ]
+  },
+  "sample": [
+   [
+    "Opening statement",
+    "I'll estimate the annual revenue of a payment processor. First, this is a practice assumption, not a statement about any company. I'll start from the volume processed, split it into groups that earn different rates, add the groups up, and then cross-check by a second split."
+   ],
+   [
+    "Approach (and why)",
+    "I'll split the volume by payment method, because each method earns a different net take rate, then add the revenue from each. A single average rate hides that mix, so splitting shows which group drives the answer and lets me cross-check it a second way."
+   ],
+   [
+    "Inputs",
+    "$1 trillion a year processed. Cards are 60% of volume at about 0.25% net, wallets 30% at 0.15%, and bank transfers 10% at 0.05%. Net means what the processor keeps after fees that pass through to issuers and networks."
+   ],
+   [
+    "Calculation",
+    "Cards: $600B x 0.25% is $1.50B. Wallets: $300B x 0.15% is $0.45B. Bank transfers: $100B x 0.05% is $0.05B. Total about $2.0 billion a year, a blended rate of 0.20%."
+   ],
+   [
+    "Cross-check",
+    "Splitting by merchant size gives the same total: large merchants $500B at 0.12% is $0.60B, mid-size $300B at 0.22% is $0.66B, small $200B at 0.37% is $0.74B. That is $2.0B again."
+   ],
+   [
+    "Caveat",
+    "The real rate varies by region, payment method and merchant size, so I'd give a range of about $1.7B to $2.4B, not a single number. Cards earn 75% of revenue from 60% of volume, so the card rate and the mix matter most."
+   ],
+   [
+    "Closing statement",
+    "So on these assumptions revenue is about $2 billion a year, and the split shows where it comes from: cards, and small and mid-size merchants. The inputs that move it most are the card take rate and the payment mix, so I'd firm those up first. And again, this is a practice number, not a claim about any company."
+   ],
+   [
+    "Why give the approach first",
+    "Saying the path before the numbers lets the interviewer follow you, correct a wrong assumption early, and see that you have a structure. The number matters less than a clear, checkable path."
+   ]
+  ]
+ },
+ "retry-recovery": {
+  "title": "Retry recovery value",
+  "lead": "Split soft declines by reason, apply a recovery rate to each, add them up, then express the gain as authorization rate. Figures are illustrative assumptions.",
+  "chart": "flowchart TD\nC[\"C: Clarify<br/>Monthly sales recovered by retrying soft declines<br/>Assume 30M attempts, 3M declined, 30% soft, $60 order\"]\nC --> P[\"Declined payments<br/>3M a month (10% of 30M attempts)<br/>70% hard declines = 2.1M, not retried\"]\nP --> G1[\"Insufficient funds (soft): 400,000<br/>10% recovered = 40,000<br/>x $60 = <b>$2.4M</b>\"]\nP --> G2[\"Issuer or network unavailable (soft): 300,000<br/>20% recovered = 60,000<br/>x $60 = <b>$3.6M</b>\"]\nP --> G3[\"Generic do not honor (soft): 200,000<br/>17.5% recovered = 35,000<br/>x $60 = <b>$2.1M</b>\"]\nE[\"E: Evaluate<br/>Add the groups, then express it as authorization rate\"]\nG1 --> E\nG2 --> E\nG3 --> E\nE --> R[\"Recovered sales<br/>40,000 + 60,000 + 35,000 = 135,000 (15% of 900,000 soft)<br/>$2.4M + $3.6M + $2.1M = <b>$8.1M a month</b>\"]\nR --> Z1[\"Authorization check: insufficient funds<br/>40,000 / 30M = <b>0.13 points</b>\"]\nR --> Z2[\"Authorization check: issuer unavailable<br/>60,000 / 30M = <b>0.20 points</b>\"]\nR --> Z3[\"Authorization check: do not honor<br/>35,000 / 30M = <b>0.12 points</b>\"]\nX[\"Same result as a rate<br/>135,000 / 30M = <b>0.45 points</b> of authorization rate<br/>about $97M a year of sales\"]\nZ1 --> X\nZ2 --> X\nZ3 --> X\nclassDef c1 fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px,color:#000;\nclassDef c2 fill:#E8F5E9,stroke:#43A047,stroke-width:2px,color:#000;\nclassDef c3 fill:#FFF3E0,stroke:#FB8C00,stroke-width:2px,color:#000;\nclassDef c4 fill:#EDE7F6,stroke:#5E35B1,stroke-width:2px,color:#000;\nclassDef c5 fill:#FFFDE7,stroke:#F9A825,stroke-width:2px,color:#000;\n\nclass C,P c1;\nclass G1,G2,G3 c2;\nclass E c3;\nclass R c5;\nclass Z1,Z2,Z3 c4;\nclass X c1;",
+  "pushChart": "flowchart LR\nB[\"Base answer<br/>$8.1M a month<br/>135,000 recovered\"] --> P{\"Interviewer pushback\"}\nP --> Q1[\"Recovery is 10%, not 15%<br/>900,000 x 10% = 90,000<br/>x $60 = about <b>$5.4M</b>\"]\nP --> Q2[\"Recovery is 20%<br/>900,000 x 20% = 180,000<br/>x $60 = about <b>$10.8M</b>\"]\nP --> Q3[\"Only 20% of declines are soft<br/>3M x 20% = 600,000 x 15% = 90,000<br/>x $60 = about <b>$5.4M</b>\"]\nP --> Q4[\"Order is $45<br/>135,000 x $45<br/>= about <b>$6.1M</b>\"]\nP --> Q5[\"Count profit, 20% margin<br/>$8.1M x 20%<br/>= about <b>$1.6M</b>\"]\nQ1 --> R[\"Updated range<br/>about $5.4M to $10.8M of sales a month<br/>or $1.6M of profit at base\"]\nQ2 --> R\nQ3 --> R\nQ4 --> R\nQ5 --> R\nR --> S[\"Say: the answer is most sensitive to<br/>the recovery rate and the soft decline share\"]\nclassDef base fill:#dbeafe,stroke:#2563eb,color:#000\nclassDef push fill:#fee2e2,stroke:#dc2626,color:#000\nclassDef out fill:#dcfce7,stroke:#16a34a,color:#000\nclass B base\nclass P,Q1,Q2,Q3,Q4,Q5 push\nclass R,S out",
+  "table": {
+   "title": "Retry recovery by decline type",
+   "headers": [
+    "Decline type",
+    "Soft declines",
+    "Recovery rate",
+    "Recovered",
+    "Recovered sales a month",
+    "Authorization points"
+   ],
+   "rows": [
+    [
+     "Insufficient funds",
+     "400,000",
+     "10%",
+     "40,000",
+     "$2.40M",
+     "0.13"
+    ],
+    [
+     "Issuer or network unavailable",
+     "300,000",
+     "20%",
+     "60,000",
+     "$3.60M",
+     "0.20"
+    ],
+    [
+     "Generic do not honor",
+     "200,000",
+     "17.5%",
+     "35,000",
+     "$2.10M",
+     "0.12"
+    ],
+    [
+     "Total soft declines",
+     "900,000",
+     "15% blended",
+     "135,000",
+     "$8.10M",
+     "0.45"
+    ]
+   ]
+  },
+  "extraTables": [
+   {
+    "title": "Why recovered share is not soft-decline share",
+    "headers": [
+     "Decline type",
+     "Share of soft declines",
+     "Share of recovered sales",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Insufficient funds",
+      "44%",
+      "30%",
+      "Shoppers often need time or a new payment method, so retries work less"
+     ],
+     [
+      "Issuer or network unavailable",
+      "33%",
+      "44%",
+      "A technical fault clears quickly, so a retry works well"
+     ],
+     [
+      "Generic do not honor",
+      "22%",
+      "26%",
+      "Mixed reasons, so recovery is in between"
+     ]
+    ]
+   },
+   {
+    "title": "The math, step by step",
+    "headers": [
+     "Step",
+     "What we work out",
+     "The math",
+     "Result"
+    ],
+    "rows": [
+     [
+      "1",
+      "Declined payments",
+      "30M attempts x 10%",
+      "3M"
+     ],
+     [
+      "2",
+      "Soft declines (retry candidates)",
+      "3M x 30%",
+      "900,000"
+     ],
+     [
+      "3",
+      "Recovered by retries",
+      "400,000 x 10% + 300,000 x 20% + 200,000 x 17.5%",
+      "40,000 + 60,000 + 35,000 = 135,000"
+     ],
+     [
+      "4",
+      "Recovered sales",
+      "135,000 x $60",
+      "$8.1M a month"
+     ],
+     [
+      "5",
+      "Authorization rate gain",
+      "135,000 / 30M",
+      "0.45 points"
+     ],
+     [
+      "6",
+      "A year",
+      "$8.1M x 12",
+      "about $97M of sales"
+     ]
+    ]
+   },
+   {
+    "title": "Which assumptions are weakest",
+    "headers": [
+     "Assumption",
+     "Why it is weak",
+     "How to firm it up"
+    ],
+    "rows": [
+     [
+      "Recovery rate by decline type",
+      "The three rates are my guesses",
+      "Measure recovery by decline code from retry logs"
+     ],
+     [
+      "Soft vs hard share (30%)",
+      "Codes are not always clear",
+      "Classify with the issuer's response codes"
+     ],
+     [
+      "Order value ($60)",
+      "Recovered orders may be smaller or larger",
+      "Use average value of retried orders"
+     ],
+     [
+      "Sales vs profit",
+      "Sales are not profit",
+      "Multiply by margin (20% gives about $1.6M a month)"
+     ]
+    ]
+   }
+  ],
+  "pushMath": {
+   "title": "Pushback math (base $8.1M a month)",
+   "headers": [
+    "Pushback",
+    "Calculation",
+    "Result"
+   ],
+   "rows": [
+    [
+     "Recovery is 10%",
+     "900,000 x 10% x $60",
+     "about $5.4M"
+    ],
+    [
+     "Recovery is 20%",
+     "900,000 x 20% x $60",
+     "about $10.8M"
+    ],
+    [
+     "Only 20% of declines are soft",
+     "3M x 20% x 15% x $60",
+     "about $5.4M"
+    ],
+    [
+     "Order is $45",
+     "135,000 x $45",
+     "about $6.1M"
+    ],
+    [
+     "Count profit at 20% margin (assumption)",
+     "$8.1M x 20%",
+     "about $1.6M"
+    ]
+   ]
+  },
+  "sample": [
+   [
+    "Opening statement",
+    "I'll estimate the sales we recover each month by retrying soft declines, meaning declines that may succeed on a second try. I'll split the declines by type, add up what each recovers, and check the result as a gain in authorization rate. I'll state my assumptions, and you can change any of them."
+   ],
+   [
+    "Approach (and why)",
+    "I'll split declines first into hard and soft, because only soft declines are worth retrying, then split the soft ones by reason, because recovery rates differ a lot by reason. One average recovery rate would hide that, and it would hide where retries work best."
+   ],
+   [
+    "Inputs",
+    "30 million attempts a month, with 3 million declined. 30% of those, 900,000, are soft. Retries recover 15% of them on average, 135,000, and an order is $60. I split the soft declines into insufficient funds, issuer or network unavailable, and generic do not honor, at recovery rates of 10%, 20% and 17.5%. Those splits are my assumptions, chosen to average 15%."
+   ],
+   [
+    "Calculation",
+    "Insufficient funds: 400,000 x 10% is 40,000. Issuer unavailable: 300,000 x 20% is 60,000. Do not honor: 200,000 x 17.5% is 35,000. Total 135,000 recovered payments, and 135,000 x $60 is $8.1 million a month."
+   ],
+   [
+    "Cross-check",
+    "As an authorization rate: 135,000 recovered out of 30 million attempts is 0.45 percentage points. Issuer-unavailable declines give the most, 0.20 points, because a technical fault clears quickly."
+   ],
+   [
+    "Caveat",
+    "That is sales, not profit. At a 20% margin it is about $1.6 million a month. The weakest assumptions are the recovery rate by decline type and the 30% soft share, so I'd give a range of about $5.4M to $10.8M and measure both from retry logs."
+   ],
+   [
+    "Closing statement",
+    "So retries recover about $8.1 million of sales a month, roughly 0.45 points of authorization rate, about $97 million a year. The inputs that move it most are the recovery rate and the share of declines that are soft, so I'd confirm those first from retry data. I'd also cap retries per payment, because too many can annoy issuers and shoppers and give back some of the gain."
+   ],
+   [
+    "Why give the approach first",
+    "Saying the path before the numbers lets the interviewer follow you, correct a wrong assumption early, and see that you have a structure. The number matters less than a clear, checkable path."
+   ]
+  ]
  }
 };
