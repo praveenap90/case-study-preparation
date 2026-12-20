@@ -10,7 +10,7 @@ Interactive static site for case interview practice. No build step, no dependenc
 - **Case Studies** (one main tab with three sub-tabs, links like `#/casestudies/frameworks`):
   - **Templates:** the CLEAR method (Clarify, Lay out, Evaluate, Assess, Recommend) with a memory chart, a structure picker chart, a metrics chart (break-even, ROI, payback, LTV:CAC, margin, CAGR) with a table explaining the assumptions in its example boxes, the two case-flow charts (generic flow and a worked profit-decline example), a worksheet that saves in the browser, a fill-in answer script, a filled example, a phrase bank and a final checklist. Source in `js/data-template.js`.
   - **Frameworks (11):** profitability, market sizing, market entry, growth strategy, pricing, M&A, operations/cost, retention, metric diagnosis, unit economics and product deep-dive. Every framework uses the same pattern: a worked CLEAR example with three charts (CLEAR flow, Evaluate, Impact math), a CLEAR mapping table, the math and sensitivity tables, "What you would say out loud" in five CLEAR parts, and a cheat-sheet table.
-  - **Cases (24)** tagged by employer type (Banking & Fintech, Consulting, Big Tech): prompt, clarifying Q&A, data room, write-your-structure box, model answer, follow-ups, self-rating. All nine cases show their model answer in the CLEAR pattern: three charts, tables, a spoken answer and a cheat sheet, followed by follow-up questions and pitfalls.
+  - **Cases (32)** tagged by employer type (Banking & Fintech, Consulting, Big Tech): prompt, clarifying Q&A, data room, write-your-structure box, model answer, follow-ups, self-rating. All nine cases show their model answer in the CLEAR pattern: three charts, tables, a spoken answer and a cheat sheet, followed by follow-up questions and pitfalls.
 - **Guesstimates:** two tabs, Templates and Examples. *Templates* has five sub-tabs (links like `#/estimation/template/scaling`; the last one opened is remembered): Introduction (SCOPE chart and table, approach picker chart with formula breakdown), Scaling techniques (scaling example, conversion and adjustment tables), Template (saved worksheet, answer script, sample answers, universal template with flowchart, mistakes to avoid, phrases, key tips), Numbers breakdown (handy numbers, segmentation tables, 10-question practice pack) and Cheat sheet (30-second sheet). *Examples* has the 10 drills (top-down, bottom-up and stock-and-flow solutions) the US-population coffee template with a sample answer inside the Chicago coffee solution (chart loads on Reveal), a manholes drill, and car tires, smartphones, pizza, gas stations, card transactions, piano tuners and ride-hail drills (charts, summary table, sample answer and pushback in the solution), a tennis balls drill (three charts, sample answer, pushback math and an alternative balls-per-player version with summary table in its solution). Source in `js/data-guess.js`.
 - **Chart controls:** every Mermaid chart has a control bar: Expand (full screen, Esc to close) and Copy source at top right; pan up/down/left/right, reset, zoom in/out (50% to 300%) at bottom right.
 - **Progress:** stored in the browser (localStorage) and can be reset.
@@ -26,6 +26,28 @@ Preview locally: `python3 -m http.server 8000` then open http://localhost:8000.
 Edit `js/data-cases.js` and copy an existing object. Required fields: `id`, `title`, `track` (array of `banking`, `consulting`, `tech`), `framework` (an id from `data-frameworks.js`), `difficulty`, `minutes`, `prompt`, `clarify`, `tables`, `structure`, `analysis`, `recommendation`, `followups`, `pitfalls`.
 
 ## Latest additions
+- New guesstimate example: "Retry recovery value" (split by decline type, authorization-rate check, talking points, pushback). Examples tab now has 33.
+- Redrew six guesstimates in the split pattern (cheaper routing, chargebacks, false declines, transaction storage, card payments, peak load): split into groups, add up, then a second view or guardrail.
+- New guesstimate example: "Revenue of a processor" (split by payment method with a merchant-size cross-check, talking points, pushback). Examples tab now has 32.
+- New guesstimate example: "Peak load capacity" (chart, talking points, pushback). Examples tab now has 31.
+- New guesstimate example: "Card payments in the US per day (quick version)" (chart, weakest assumptions, talking points, pushback). Examples tab now has 30.
+- New guesstimate example: "Storage for payment transaction data" (chart, talking points, pushback). Examples tab now has 29.
+- New guesstimate example: "Cost of false declines" (chart, talking points, pushback). Examples tab now has 28.
+- New guesstimate example: "Cost of chargebacks" (chart, talking points, pushback). Examples tab now has 27.
+- "Annual savings from cheaper routing" guesstimate now has its approach chart, sample answer and pushback chart.
+- New guesstimate example: "Annual savings from cheaper routing" (top-down, with an approval break-even check). Examples tab now has 26.
+- Charts no longer depend on the internet: mermaid is bundled in `js/mermaid.min.js` (the site loads it locally).
+- New cases in Banking & Fintech: "Detect an Approval Drop Automatically" (baseline, volume floor, persistence window, ranking by lost value) and "Prioritize Three Initiatives" (value per week of effort, confidence-weighted), both in the 3-step chart format.
+- New case in Banking & Fintech: "Design a Merchant Performance Dashboard" (users and decisions, definitions, alert design, success measures).
+- Redrew the charts for 8 added cases in the 3-step format (what is causing it, why with four areas, ideas and recommendation); each case now has one chart instead of two.
+- New case in Banking & Fintech: "Merchant Volume Dropped 15%" (volume bridge, segment by payment method, alert design).
+- New case in Banking & Fintech: "International Shoppers Approve Less" (mix check, corridors, local processing pilot with holdout).
+- Removed the repeated "Common beginner mistakes" table from all cases; "Common pitfalls" at the bottom of each case covers it.
+- New case in Banking & Fintech: "Rolling Out 3-D Secure" (friction vs fraud avoided, net value by risk tier, randomized test).
+- New case in Banking & Fintech: "Fraud Rules vs Conversion" (marginal gain vs fraud cost, break-even, random-slice test).
+- New case in Banking & Fintech: "Chargeback Rate Doubled" (segment the rise, split fraud types, fix one channel).
+- Frameworks > Profitability now starts with a generic approach chart (P1/P2, R, K placeholders), four formulas and three spoken lines, above the pump maker worked example.
+- Profitability example (Frameworks) and the Pump Maker case now use one 3-step chart (what, why, ideas) with the full math, replacing the CLEAR and numbers charts there.
 - Practice drills: new "Program manager" type with 23 drills (critical path, cost of delay, capacity, risk in dollars, schedule math, prioritization, rollout, budget tracking).
 - Two new cases: "Approval Threshold and Risk Appetite" (Banking & Fintech) and "Coffee Shop Profit Recovery" (Consulting), each with CLEAR chart, numbers chart, tables, pushback and follow-ups.
 - New case in Banking & Fintech: "Delinquency Rose 15% in the Latest Cohort" (mix vs rate, with CLEAR chart, numbers chart, tables, pushback and follow-ups).
